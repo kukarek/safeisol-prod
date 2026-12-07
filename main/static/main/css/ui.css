@@ -62,6 +62,12 @@ img {
     width: 92%;
 }
 
+/* Подвал всегда прижат к низу, но без искусственной пустоты в 77vh */
+.content {
+    flex: 1 0 auto;
+    min-height: 0;
+}
+
 .section-title {
     font-size: clamp(24px, 2.4vw, 32px);
     margin: clamp(20px, 3vw, 34px) 0 clamp(14px, 2vw, 24px);
@@ -1405,15 +1411,46 @@ img {
         gap: 16px;
     }
 
+    /* Карточки услуг: сохраняем фирменную «полосатую» палитру,
+       но делаем их компактнее и с указателем перехода */
     .service,
     .services .service {
+        position: relative;
         height: auto !important;
-        font-size: 15px;
-        background: #fff;
-        color: var(--ink);
+        min-height: 84px;
+        font-size: 15.5px;
         border: 1px solid var(--line);
         border-radius: var(--radius-sm);
-        padding: 18px;
+        padding: 18px 44px 18px 18px;
+        line-height: 1.45;
+    }
+
+    .service p {
+        padding-left: 0;
+        margin: 0;
+    }
+
+    .service::after {
+        content: "";
+        position: absolute;
+        right: 18px;
+        top: 50%;
+        width: 8px;
+        height: 8px;
+        border-top: 2px solid currentColor;
+        border-right: 2px solid currentColor;
+        transform: translateY(-50%) rotate(45deg);
+        opacity: .55;
+    }
+
+    .service.orange,
+    .service.dark {
+        color: #fff;
+    }
+
+    .service.white,
+    .service.gray {
+        color: var(--ink);
     }
 
     .stats-item .stats-number {
