@@ -96,14 +96,22 @@ def git_modified_files() -> list[str]:
 
 
 def remote_run(ssh, command: str, timeout: int = 1800) -> str:
-    """Выполняет команду на сервере и возвращает объединённый вывод."""
+    """Выполняет команду на сервере и возвращает объединённый вывод.
+
+    Бросает исключение, если команда завершилась с ненулевым кодом: иначе
+    неудачная сборка/миграция проходит незамеченной и на сервере остаётся
+    старая версия приложения.
+    """
     print(f"\n>>> [server] {command}")
     _, stdout, stderr = ssh.exec_command(command, timeout=timeout, get_pty=False)
     out = stdout.read().decode("utf-8", "replace")
     err = stderr.read().decode("utf-8", "replace")
+    code = stdout.channel.recv_exit_status()
     full = (out + err).rstrip()
     if full:
         print(full)
+    if code != 0:
+        raise RuntimeError(f"Команда на сервере завершилась с кодом {code}: {command}")
     return out
 
 
@@ -125,6 +133,15 @@ def deploy_on_server(server: str, password: str) -> None:
     )
     try:
         remote_run(client, f"cd {REMOTE_REPO_DIR} && git pull origin {REMOTE_BRANCH}")
+        # collectstatic пропускает файлы, у которых mtime на диске «новее»,
+        # чем у исходника. После git pull все файлы получают время чекаута,
+        # поэтому изменённую статику нужно «освежить», иначе изменения
+        # (css/js/картинки) не доедут до nginx.  -z/--0 — из-за пробелов в путях.
+        remote_run(
+            client,
+            f"cd {REMOTE_REPO_DIR} && "
+            f"git diff --name-only -z ORIG_HEAD HEAD -- main/static static | xargs -0 -r touch --",
+        )
         remote_run(client, f"cd {REMOTE_REPO_DIR} && docker compose up -d --build")
         # Статика у nginx лежит в docker-volume, а не в образе: `collectstatic`
         # во время сборки обновляет только файлы внутри образа. Без этого шага
