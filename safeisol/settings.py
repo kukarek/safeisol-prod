@@ -113,6 +113,10 @@ DATABASES = {
         'OPTIONS': {
             'client_encoding': 'UTF8',
         },
+        # Переиспользуем соединение с БД между запросами: новый коннект к
+        # Postgres на каждый запрос — лишние сетевые round-trip'ы.
+        'CONN_MAX_AGE': env.int('DB_CONN_MAX_AGE', default=60),
+        'CONN_HEALTH_CHECKS': True,
     }
 }
 

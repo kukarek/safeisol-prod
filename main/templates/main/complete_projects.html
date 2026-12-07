@@ -6,7 +6,7 @@
 
     <head>
         <title>Выполненные проекты по теплоизоляции | SAFEISOL</title>
-        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
         <!-- Yandex.Metrika counter -->
         <script type="text/javascript">
@@ -57,13 +57,14 @@
             }
         }
         </script>
-        <link type="text/css" href="{% static 'main/css/base.css' %}" rel="stylesheet">
-        <link type="text/css" href="{% static 'main/css/breadcrumbs.css' %}" rel="stylesheet">
-        <link type="text/css" href="{% static 'main/css/header.css' %}" rel="stylesheet">
-        <link type="text/css" href="{% static 'main/css/complete_projects.css' %}" rel="stylesheet">
-        <link type="text/css" href="{% static 'main/css/adaptive.css' %}" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/base.css' %}?v=20261207b" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/breadcrumbs.css' %}?v=20261207b" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/header.css' %}?v=20261207b" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/complete_projects.css' %}?v=20261207b" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/adaptive.css' %}?v=20261207b" rel="stylesheet">
         <link rel="icon" href="{% static 'main/media/logo-ico.png' %}" type="image/x-icon">
-    </head>
+        <link type="text/css" href="{% static 'main/css/ui.css' %}?v=20261207b" rel="stylesheet">
+</head>
 
     <body>
 
@@ -81,7 +82,7 @@
                 {% for product in products %}
                 <div class="product">
                     <div class="product-img-block">
-                        <img class="product-img" src="{% static 'main/media/thumbnails/complete projects/'%}{{product.image_path}}" data-file="{% static 'main/media/complete projects/'%}{{product.image_path}}" alt="{{ product.name }}" onclick="openModal(this)">
+                        <img class="product-img" src="{% static 'main/media/thumbnails/complete projects/'%}{{product.image_path}}" data-file="{% static 'main/media/complete projects/'%}{{ product.image_path|webp }}" alt="{{ product.name }}" loading="lazy" decoding="async" onclick="openModal(this)">
                     </div>
                 </div>
                 {% endfor %}          
@@ -107,11 +108,10 @@
 
         {% footer %}
 
-        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-        <script src="{% static 'main/js/base.js' %}"></script>
-        <script src="{% static 'main/js/header.js' %}"></script>
-        <script src="{% static 'main/js/complete_projects.js' %}"></script>
-        <script src="{% static 'main/js/tracker.js' %}"></script>
+        <script src="{% static 'main/js/base.js' %}?v=20261207b"></script>
+        <script src="{% static 'main/js/header.js' %}?v=20261207b"></script>
+        <script src="{% static 'main/js/complete_projects.js' %}?v=20261207b"></script>
+        <script src="{% static 'main/js/tracker.js' %}?v=20261207b"></script>
 
     </body>
 

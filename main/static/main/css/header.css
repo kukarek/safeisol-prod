@@ -199,7 +199,7 @@
     background: transparent;
 }
 
-.searchinput:active, :hover, :focus {
+.searchinput:active, .searchinput:hover, .searchinput:focus {
     outline: 0;
     outline-offset: 0; 
 }

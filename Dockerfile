@@ -24,4 +24,4 @@ RUN mkdir -p /var/log/django
 # Сборка статики (.env копируется из build context)
 RUN python manage.py collectstatic --noinput
 
-CMD ["gunicorn", "safeisol.wsgi:application", "--bind", "0.0.0.0:8000"]
+CMD ["gunicorn", "-c", "gunicorn.conf.py", "safeisol.wsgi:application"]

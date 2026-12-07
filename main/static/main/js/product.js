@@ -4,7 +4,8 @@ function selectImage(src, element) {
     const mainImage = document.getElementById('main-image');
     const img = element.querySelector('img'); // находим вложенный <img>
 
-    mainImage.src = "/static/main/media/" + src;
+    // src приходит уже готовым URL (с учётом hashed-статики и webp)
+    mainImage.src = src;
     mainImage.alt = img.alt || '';
     mainImage.title = img.alt || '';
 

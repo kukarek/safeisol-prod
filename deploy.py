@@ -61,19 +61,37 @@ def run_local(cmd: list[str], cwd: Path | None = None) -> None:
 
 
 def git_modified_files() -> list[str]:
-    """Список изменённых/неотслеживаемых файлов (кроме .env и логов)."""
+    """Список изменённых/неотслеживаемых файлов (кроме .env и логов).
+
+    Используем `git status --porcelain -z`: записи разделены NUL, поэтому
+    пути с пробелами (например "complete projects/27.png") приходят как есть,
+    без кавычек и C-экранирования, которые ломали `git add`.
+    """
     out = subprocess.run(
-        ["git", "status", "--porcelain"], text=True, capture_output=True
+        ["git", "status", "--porcelain", "-z"],
+        text=True,
+        capture_output=True,
+        encoding="utf-8",
     ).stdout
+    entries = out.split("\0")
     files = []
-    for line in out.splitlines():
-        if not line.strip():
+    skip_next = False
+    for entry in entries:
+        if not entry or skip_next:
+            skip_next = False
             continue
-        status = line[:2].strip()
+        if len(entry) < 4:
+            continue
+        status = entry[:2].strip()
+        path = entry[3:]
+        # Для переименований/копий следующий NUL-элемент — старое имя,
+        # его нужно пропустить.
+        if "R" in status or "C" in status:
+            skip_next = True
         if status in ("D", "DD", "AU", "UD", "UA", "DU", "AA", "UU"):
-            print(f"    предупреждение: пропускаю удалённый/конфликтный файл: {line[3:]}")
+            print(f"    предупреждение: пропускаю удалённый/конфликтный файл: {path}")
             continue
-        files.append(line[3:])
+        files.append(path)
     return files
 
 

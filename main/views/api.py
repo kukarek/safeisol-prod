@@ -1,5 +1,5 @@
+from django.core.cache import cache
 from django.views.decorators.csrf import csrf_exempt
-from django.utils.decorators import method_decorator
 from rest_framework.decorators import api_view, throttle_classes
 from rest_framework.response import Response
 from rest_framework import status
@@ -7,24 +7,38 @@ from rest_framework.throttling import AnonRateThrottle
 from ..models import Product, TrackerEvent
 from ..serializers import ProductSerializer, ContactRequestSerializer
 import logging
+import threading
 import urllib.request
 import json
+from concurrent.futures import ThreadPoolExecutor
 
 logger = logging.getLogger('django')
 
+# --- Геолокация по IP -------------------------------------------------------
+# ВАЖНО: ip-api.com недоступен с продакшн-сервера (таймаут), поэтому вызов
+# внешнего API НИКОГДА не должен выполняться в обработчике запроса: раньше
+# каждый POST /api/track/ висел 3 секунды и блокировал единственный
+# gunicorn-воркер, из-за чего страницы открывались по 4-8 секунд.
+# Теперь геоданные добираются асинхронно в фоновом пуле потоков.
+_GEO_TTL_OK = 60 * 60 * 24 * 7      # успешный результат — на неделю
+_GEO_TTL_FAIL = 60 * 60 * 2         # ошибку помним 2 часа, чтобы не долбить API
+_GEO_TIMEOUT = 2                    # секунд, только внутри фонового потока
+_GEO_MAX_WORKERS = 1                # крошечный пул: апстрим всё равно недоступен
 
-def resolve_geo(ip):
-    """
-    Определение геолокации по IP через бесплатное API ip-api.com
-    (45 запросов/мин без ключа, работает из РФ).
-    Возвращает dict с данными или пустой dict.
-    """
-    if not ip or ip in ('127.0.0.1', '::1'):
-        return {}
+_geo_pool = ThreadPoolExecutor(max_workers=_GEO_MAX_WORKERS, thread_name_prefix='geo')
+_geo_inflight: set[str] = set()
+_geo_lock = threading.Lock()
+
+
+def _geo_lookup_blocking(ip: str) -> dict:
+    """Синхронный запрос к ip-api.com. Вызывать ТОЛЬКО из фонового потока."""
     try:
-        url = f'http://ip-api.com/json/{ip}?fields=status,country,countryCode,regionName,city,lat,lon,timezone'
+        url = (
+            f'http://ip-api.com/json/{ip}'
+            '?fields=status,country,countryCode,regionName,city,lat,lon,timezone'
+        )
         req = urllib.request.Request(url, headers={'User-Agent': 'SAFEISOL-Tracker/1.0'})
-        with urllib.request.urlopen(req, timeout=3) as resp:
+        with urllib.request.urlopen(req, timeout=_GEO_TIMEOUT) as resp:
             data = json.loads(resp.read().decode())
             if data.get('status') == 'success':
                 return {
@@ -36,9 +50,68 @@ def resolve_geo(ip):
                     'longitude': data.get('lon'),
                     'timezone': data.get('timezone', ''),
                 }
-    except Exception as e:
+    except Exception as e:  # недоступность API — не ошибка приложения
         logger.debug(f"Geo lookup failed for {ip}: {e}")
     return {}
+
+
+def _enrich_event(event_id: int, ip: str) -> None:
+    """Фоновая задача: получить гео и дописать его в metadata события."""
+    from django.db import connection
+
+    try:
+        geo = _geo_lookup_blocking(ip)
+        cache.set(
+            f'geo:{ip}',
+            geo or None,
+            _GEO_TTL_OK if geo else _GEO_TTL_FAIL,
+        )
+        if not geo:
+            return
+        event = TrackerEvent.objects.filter(pk=event_id).only('metadata').first()
+        if event is None:
+            return
+        metadata = event.metadata or {}
+        metadata['geo'] = geo
+        TrackerEvent.objects.filter(pk=event_id).update(metadata=metadata)
+    except Exception as e:
+        logger.debug(f"Geo enrichment failed for event {event_id}: {e}")
+    finally:
+        # У потоков пула своё соединение с БД — закрываем, чтобы не копились.
+        try:
+            connection.close()
+        except Exception:
+            pass
+        with _geo_lock:
+            _geo_inflight.discard(ip)
+
+
+def resolve_geo(ip):
+    """
+    Неблокирующее получение гео: возвращает только закэшированные данные.
+    Никогда не ходит в сеть в контексте запроса; за обогащение отвечает
+    schedule_geo_enrichment().
+    """
+    if not ip or ip in ('127.0.0.1', '::1'):
+        return {}
+    return cache.get(f'geo:{ip}') or {}
+
+
+def schedule_geo_enrichment(event_id: int, ip: str) -> None:
+    """Ставит фоновое обогащение события геоданными (не блокирует ответ)."""
+    if not ip or ip in ('127.0.0.1', '::1'):
+        return
+    if cache.get(f'geo:{ip}', '__miss__') != '__miss__':
+        return  # уже знаем (или уже знаем, что недоступно)
+    with _geo_lock:
+        if ip in _geo_inflight:
+            return
+        _geo_inflight.add(ip)
+    try:
+        _geo_pool.submit(_enrich_event, event_id, ip)
+    except Exception:
+        with _geo_lock:
+            _geo_inflight.discard(ip)
 
 
 class ContactRateThrottle(AnonRateThrottle):
@@ -113,15 +186,12 @@ def track_event(request) -> Response:
         else:
             ip = request.META.get('REMOTE_ADDR')
 
-        # Geo lookup через ip-api.com
-        geo_data = resolve_geo(ip)
-
-        # Мержим geo_data в metadata
         metadata = data.get('metadata', {})
+        geo_data = resolve_geo(ip)
         if geo_data:
             metadata['geo'] = geo_data
 
-        TrackerEvent.objects.create(
+        event = TrackerEvent.objects.create(
             event_type=event_type,
             url=url,
             product=data.get('product', ''),
@@ -132,6 +202,9 @@ def track_event(request) -> Response:
             visitor_id=request.COOKIES.get('visitor_id', ''),
             session_id=request.COOKIES.get('session_id', ''),
         )
+
+        # Гео определяется в фоне — эндпоинт отвечает мгновенно.
+        schedule_geo_enrichment(event.pk, ip)
 
         return Response({'success': True})
     except Exception as e:

@@ -19,3 +19,8 @@ staticfiles/
 
 # Р’С‹РіСЂСѓР·РєР° РґР°РЅРЅС‹С…
 export_data.py
+# Локальные материалы аудита
+screens/
+screens_local/
+_*.py
+
