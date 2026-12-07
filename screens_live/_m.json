@@ -1,0 +1,122 @@
+[
+ {
+  "ttfb": 486,
+  "fcp": 704,
+  "proto": "h2",
+  "kb": 706,
+  "res": 27,
+  "ov": false,
+  "view": "desktop",
+  "page": "home"
+ },
+ {
+  "ttfb": 64,
+  "fcp": 220,
+  "proto": "h2",
+  "kb": 10,
+  "res": 26,
+  "ov": false,
+  "view": "desktop",
+  "page": "catalog"
+ },
+ {
+  "ttfb": 212,
+  "fcp": 384,
+  "proto": "h2",
+  "kb": 97,
+  "res": 24,
+  "ov": false,
+  "view": "desktop",
+  "page": "product"
+ },
+ {
+  "ttfb": 58,
+  "fcp": 204,
+  "proto": "h2",
+  "kb": 910,
+  "res": 27,
+  "ov": false,
+  "view": "desktop",
+  "page": "projects"
+ },
+ {
+  "ttfb": 69,
+  "fcp": 228,
+  "proto": "h2",
+  "kb": 9,
+  "res": 20,
+  "ov": false,
+  "view": "desktop",
+  "page": "contacts"
+ },
+ {
+  "ttfb": 59,
+  "fcp": 128,
+  "proto": "h2",
+  "kb": 10,
+  "res": 18,
+  "ov": false,
+  "view": "desktop",
+  "page": "about"
+ },
+ {
+  "ttfb": 413,
+  "fcp": 568,
+  "proto": "h2",
+  "kb": 689,
+  "res": 28,
+  "ov": false,
+  "view": "mobile",
+  "page": "home"
+ },
+ {
+  "ttfb": 77,
+  "fcp": 220,
+  "proto": "h2",
+  "kb": 10,
+  "res": 26,
+  "ov": false,
+  "view": "mobile",
+  "page": "catalog"
+ },
+ {
+  "ttfb": 71,
+  "fcp": 232,
+  "proto": "h2",
+  "kb": 97,
+  "res": 24,
+  "ov": false,
+  "view": "mobile",
+  "page": "product"
+ },
+ {
+  "ttfb": 81,
+  "fcp": 224,
+  "proto": "h2",
+  "kb": 649,
+  "res": 22,
+  "ov": false,
+  "view": "mobile",
+  "page": "projects"
+ },
+ {
+  "ttfb": 59,
+  "fcp": 208,
+  "proto": "h2",
+  "kb": 9,
+  "res": 19,
+  "ov": false,
+  "view": "mobile",
+  "page": "contacts"
+ },
+ {
+  "ttfb": 64,
+  "fcp": 136,
+  "proto": "h2",
+  "kb": 10,
+  "res": 18,
+  "ov": false,
+  "view": "mobile",
+  "page": "about"
+ }
+]

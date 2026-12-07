@@ -3,3 +3,12 @@ __pycache__
 *.pyc
 node_modules
 logs
+
+# Собранная статика: collectstatic создаёт её внутри образа.
+# Без этого в контекст сборки уезжают сотни мегабайт, и сборка идёт в разы дольше.
+staticfiles
+
+# Локальные материалы аудита
+screens
+screens_local
+.pytest_cache

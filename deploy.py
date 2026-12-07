@@ -95,7 +95,7 @@ def git_modified_files() -> list[str]:
     return files
 
 
-def remote_run(ssh, command: str, timeout: int = 600) -> str:
+def remote_run(ssh, command: str, timeout: int = 1800) -> str:
     """Выполняет команду на сервере и возвращает объединённый вывод."""
     print(f"\n>>> [server] {command}")
     _, stdout, stderr = ssh.exec_command(command, timeout=timeout, get_pty=False)
@@ -126,6 +126,14 @@ def deploy_on_server(server: str, password: str) -> None:
     try:
         remote_run(client, f"cd {REMOTE_REPO_DIR} && git pull origin {REMOTE_BRANCH}")
         remote_run(client, f"cd {REMOTE_REPO_DIR} && docker compose up -d --build")
+        # Статика у nginx лежит в docker-volume, а не в образе: `collectstatic`
+        # во время сборки обновляет только файлы внутри образа. Без этого шага
+        # новые/изменённые css, js и картинки на сайте не появляются (и дают 404).
+        remote_run(
+            client,
+            f"cd {REMOTE_REPO_DIR} && docker compose run --rm --no-deps web "
+            f"python manage.py collectstatic --noinput",
+        )
         # После пересборки web-контейнер получает новый IP. Nginx (без resolver)
         # кэширует IP апстрима на старте, поэтому его нужно пересоздать, иначе
         # он будет проксировать на устаревший адрес и отдавать 502.
