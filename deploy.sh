@@ -20,7 +20,7 @@ c()   { printf '\n\033[1;36m==> %s\033[0m\n' "$*"; }
 die() { printf '\n\033[1;31m!! %s\033[0m\n' "$*" >&2; exit 1; }
 trap 'die "прервано на строке $LINENO"' ERR
 
-[[ -z "$(git status --porcelain)" ]] || die "в каталоге есть локальные изменения — уберите их перед деплоем"
+[[ -z "$(git status --porcelain --untracked-files=no)" ]] || die "в каталоге есть локальные изменения — уберите их перед деплоем"
 
 PREV="$(git rev-parse --short HEAD)"
 c "Развёрнуто сейчас: $PREV"

@@ -28,3 +28,5 @@ _*.py
 screens*/
 
 _*.sh
+
+.env.bak*
