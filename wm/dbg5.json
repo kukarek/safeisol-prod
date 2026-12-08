@@ -1,0 +1,1964 @@
+﻿{
+  "next_since": 511,
+  "output": {
+    "budget": 65536,
+    "omitted": [
+      "inline_url_content",
+      "requests"
+    ],
+    "truncated": true
+  },
+  "requests": [
+    {
+      "decoded_bytes": 521322.0,
+      "duration_ms": 0.05,
+      "finished_at": 1796736345606.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n3",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "2344C6B2CACA5409F1E67CEC8AD132D0",
+      "method": "GET",
+      "mime_type": "text/css",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Stylesheet",
+      "response_body": {
+        "reason": "body_limit",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 19,
+      "started_at": 1796736345606.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/webmaster/webmaster/v3.3601.0-9455ec329060e05db0689a1900d93249527dc617/bundles/_common_modules.css"
+    },
+    {
+      "decoded_bytes": 3067344.0,
+      "duration_ms": 0.08,
+      "finished_at": 1796736345777.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n5",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "2344C6B2CACA5409F1E67CEC8AD132D0",
+      "method": "GET",
+      "mime_type": "application/javascript",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Script",
+      "response_body": {
+        "reason": "body_limit",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 31,
+      "started_at": 1796736345777.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/webmaster/webmaster/v3.3601.0-9455ec329060e05db0689a1900d93249527dc617/bundles/_common_translations.js"
+    },
+    {
+      "decoded_bytes": 41400.0,
+      "duration_ms": 0.09,
+      "finished_at": 1796736345779.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n6",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "2344C6B2CACA5409F1E67CEC8AD132D0",
+      "method": "GET",
+      "mime_type": "font/woff2",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Font",
+      "response_body": {
+        "reason": "non_text",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 37,
+      "started_at": 1796736345779.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/home/fonts/ys/3/text-regular.woff2"
+    },
+    {
+      "decoded_bytes": 49400.0,
+      "duration_ms": 0.06,
+      "finished_at": 1796736345780.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n7",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "2344C6B2CACA5409F1E67CEC8AD132D0",
+      "method": "GET",
+      "mime_type": "font/woff2",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Font",
+      "response_body": {
+        "reason": "non_text",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 42,
+      "started_at": 1796736345779.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/home/fonts/ys/3/text-medium.woff2"
+    },
+    {
+      "decoded_bytes": 49044.0,
+      "duration_ms": 0.06,
+      "finished_at": 1796736345781.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n8",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "2344C6B2CACA5409F1E67CEC8AD132D0",
+      "method": "GET",
+      "mime_type": "font/woff2",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Font",
+      "response_body": {
+        "reason": "non_text",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 47,
+      "started_at": 1796736345780.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/home/fonts/ys/3/text-bold.woff2"
+    },
+    {
+      "decoded_bytes": 2605330.0,
+      "duration_ms": 0.05,
+      "finished_at": 1796736345822.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n9",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "2344C6B2CACA5409F1E67CEC8AD132D0",
+      "method": "GET",
+      "mime_type": "application/javascript",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Script",
+      "response_body": {
+        "reason": "body_limit",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 52,
+      "started_at": 1796736345820.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/webmaster/webmaster/v3.3601.0-9455ec329060e05db0689a1900d93249527dc617/bundles/_common_modules.js"
+    },
+    {
+      "decoded_bytes": 2815.0,
+      "duration_ms": 0.59,
+      "finished_at": 1796736346053.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n14",
+      "initiator": "$d https://yastatic.net/react/18.2.0/react-with-dom.min.js:47",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "2344C6B2CACA5409F1E67CEC8AD132D0",
+      "method": "GET",
+      "mime_type": "image/png",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Image",
+      "response_body": {
+        "reason": "non_text",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 78,
+      "started_at": 1796736346052.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://favicon.yandex.net/favicon/safeisol.ru?size=32&stub=1"
+    },
+    {
+      "decoded_bytes": 2071.0,
+      "duration_ms": 0.19,
+      "finished_at": 1796736346055.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n17",
+      "initiator": " https://yastatic.net/s3/webmaster/webmaster/v3.3601.0-9455ec329060e05db0689a1900d93249527dc617/bundles/_common_modules.js:6",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "2344C6B2CACA5409F1E67CEC8AD132D0",
+      "method": "GET",
+      "mime_type": "image/svg+xml",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Image",
+      "response_body": {
+        "reason": "non_text",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 93,
+      "started_at": 1796736346054.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://chat-static.s3.yandex.net/widget-logo.svg"
+    },
+    {
+      "duration_ms": 0.03,
+      "error": "",
+      "finished_at": 1796736346151.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "id": "d4e2823eebf80:n23",
+      "initiator": " https://mc.yandex.ru/metrika/tag.js:110",
+      "integrity": {
+        "metadata": "complete",
+        "url": "complete"
+      },
+      "loader_id": "2344C6B2CACA5409F1E67CEC8AD132D0",
+      "method": "GET",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "XHR",
+      "response_body": {
+        "reason": "request_failed",
+        "state": "unavailable"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 111,
+      "started_at": 1796736346151.0,
+      "state": "failed",
+      "truncated": false,
+      "url": "https://mc.yandex.com/watch/30468942?wmode=7&page-url=https%3A%2F%2Fwebmaster.yandex.ru%2Fsite%2Fefficiency%2Fstatistics%2F%3FhostId%3Dhttps%253Asafeisol.ru%253A443%26deviceType%3DALL_DEVICES%26dateTo%3D2026-12-06T00%253A00%253A00%252B03%253A00%26dateFrom%3D2026-11-06T00%253A00%253A00%252B03%253A00%26period%3DDAY%26searchLocation%3DALL_LOCATIONS_ORGANIC%26tab%3Dstatistics&charset=utf-8&ut=noindex&uah=chu%0A%22Chromium%22%3Bv%3D%22158%22%2C%22Not.A%2FBrand%22%3Bv%3D%2224%22%2C%22Google%20Chrome%22%3Bv%3D%22158%22%0Acha%0Ax86%0Achb%0A64%0Achf%0A158.0.8127.89%0Achl%0A%22Chromium%22%3Bv%3D%22158.0.8127.89%22%2C%22Not.A%2FBrand%22%3Bv%3D%2224.0.0.0%22%2C%22Google%20Chrome%22%3Bv%3D%22158.0.8127.89%22%0Achm%0A%3F0%0Achp%0AWindows%0Achv%0A19.0.0&browser-info=pv%3A1%3Avf%3A2exsfcojfq44oy7a6il9uxpy22vzrv%3Afu%3A2%3Aen%3Autf-8%3Ala%3Aru-US%3Av%3A2741%3Acn%3A1%3Adp%3A0%3Als%3A1148727655238%3Ahid%3A669957589%3Az%3A180%3Ai%3A20261208162546%3Aet%3A1796736346%3Aetms%3A1796736346113%3Ac%3A1%3Arn%3A398886824%3Arqn%3A374%3Au%3A1769271106668782007%3Aw%3A672x666%3As%3A1536x864x24%3Ask%3A1.25%3Ads%3A0%2C0%2C892%2C68%2C8%2C0%2C%2C294%2C0%2C%2C%2C%2C1265%3Aco%3A0%3Acpf%3A1%3Aeu%3A0%3Ans%3A1796736344679%3Aadb%3A1%3Arqnl%3A1%3Ast%3A1796736346%3At%3A%D0%A1%D1%82%D0%B0%D1%82%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0%20%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D0%BE%D0%B2%20%E2%80%94%20https%3A%2F%2Fsafeisol.ru%20%E2%80%94%20%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81%20%D0%92%D0%B5%D0%B1%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80&t=gdpr(13-0)gqp(%2C%2C%2C%2C%2C%2C%2C)clc(0-0-0)rqnt(1)ufs(1)aw(0)nvt(1)rcm(0)yu(7679785551744312141)cdl(na)eco(3178642)ti(2)"
+    },
+    {
+      "duration_ms": 0.03,
+      "error": "",
+      "finished_at": 1796736346167.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "id": "d4e2823eebf80:n25",
+      "initiator": "nh https://mc.yandex.ru/metrika/tag.js:105",
+      "integrity": {
+        "metadata": "complete",
+        "url": "complete"
+      },
+      "loader_id": "2344C6B2CACA5409F1E67CEC8AD132D0",
+      "method": "GET",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Script",
+      "response_body": {
+        "reason": "request_failed",
+        "state": "unavailable"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 115,
+      "started_at": 1796736346167.0,
+      "state": "failed",
+      "truncated": false,
+      "url": "https://mc.yandex.com/watch/30468942?callback=_ymjsp374683586&page-url=https%3A%2F%2Fwebmaster.yandex.ru%2Fsite%2Fefficiency%2Fstatistics%2F%3FhostId%3Dhttps%253Asafeisol.ru%253A443%26deviceType%3DALL_DEVICES%26dateTo%3D2026-12-06T00%253A00%253A00%252B03%253A00%26dateFrom%3D2026-11-06T00%253A00%253A00%252B03%253A00%26period%3DDAY%26searchLocation%3DALL_LOCATIONS_ORGANIC%26tab%3Dstatistics&charset=utf-8&ut=noindex&uah=chu%0A%22Chromium%22%3Bv%3D%22158%22%2C%22Not.A%2FBrand%22%3Bv%3D%2224%22%2C%22Google%20Chrome%22%3Bv%3D%22158%22%0Acha%0Ax86%0Achb%0A64%0Achf%0A158.0.8127.89%0Achl%0A%22Chromium%22%3Bv%3D%22158.0.8127.89%22%2C%22Not.A%2FBrand%22%3Bv%3D%2224.0.0.0%22%2C%22Google%20Chrome%22%3Bv%3D%22158.0.8127.89%22%0Achm%0A%3F0%0Achp%0AWindows%0Achv%0A19.0.0&browser-info=pv%3A1%3Avf%3A2exsfcojfq44oy7a6il9uxpy22vzrv%3Afu%3A2%3Aen%3Autf-8%3Ala%3Aru-US%3Av%3A2741%3Acn%3A1%3Adp%3A0%3Als%3A1148727655238%3Ahid%3A669957589%3Az%3A180%3Ai%3A20261208162546%3Aet%3A1796736346%3Aetms%3A1796736346113%3Ac%3A1%3Arn%3A398886824%3Arqn%3A374%3Au%3A1769271106668782007%3Aw%3A672x666%3As%3A1536x864x24%3Ask%3A1.25%3Ads%3A0%2C0%2C892%2C68%2C8%2C0%2C%2C294%2C0%2C%2C%2C%2C1265%3Aco%3A0%3Acpf%3A1%3Aeu%3A0%3Ans%3A1796736344679%3Aadb%3A1%3Arqnl%3A1%3Ast%3A1796736346%3At%3A%D0%A1%D1%82%D0%B0%D1%82%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0%20%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D0%BE%D0%B2%20%E2%80%94%20https%3A%2F%2Fsafeisol.ru%20%E2%80%94%20%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81%20%D0%92%D0%B5%D0%B1%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80&t=gdpr(13-0)gqp(%2C%2C%2C%2C%2C%2C%2C)clc(0-0-0)rqnt(1)ufs(1)aw(0)nvt(1)rcm(0)yu(7679785551744312141)cdl(na)eco(3178642)ti(3)&wmode=5"
+    },
+    {
+      "decoded_bytes": 22494.0,
+      "duration_ms": 1.63,
+      "finished_at": 1796736346259.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n28",
+      "initiator": "$ chrome-extension://hhcmgoofomhgciiibhipgmgkgnoenaoi/content-scripts/content.js:10",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "truncated"
+      },
+      "loader_id": "2344C6B2CACA5409F1E67CEC8AD132D0",
+      "method": "GET",
+      "mime_type": "image/png",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Image",
+      "response_body": {
+        "reason": "non_text",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 122,
+      "started_at": 1796736346259.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": true,
+      "url": "data:image/png;base64,[inline content omitted]"
+    },
+    {
+      "duration_ms": 123.87,
+      "finished_at": 1796736346298.0,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n27",
+      "initiator": "preflight",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "",
+      "method": "OPTIONS",
+      "mime_type": "",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Other",
+      "response_body": {
+        "reason": "non_text",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 133,
+      "started_at": 1796736346172.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://surveys.yandex.ru/api/v0/feedback/survey/suitable?owner_id=a83c87cb-8e57-4834-ac33-ac63b511f310&source_url=https%3A%2F%2Fwebmaster.yandex.ru%2Fsite%2Fhttps%3Asafeisol.ru%3A443%2Fefficiency%2Fstatistics%2F%3FdeviceType%3DALL_DEVICES%26dateTo%3D2026-12-06%26dateFrom%3D2026-11-06%26period%3DDAY%26searchLocation%3DALL_LOCATIONS_ORGANIC%26tab%3Dstatistics&lang=ru&uid=1655553687"
+    },
+    {
+      "decoded_bytes": 4099458.0,
+      "duration_ms": 0.1,
+      "finished_at": 1796736346396.0,
+      "frame_id": "6317BCCDABB78833084651E5AB539E3D",
+      "from_cache": true,
+      "from_service_worker": true,
+      "id": "d4e2823eebf80:n29",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "10A42F5060EFC06914FAC55311FA0F74",
+      "method": "GET",
+      "mime_type": "application/javascript",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Script",
+      "response_body": {
+        "reason": "body_limit",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 142,
+      "started_at": 1796736346392.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/chat-static/telemessenger/_/3.8.3/web/app.js"
+    },
+    {
+      "decoded_bytes": 486266.0,
+      "duration_ms": 0.04,
+      "finished_at": 1796736346399.0,
+      "frame_id": "6317BCCDABB78833084651E5AB539E3D",
+      "from_cache": true,
+      "from_service_worker": true,
+      "id": "d4e2823eebf80:n30",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "10A42F5060EFC06914FAC55311FA0F74",
+      "method": "GET",
+      "mime_type": "text/css",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Stylesheet",
+      "response_body": {
+        "reason": "body_limit",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 147,
+      "started_at": 1796736346397.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/chat-static/telemessenger/_/3.8.3/web/info-panel.css"
+    },
+    {
+      "decoded_bytes": 610702.0,
+      "duration_ms": 0.07,
+      "finished_at": 1796736346403.0,
+      "frame_id": "6317BCCDABB78833084651E5AB539E3D",
+      "from_cache": true,
+      "from_service_worker": true,
+      "id": "d4e2823eebf80:n31",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "10A42F5060EFC06914FAC55311FA0F74",
+      "method": "GET",
+      "mime_type": "application/javascript",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Script",
+      "response_body": {
+        "reason": "body_limit",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 152,
+      "started_at": 1796736346400.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/chat-static/telemessenger/_/3.8.3/web/info-panel.chunk.js"
+    },
+    {
+      "decoded_bytes": 1925710.0,
+      "duration_ms": 0.04,
+      "finished_at": 1796736346406.0,
+      "frame_id": "6317BCCDABB78833084651E5AB539E3D",
+      "from_cache": true,
+      "from_service_worker": true,
+      "id": "d4e2823eebf80:n32",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "10A42F5060EFC06914FAC55311FA0F74",
+      "method": "GET",
+      "mime_type": "application/javascript",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Script",
+      "response_body": {
+        "reason": "body_limit",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 157,
+      "started_at": 1796736346404.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/chat-static/telemessenger/_/3.8.3/web/ui-additionals.chunk.js"
+    },
+    {
+      "decoded_bytes": 1672419.0,
+      "duration_ms": 0.08,
+      "finished_at": 1796736346415.0,
+      "frame_id": "6317BCCDABB78833084651E5AB539E3D",
+      "from_cache": true,
+      "from_service_worker": true,
+      "id": "d4e2823eebf80:n35",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "10A42F5060EFC06914FAC55311FA0F74",
+      "method": "GET",
+      "mime_type": "application/javascript",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Script",
+      "response_body": {
+        "reason": "body_limit",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 168,
+      "started_at": 1796736346411.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/chat-static/telemessenger/_/3.8.3/web/ui.chunk.js"
+    },
+    {
+      "decoded_bytes": 4540383.0,
+      "duration_ms": 0.16,
+      "finished_at": 1796736346418.0,
+      "frame_id": "6317BCCDABB78833084651E5AB539E3D",
+      "from_cache": true,
+      "from_service_worker": true,
+      "id": "d4e2823eebf80:n36",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "10A42F5060EFC06914FAC55311FA0F74",
+      "method": "GET",
+      "mime_type": "text/css",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Stylesheet",
+      "response_body": {
+        "reason": "body_limit",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 173,
+      "started_at": 1796736346416.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/chat-static/telemessenger/_/3.8.3/web/ui.css"
+    },
+    {
+      "decoded_bytes": 1405949.0,
+      "duration_ms": 0.06,
+      "finished_at": 1796736346425.0,
+      "frame_id": "6317BCCDABB78833084651E5AB539E3D",
+      "from_cache": true,
+      "from_service_worker": true,
+      "id": "d4e2823eebf80:n40",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "10A42F5060EFC06914FAC55311FA0F74",
+      "method": "GET",
+      "mime_type": "text/css",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Stylesheet",
+      "response_body": {
+        "reason": "body_limit",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 185,
+      "started_at": 1796736346423.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/chat-static/telemessenger/_/3.8.3/web/app.css"
+    },
+    {
+      "decoded_bytes": 137551.0,
+      "duration_ms": 12.89,
+      "finished_at": 1796736346570.0,
+      "frame_id": "6317BCCDABB78833084651E5AB539E3D",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n37",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "10A42F5060EFC06914FAC55311FA0F74",
+      "method": "GET",
+      "mime_type": "image/svg+xml",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Image",
+      "response_body": {
+        "reason": "non_text",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 205,
+      "started_at": 1796736346419.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/chat-static/telemessenger/_/icons.69c51dfb342359097d278598f0390e8d.svg"
+    },
+    {
+      "decoded_bytes": 110024.0,
+      "duration_ms": 963.01,
+      "finished_at": 1796736345777.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n1",
+      "initiator": "other",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "truncated",
+        "url": "complete"
+      },
+      "loader_id": "2344C6B2CACA5409F1E67CEC8AD132D0",
+      "method": "GET",
+      "mime_type": "text/html",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Document",
+      "response_body": {
+        "chars": 65536,
+        "reason": "body_limit",
+        "redacted": true,
+        "replay_safe": false,
+        "state": "truncated"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 214,
+      "started_at": 1796736344688.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 115148.0,
+      "truncated": true,
+      "url": "https://webmaster.yandex.ru/site/https:safeisol.ru:443/efficiency/statistics/?deviceType=ALL_DEVICES&dateTo=2026-12-06T00%3A00%3A00%2B03%3A00&dateFrom=2026-11-06T00%3A00%3A00%2B03%3A00&period=DAY&searchLocation=ALL_LOCATIONS_ORGANIC&tab=statistics"
+    },
+    {
+      "decoded_bytes": 39892.0,
+      "duration_ms": 0.07,
+      "finished_at": 1796736345605.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n2",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "2344C6B2CACA5409F1E67CEC8AD132D0",
+      "method": "GET",
+      "mime_type": "text/css",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Stylesheet",
+      "response_body": {
+        "chars": 39798,
+        "redacted": false,
+        "replay_safe": true,
+        "state": "available"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 216,
+      "started_at": 1796736345604.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/webmaster/webmaster/v3.3601.0-9455ec329060e05db0689a1900d93249527dc617/bundles/AppRoot.server.css"
+    },
+    {
+      "decoded_bytes": 43112.0,
+      "duration_ms": 0.11,
+      "finished_at": 1796736347057.0,
+      "frame_id": "6317BCCDABB78833084651E5AB539E3D",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n55",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "10A42F5060EFC06914FAC55311FA0F74",
+      "method": "GET",
+      "mime_type": "font/woff2",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Font",
+      "response_body": {
+        "reason": "non_text",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 235,
+      "started_at": 1796736347056.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/psf/mg-theme/fonts/YS%20Text/text-regular.woff2"
+    },
+    {
+      "decoded_bytes": 45100.0,
+      "duration_ms": 0.06,
+      "finished_at": 1796736347057.0,
+      "frame_id": "6317BCCDABB78833084651E5AB539E3D",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n56",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "10A42F5060EFC06914FAC55311FA0F74",
+      "method": "GET",
+      "mime_type": "font/woff2",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Font",
+      "response_body": {
+        "reason": "non_text",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 240,
+      "started_at": 1796736347057.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/psf/mg-theme/fonts/YS%20Text/text-bold.woff2"
+    },
+    {
+      "decoded_bytes": 260498.0,
+      "duration_ms": 178.52,
+      "finished_at": 1796736347065.0,
+      "frame_id": "6317BCCDABB78833084651E5AB539E3D",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n38",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "10A42F5060EFC06914FAC55311FA0F74",
+      "method": "GET",
+      "mime_type": "image/svg+xml",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Image",
+      "response_body": {
+        "reason": "non_text",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 243,
+      "started_at": 1796736346420.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/chat-static/telemessenger/_/icons-orbita.3c1faab8dbdd0068082ec1827b91eb64.svg"
+    },
+    {
+      "decoded_bytes": 142619.0,
+      "duration_ms": 0.1,
+      "finished_at": 1796736345776.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n4",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "2344C6B2CACA5409F1E67CEC8AD132D0",
+      "method": "GET",
+      "mime_type": "application/javascript",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Script",
+      "response_body": {
+        "chars": 65492,
+        "reason": "body_limit",
+        "redacted": true,
+        "replay_safe": false,
+        "state": "truncated"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 255,
+      "started_at": 1796736345775.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/react/18.2.0/react-with-dom.min.js"
+    },
+    {
+      "decoded_bytes": 359834.0,
+      "duration_ms": 26.67,
+      "finished_at": 1796736347074.0,
+      "frame_id": "6317BCCDABB78833084651E5AB539E3D",
+      "from_cache": true,
+      "from_service_worker": true,
+      "id": "d4e2823eebf80:n43",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "10A42F5060EFC06914FAC55311FA0F74",
+      "method": "GET",
+      "mime_type": "application/javascript",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Other",
+      "response_body": {
+        "reason": "body_limit",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 259,
+      "started_at": 1796736346559.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/chat-static/telemessenger/_/3.8.3/web/quick-access-panel.chunk.js"
+    },
+    {
+      "decoded_bytes": 38599.0,
+      "duration_ms": 0.12,
+      "finished_at": 1796736345919.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n10",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "2344C6B2CACA5409F1E67CEC8AD132D0",
+      "method": "GET",
+      "mime_type": "text/css",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Stylesheet",
+      "response_body": {
+        "chars": 38599,
+        "redacted": false,
+        "replay_safe": true,
+        "state": "available"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 265,
+      "started_at": 1796736345918.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/webmaster/webmaster/v3.3601.0-9455ec329060e05db0689a1900d93249527dc617/bundles/SeanStatisticsPage.desktop.css"
+    },
+    {
+      "decoded_bytes": 137551.0,
+      "duration_ms": 4.8,
+      "finished_at": 1796736347094.0,
+      "frame_id": "6317BCCDABB78833084651E5AB539E3D",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n51",
+      "initiator": " https://yastatic.net/s3/chat-static/telemessenger/_/3.8.3/web/app.js:1",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "10A42F5060EFC06914FAC55311FA0F74",
+      "method": "GET",
+      "mime_type": "image/svg+xml",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "XHR",
+      "response_body": {
+        "reason": "non_text",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 270,
+      "started_at": 1796736347048.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/chat-static/telemessenger/_/icons.69c51dfb342359097d278598f0390e8d.svg"
+    },
+    {
+      "decoded_bytes": 260498.0,
+      "duration_ms": 5.95,
+      "finished_at": 1796736347100.0,
+      "frame_id": "6317BCCDABB78833084651E5AB539E3D",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n52",
+      "initiator": " https://yastatic.net/s3/chat-static/telemessenger/_/3.8.3/web/app.js:1",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "10A42F5060EFC06914FAC55311FA0F74",
+      "method": "GET",
+      "mime_type": "image/svg+xml",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "XHR",
+      "response_body": {
+        "reason": "non_text",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 273,
+      "started_at": 1796736347048.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/chat-static/telemessenger/_/icons-orbita.3c1faab8dbdd0068082ec1827b91eb64.svg"
+    },
+    {
+      "decoded_bytes": 359834.0,
+      "duration_ms": 32.23,
+      "finished_at": 1796736347194.0,
+      "frame_id": "6317BCCDABB78833084651E5AB539E3D",
+      "from_cache": true,
+      "from_service_worker": true,
+      "id": "d4e2823eebf80:n54",
+      "initiator": "d.l https://yastatic.net/s3/chat-static/telemessenger/_/3.8.3/web/app.js:131",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "10A42F5060EFC06914FAC55311FA0F74",
+      "method": "GET",
+      "mime_type": "application/javascript",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Script",
+      "response_body": {
+        "reason": "body_limit",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 283,
+      "started_at": 1796736347048.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/chat-static/telemessenger/_/3.8.3/web/quick-access-panel.chunk.js"
+    },
+    {
+      "decoded_bytes": 240379.0,
+      "duration_ms": 0.09,
+      "finished_at": 1796736345920.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n11",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "2344C6B2CACA5409F1E67CEC8AD132D0",
+      "method": "GET",
+      "mime_type": "application/javascript",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Script",
+      "response_body": {
+        "chars": 65536,
+        "reason": "body_limit",
+        "redacted": true,
+        "replay_safe": false,
+        "state": "truncated"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 303,
+      "started_at": 1796736345919.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/webmaster/webmaster/v3.3601.0-9455ec329060e05db0689a1900d93249527dc617/bundles/SeanStatisticsPage.desktop.js"
+    },
+    {
+      "decoded_bytes": 2164.0,
+      "duration_ms": 2.42,
+      "finished_at": 1796736345945.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n12",
+      "initiator": "u.l https://yastatic.net/s3/webmaster/webmaster/v3.3601.0-9455ec329060e05db0689a1900d93249527dc617/bundles/SeanStatisticsPage.desktop.js:1",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "2344C6B2CACA5409F1E67CEC8AD132D0",
+      "method": "GET",
+      "mime_type": "application/javascript",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Script",
+      "response_body": {
+        "chars": 1696,
+        "redacted": false,
+        "replay_safe": true,
+        "state": "available"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 308,
+      "started_at": 1796736345944.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/webmaster/webmaster/v3.3601.0-9455ec329060e05db0689a1900d93249527dc617/bundles/6093.js"
+    },
+    {
+      "decoded_bytes": 43.0,
+      "duration_ms": 119.85,
+      "finished_at": 1796736346147.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n13",
+      "initiator": "rv https://yastatic.net/s3/webmaster/webmaster/v3.3601.0-9455ec329060e05db0689a1900d93249527dc617/bundles/_common_modules.js:6",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "2344C6B2CACA5409F1E67CEC8AD132D0",
+      "method": "POST",
+      "mime_type": "image/gif",
+      "request_body": {
+        "chars": 1,
+        "redacted": false,
+        "replay_safe": true,
+        "state": "available"
+      },
+      "resource_type": "Ping",
+      "response_body": {
+        "reason": "non_text",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 309,
+      "started_at": 1796736346051.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 227.0,
+      "truncated": false,
+      "url": "https://mc.yandex.ru/watch/52122583?browser-info=rn%3A494952%3Ac%3A1%3As%3A1536x864x24%3Aen%3Autf-8%3At%3A%D0%A1%D1%82%D0%B0%D1%82%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0%20%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D0%BE%D0%B2%20%E2%80%94%20https%3A%2F%2Fsafeisol.ru%20%E2%80%94%20%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81%20%D0%92%D0%B5%D0%B1%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80&rn=99556&page-url=https%3A%2F%2Fwebmaster.yandex.ru%2Fsite%2Fhttps%3Asafeisol.ru%3A443%2Fefficiency%2Fstatistics%2F%3FdeviceType%3DALL_DEVICES%26dateTo%3D2026-12-06T00%253A00%253A00%252B03%253A00%26dateFrom%3D2026-11-06T00%253A00%253A00%252B03%253A00%26period%3DDAY%26searchLocation%3DALL_LOCATIONS_ORGANIC%26tab%3Dstatistics&site-info=%7B%22serviceId%22%3A%2250%22%2C%22workspaceId%22%3A%22webmaster%22%2C%22orgId%22%3A%22undefined%22%2C%22version%22%3A%221.43.0%22%2C%22visitId%22%3A%22msngr_widget_fppg5v%22%7D"
+    },
+    {
+      "decoded_bytes": 210118.0,
+      "duration_ms": 0.58,
+      "finished_at": 1796736346053.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n15",
+      "initiator": "value https://yastatic.net/s3/webmaster/webmaster/v3.3601.0-9455ec329060e05db0689a1900d93249527dc617/bundles/_common_modules.js:6",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "2344C6B2CACA5409F1E67CEC8AD132D0",
+      "method": "GET",
+      "mime_type": "application/javascript",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Script",
+      "response_body": {
+        "chars": 65536,
+        "reason": "body_limit",
+        "redacted": true,
+        "replay_safe": false,
+        "state": "truncated"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 310,
+      "started_at": 1796736346053.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://mc.yandex.ru/metrika/tag.js"
+    },
+    {
+      "decoded_bytes": 535936.0,
+      "duration_ms": 689.77,
+      "finished_at": 1796736347327.0,
+      "frame_id": "6317BCCDABB78833084651E5AB539E3D",
+      "from_cache": true,
+      "from_service_worker": true,
+      "id": "d4e2823eebf80:n46",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "10A42F5060EFC06914FAC55311FA0F74",
+      "method": "GET",
+      "mime_type": "text/css",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Other",
+      "response_body": {
+        "reason": "body_limit",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 314,
+      "started_at": 1796736346560.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/chat-static/telemessenger/_/3.8.3/web/settings.css"
+    },
+    {
+      "duration_ms": 707.88,
+      "finished_at": 1796736347328.0,
+      "frame_id": "6317BCCDABB78833084651E5AB539E3D",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n47",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "10A42F5060EFC06914FAC55311FA0F74",
+      "method": "GET",
+      "mime_type": "font/woff2",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Other",
+      "response_body": {
+        "reason": "non_text",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 317,
+      "started_at": 1796736346560.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/home/fonts/ys/1/text-regular.woff2"
+    },
+    {
+      "decoded_bytes": 87847.0,
+      "duration_ms": 0.31,
+      "finished_at": 1796736346054.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n16",
+      "initiator": " https://yastatic.net/s3/webmaster/webmaster/v3.3601.0-9455ec329060e05db0689a1900d93249527dc617/bundles/_common_modules.js:6",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "2344C6B2CACA5409F1E67CEC8AD132D0",
+      "method": "GET",
+      "mime_type": "text/javascript",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Script",
+      "response_body": {
+        "chars": 65536,
+        "reason": "body_limit",
+        "redacted": true,
+        "replay_safe": false,
+        "state": "truncated"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 318,
+      "started_at": 1796736346054.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://surveys.yandex.ru/fb/widget.js"
+    },
+    {
+      "duration_ms": 748.68,
+      "finished_at": 1796736347374.0,
+      "frame_id": "6317BCCDABB78833084651E5AB539E3D",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n48",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "10A42F5060EFC06914FAC55311FA0F74",
+      "method": "GET",
+      "mime_type": "font/woff2",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Other",
+      "response_body": {
+        "reason": "non_text",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 322,
+      "started_at": 1796736346560.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/home/fonts/ys/1/text-bold.woff2"
+    },
+    {
+      "decoded_bytes": 56738.0,
+      "duration_ms": 0.87,
+      "finished_at": 1796736347958.0,
+      "frame_id": "6317BCCDABB78833084651E5AB539E3D",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n64",
+      "initiator": "$d https://yastatic.net/react/18.3.1/react-with-dom.min.js:47",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "10A42F5060EFC06914FAC55311FA0F74",
+      "method": "GET",
+      "mime_type": "image/png",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Image",
+      "response_body": {
+        "reason": "non_text",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 369,
+      "started_at": 1796736347957.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/chat-static/telemessenger/_/select_chat.7b1a029d30bc910ec9b5cf82232a9e4f.png"
+    },
+    {
+      "decoded_bytes": 91648.0,
+      "duration_ms": 269.8,
+      "finished_at": 1796736346561.0,
+      "frame_id": "6317BCCDABB78833084651E5AB539E3D",
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n18",
+      "initiator": " https://yastatic.net/s3/webmaster/webmaster/v3.3601.0-9455ec329060e05db0689a1900d93249527dc617/bundles/_common_modules.js:6",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "truncated",
+        "url": "complete"
+      },
+      "loader_id": "10A42F5060EFC06914FAC55311FA0F74",
+      "method": "GET",
+      "mime_type": "text/html",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Document",
+      "response_body": {
+        "chars": 65508,
+        "reason": "body_limit",
+        "redacted": true,
+        "replay_safe": false,
+        "state": "truncated"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 383,
+      "started_at": 1796736346056.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 38409.0,
+      "truncated": true,
+      "url": "https://yandex.ru/chat?config=production&build=chamb&lang=ru&parentOrigin=https%3A%2F%2Fwebmaster.yandex.ru&parentUrl=https%3A%2F%2Fwebmaster.yandex.ru&serviceId=50&workspaceId=webmaster&utm_source=widget&utm_medium=iframe&widgetId=msngr_widget_fppg5v&flags=disableNavigation%3D1%3BdisableChatList%3D0%3BnewHeader%3D1%3BembedButton%3D1%3Btheme%3Ddark%3BdisableChatHeader%3D0&protocolVersion=2&unreadCounterOtherGuid=b7744001-4306-9c0c-5e8a-b7af1fe80886&unreadWithCountChats=true&widgetVersion=1.43.0"
+    },
+    {
+      "decoded_bytes": 521322.0,
+      "duration_ms": 0.08,
+      "finished_at": 1796736375601.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n78",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "B99F8563E53FBC33383706A62523B161",
+      "method": "GET",
+      "mime_type": "text/css",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Stylesheet",
+      "response_body": {
+        "reason": "body_limit",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 469,
+      "started_at": 1796736375599.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/webmaster/webmaster/v3.3601.0-9455ec329060e05db0689a1900d93249527dc617/bundles/_common_modules.css"
+    },
+    {
+      "decoded_bytes": 3067344.0,
+      "duration_ms": 0.1,
+      "finished_at": 1796736375793.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n80",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "B99F8563E53FBC33383706A62523B161",
+      "method": "GET",
+      "mime_type": "application/javascript",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Script",
+      "response_body": {
+        "reason": "body_limit",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 481,
+      "started_at": 1796736375792.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/webmaster/webmaster/v3.3601.0-9455ec329060e05db0689a1900d93249527dc617/bundles/_common_translations.js"
+    },
+    {
+      "decoded_bytes": 41400.0,
+      "duration_ms": 0.11,
+      "finished_at": 1796736375797.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n81",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "B99F8563E53FBC33383706A62523B161",
+      "method": "GET",
+      "mime_type": "font/woff2",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Font",
+      "response_body": {
+        "reason": "non_text",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 487,
+      "started_at": 1796736375796.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/home/fonts/ys/3/text-regular.woff2"
+    },
+    {
+      "decoded_bytes": 49400.0,
+      "duration_ms": 0.06,
+      "finished_at": 1796736375797.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n82",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "B99F8563E53FBC33383706A62523B161",
+      "method": "GET",
+      "mime_type": "font/woff2",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Font",
+      "response_body": {
+        "reason": "non_text",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 492,
+      "started_at": 1796736375797.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/home/fonts/ys/3/text-medium.woff2"
+    },
+    {
+      "decoded_bytes": 49044.0,
+      "duration_ms": 0.07,
+      "finished_at": 1796736375798.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n83",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "B99F8563E53FBC33383706A62523B161",
+      "method": "GET",
+      "mime_type": "font/woff2",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Font",
+      "response_body": {
+        "reason": "non_text",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 497,
+      "started_at": 1796736375797.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/home/fonts/ys/3/text-bold.woff2"
+    },
+    {
+      "decoded_bytes": 2605330.0,
+      "duration_ms": 0.09,
+      "finished_at": 1796736375841.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_cache": true,
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n84",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "B99F8563E53FBC33383706A62523B161",
+      "method": "GET",
+      "mime_type": "application/javascript",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Script",
+      "response_body": {
+        "reason": "body_limit",
+        "state": "omitted"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 502,
+      "started_at": 1796736375841.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/webmaster/webmaster/v3.3601.0-9455ec329060e05db0689a1900d93249527dc617/bundles/_common_modules.js"
+    },
+    {
+      "decoded_bytes": 573.0,
+      "duration_ms": 340.35,
+      "finished_at": 1796736347067.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n19",
+      "initiator": " https://yastatic.net/s3/webmaster/webmaster/v3.3601.0-9455ec329060e05db0689a1900d93249527dc617/bundles/_common_modules.js:6",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "2344C6B2CACA5409F1E67CEC8AD132D0",
+      "method": "POST",
+      "mime_type": "application/json",
+      "request_body": {
+        "chars": 831,
+        "redacted": false,
+        "replay_safe": true,
+        "state": "available"
+      },
+      "resource_type": "Fetch",
+      "response_body": {
+        "chars": 573,
+        "redacted": false,
+        "replay_safe": true,
+        "state": "available"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 504,
+      "started_at": 1796736346094.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 839.0,
+      "truncated": false,
+      "url": "https://webmaster.yandex.ru/gate/sean-groups-statistics/aggregate/"
+    },
+    {
+      "decoded_bytes": 244.0,
+      "duration_ms": 144.88,
+      "finished_at": 1796736346272.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n20",
+      "initiator": " https://yastatic.net/s3/webmaster/webmaster/v3.3601.0-9455ec329060e05db0689a1900d93249527dc617/bundles/_common_modules.js:6",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "2344C6B2CACA5409F1E67CEC8AD132D0",
+      "method": "POST",
+      "mime_type": "application/json",
+      "request_body": {
+        "chars": 446,
+        "redacted": false,
+        "replay_safe": true,
+        "state": "available"
+      },
+      "resource_type": "Fetch",
+      "response_body": {
+        "chars": 244,
+        "redacted": false,
+        "replay_safe": true,
+        "state": "available"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 506,
+      "started_at": 1796736346124.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 510.0,
+      "truncated": false,
+      "url": "https://webmaster.yandex.ru/gate/sites/suggest2/"
+    },
+    {
+      "duration_ms": 420.03,
+      "finished_at": 1796736347066.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n21",
+      "initiator": "vh https://mc.yandex.ru/metrika/tag.js:108",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "2344C6B2CACA5409F1E67CEC8AD132D0",
+      "method": "POST",
+      "mime_type": "text/plain",
+      "request_body": {
+        "chars": 6146,
+        "redacted": false,
+        "replay_safe": true,
+        "state": "available"
+      },
+      "resource_type": "Other",
+      "response_body": {
+        "chars": 0,
+        "redacted": false,
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 507,
+      "started_at": 1796736346148.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 107.0,
+      "truncated": false,
+      "url": "https://csp.yandex.net/csp?from=webmaster.yandex.ru&project=webmaster"
+    },
+    {
+      "duration_ms": 419.7,
+      "finished_at": 1796736347067.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n22",
+      "initiator": " https://mc.yandex.ru/metrika/tag.js:110",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "2344C6B2CACA5409F1E67CEC8AD132D0",
+      "method": "POST",
+      "mime_type": "text/plain",
+      "request_body": {
+        "chars": 6146,
+        "redacted": false,
+        "replay_safe": true,
+        "state": "available"
+      },
+      "resource_type": "Other",
+      "response_body": {
+        "chars": 0,
+        "redacted": false,
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 508,
+      "started_at": 1796736346151.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 107.0,
+      "truncated": false,
+      "url": "https://csp.yandex.net/csp?from=webmaster.yandex.ru&project=webmaster"
+    },
+    {
+      "duration_ms": 430.61,
+      "finished_at": 1796736347076.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n24",
+      "initiator": "nh https://mc.yandex.ru/metrika/tag.js:105",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "2344C6B2CACA5409F1E67CEC8AD132D0",
+      "method": "POST",
+      "mime_type": "text/plain",
+      "request_body": {
+        "chars": 6179,
+        "redacted": false,
+        "replay_safe": true,
+        "state": "available"
+      },
+      "resource_type": "Other",
+      "response_body": {
+        "chars": 0,
+        "redacted": false,
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 509,
+      "started_at": 1796736346166.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 107.0,
+      "truncated": false,
+      "url": "https://csp.yandex.net/csp?from=webmaster.yandex.ru&project=webmaster"
+    },
+    {
+      "decoded_bytes": 58.0,
+      "duration_ms": 281.0,
+      "finished_at": 1796736347074.0,
+      "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+      "from_service_worker": false,
+      "id": "d4e2823eebf80:n26",
+      "initiator": "i https://surveys.yandex.ru/fb/widget.js:1",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "2344C6B2CACA5409F1E67CEC8AD132D0",
+      "method": "GET",
+      "mime_type": "application/json",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Fetch",
+      "response_body": {
+        "chars": 58,
+        "redacted": false,
+        "replay_safe": true,
+        "state": "available"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 510,
+      "started_at": 1796736346172.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 293.0,
+      "truncated": false,
+      "url": "https://surveys.yandex.ru/api/v0/feedback/survey/suitable?owner_id=a83c87cb-8e57-4834-ac33-ac63b511f310&source_url=https%3A%2F%2Fwebmaster.yandex.ru%2Fsite%2Fhttps%3Asafeisol.ru%3A443%2Fefficiency%2Fstatistics%2F%3FdeviceType%3DALL_DEVICES%26dateTo%3D2026-12-06%26dateFrom%3D2026-11-06%26period%3DDAY%26searchLocation%3DALL_LOCATIONS_ORGANIC%26tab%3Dstatistics&lang=ru&uid=1655553687"
+    },
+    {
+      "decoded_bytes": 55285.0,
+      "duration_ms": 0.05,
+      "finished_at": 1796736346409.0,
+      "frame_id": "6317BCCDABB78833084651E5AB539E3D",
+      "from_cache": true,
+      "from_service_worker": true,
+      "id": "d4e2823eebf80:n33",
+      "initiator": "parser",
+      "integrity": {
+        "metadata": "complete",
+        "response_headers": "complete",
+        "url": "complete"
+      },
+      "loader_id": "10A42F5060EFC06914FAC55311FA0F74",
+      "method": "GET",
+      "mime_type": "text/css",
+      "request_body": {
+        "replay_safe": true,
+        "state": "empty"
+      },
+      "resource_type": "Stylesheet",
+      "response_body": {
+        "chars": 55283,
+        "redacted": false,
+        "replay_safe": true,
+        "state": "available"
+      },
+      "run_id": "d4e2823eebf80",
+      "sequence": 511,
+      "started_at": 1796736346407.0,
+      "state": "complete",
+      "status": 200,
+      "transfer_bytes": 0.0,
+      "truncated": false,
+      "url": "https://yastatic.net/s3/chat-static/telemessenger/_/3.8.3/web/ui-additionals.css"
+    }
+  ],
+  "run": {
+    "active_rules": 0,
+    "coverage": [
+      "from_start",
+      "task_tab",
+      "text_bodies_bounded",
+      "time_window_not_causality",
+      "page_main_frame",
+      "worker_targets_not_captured",
+      "manual_main_frame_only",
+      "initial_load_not_recorded"
+    ],
+    "dropped_console": 0,
+    "dropped_operations": 0,
+    "dropped_requests": 0,
+    "environment": {
+      "extension_version": "0.6.0",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+    },
+    "errors": 24,
+    "id": "d4e2823eebf80",
+    "name": "wm-verify",
+    "next_since": 1829,
+    "operations": 5,
+    "requests": 290,
+    "saved_at": 1796736451134.0,
+    "session_id": "sooh",
+    "started_at": 1796736344387.0,
+    "state": "capturing",
+    "storage": {
+      "bytes": 4670982,
+      "dropped": 0,
+      "pins": 0,
+      "requests": 290
+    },
+    "tab_id": 1109084967,
+    "url": "https://webmaster.yandex.ru/site/https:safeisol.ru:443/efficiency/statistics/?deviceType=ALL_DEVICES&dateTo=2026-12-06&dateFrom=2026-11-06&period=DAY&searchLocation=ALL_LOCATIONS_ORGANIC&tab=statistics"
+  },
+  "session_id": "sooh",
+  "truncated": true
+}

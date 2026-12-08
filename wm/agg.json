@@ -1,0 +1,86 @@
+﻿{
+  "output": {
+    "budget": 65536,
+    "omitted": [],
+    "truncated": false
+  },
+  "request": {
+    "decoded_bytes": 573.0,
+    "duration_ms": 340.35,
+    "finished_at": 1796736347067.0,
+    "frame_id": "70161A2B284CE807D7CAFB83E25E9576",
+    "from_service_worker": false,
+    "id": "d4e2823eebf80:n19",
+    "initiator": " https://yastatic.net/s3/webmaster/webmaster/v3.3601.0-9455ec329060e05db0689a1900d93249527dc617/bundles/_common_modules.js:6",
+    "integrity": {
+      "metadata": "complete",
+      "response_headers": "complete",
+      "url": "complete"
+    },
+    "loader_id": "2344C6B2CACA5409F1E67CEC8AD132D0",
+    "method": "POST",
+    "mime_type": "application/json",
+    "request_body": {
+      "chars": 831,
+      "redacted": false,
+      "replay_safe": true,
+      "state": "available"
+    },
+    "resource_type": "Fetch",
+    "response_body": {
+      "chars": 573,
+      "offset": 0,
+      "redacted": false,
+      "replay_safe": true,
+      "state": "available",
+      "text": "{\"response\":{\"tableData\":{\"data\":[{\"total-shows-count\":{\"value\":189,\"difference\":94},\"total-clicks-count\":{\"value\":17,\"difference\":12},\"total-ctr\":{\"value\":8.994708994708994,\"difference\":3.7315510999721524},\"group\":{\"groupId\":\"ALL_QUERIES\",\"specialGroup\":\"ALL_QUERIES\",\"userQueriesCount\":0}},{\"total-shows-count\":{\"value\":0,\"difference\":0},\"total-clicks-count\":{\"value\":0,\"difference\":0},\"total-ctr\":{},\"group\":{\"groupId\":\"SELECTED_QUERIES\",\"specialGroup\":\"SELECTED_QUERIES\",\"userQueriesCount\":0}}],\"fields\":[\"group\",\"total-shows-count\",\"total-clicks-count\",\"total-ctr\"]}}}"
+    },
+    "run_id": "d4e2823eebf80",
+    "sequence": 280,
+    "started_at": 1796736346094.0,
+    "state": "complete",
+    "status": 200,
+    "transfer_bytes": 839.0,
+    "truncated": false,
+    "url": "https://webmaster.yandex.ru/gate/sean-groups-statistics/aggregate/"
+  },
+  "run": {
+    "active_rules": 0,
+    "coverage": [
+      "from_start",
+      "task_tab",
+      "text_bodies_bounded",
+      "time_window_not_causality",
+      "page_main_frame",
+      "worker_targets_not_captured",
+      "manual_main_frame_only",
+      "initial_load_not_recorded"
+    ],
+    "dropped_console": 0,
+    "dropped_operations": 0,
+    "dropped_requests": 0,
+    "environment": {
+      "extension_version": "0.6.0",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+    },
+    "errors": 6,
+    "id": "d4e2823eebf80",
+    "name": "wm-verify",
+    "next_since": 450,
+    "operations": 1,
+    "requests": 75,
+    "saved_at": 1796736364129.0,
+    "session_id": "sooh",
+    "started_at": 1796736344387.0,
+    "state": "capturing",
+    "storage": {
+      "bytes": 1196137,
+      "dropped": 0,
+      "pins": 0,
+      "requests": 75
+    },
+    "tab_id": 1109084967,
+    "url": "https://webmaster.yandex.ru/site/https:safeisol.ru:443/efficiency/statistics/?deviceType=ALL_DEVICES&dateTo=2026-12-06&dateFrom=2026-11-06&period=DAY&searchLocation=ALL_LOCATIONS_ORGANIC&tab=statistics"
+  },
+  "session_id": "sooh"
+}

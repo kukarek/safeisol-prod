@@ -1,0 +1,96 @@
+﻿@vom 1
+@view 672x722
+@layers 1 focus=L1
+L1 page
+  RootWebArea "Статистика запросов — https://safeisol.ru — Яндекс Вебмастер"
+    banner
+      @e1 button "Открыть меню"
+      @e2 link
+      @e3 combobox "https://safeisol.ru" placeholder="https://safeisol.ru" [has-submenu]
+      @e4 link
+    heading "Статистика поисковых запросов"
+      StaticText "Статистика поисковых запросов"
+    group
+      @e5 button "Скачать таблицу"
+      @e6 button "Клики"
+      @e7 button "Показы"
+      @e8 button "Ср.позиция"
+    @e9 link [→ yandex.ru]
+    radiogroup "Статистика по группам Группы запросов"
+      LabelText "Статистика по группам"
+        @e10 radio "Статистика по группам" [checked] ="statistics"
+        StaticText "Статистика по группам"
+      LabelText "Группы запросов"
+        @e11 radio "Группы запросов" [unchecked] ="groups"
+    @e46 button
+    @e47 button "Попробовать"
+    StaticText "Группы запросов — под рукой"
+    StaticText "Теперь они живут прямо в Статистике запросов: собирайте, правьте и сравнивайте группы, не переключаясь между разделами"
+    @e12 combobox "Регион или страна" placeholder="Регион или страна" [has-submenu]
+    group
+      @e13 combobox "Показатель: не выбран" ="Показатель: не выбран" [custom-dropdown: click to open]
+    group
+      @e14 combobox "Группа: не выбрана" ="Группа: не выбрана" [custom-dropdown: click to open]
+    group
+      @e15 combobox "Все устройства" ="Все устройства" [custom-dropdown: click to open]
+    group
+      @e16 combobox "Выберите диапазон дат" placeholder="Выберите диапазон дат" ="⁦⁨06⁩⁨ ⁩⁨ноябрь⁩⁨ ⁩⁨2026⁩⁨ — ⁩⁨06⁩⁨ ⁩⁨декабрь⁩⁨ ⁩⁨2026⁩⁩" [has-submenu]
+      @e17 button "Календарь" [has-submenu]
+    group
+      @e18 combobox "Детализация: по дням" ="Детализация: по дням" [custom-dropdown: click to open]
+    @e19 button "Все запросы" [ctx: Статистика поисковых запросов Скачать таблицу Статистика по группам Группы запросов Все запросы Группа запросов Показы Клики CTR, % Все запросы 189 94 17 12 8,99 3,73 Скачать таблицу]
+    StaticText "Все запросы"
+    table "Группа запросов Показы Клики CTR, % Все запросы 189 94 17 12 8,99 3,73 Скачать таблицу"
+      rowgroup "Группа запросов Показы Клики CTR, %"
+        row "Группа запросов Показы Клики CTR, %"
+          columnheader "Группа запросов"
+            @e20 button
+            StaticText "Группа запросов"
+          @e21 button "Показы" [ctx: Группа запросов Показы Клики CTR, %]
+            @e22 button "Показы" [ctx: Группа запросов Показы Клики CTR, %]
+            @e23 button "Показы" [ctx: Группа запросов Показы Клики CTR, %]
+            @e24 button "Показы" [ctx: Группа запросов Показы Клики CTR, %]
+          @e25 button "Клики" [ctx: Группа запросов Показы Клики CTR, %]
+            @e26 button "Клики" [ctx: Группа запросов Показы Клики CTR, %]
+            @e27 button "Клики" [ctx: Группа запросов Показы Клики CTR, %]
+            @e28 button "Клики" [ctx: Группа запросов Показы Клики CTR, %]
+          @e29 button "CTR, %" [ctx: Группа запросов Показы Клики CTR, %]
+            @e30 button "CTR, %" [ctx: Группа запросов Показы Клики CTR, %]
+            @e31 button "CTR, %" [ctx: Группа запросов Показы Клики CTR, %]
+            @e32 button "CTR, %" [ctx: Группа запросов Показы Клики CTR, %]
+        row
+          cell
+          cell
+          cell
+          cell
+      row "Все запросы 189 94 17 12 8,99 3,73"
+        cell "Все запросы"
+          @e33 button "Все запросы" [ctx: Все запросы 189 94 17 12 8,99 3,73]
+          @e34 button "Все запросы" [ctx: Все запросы 189 94 17 12 8,99 3,73]
+        cell "189 94"
+        cell "17 12"
+        cell "8,99 3,73"
+      rowgroup "Скачать таблицу"
+        row "Скачать таблицу"
+          cell "Скачать таблицу XLS CSV"
+            StaticText "Скачать таблицу"
+            @e35 button "XLS"
+            @e36 button "CSV"
+    group
+      @e37 link "Блог"
+      @e38 link "Пользовательское соглашение" [→ yandex.ru]
+      @e39 link "Политика конфиденциальности" [→ yandex.ru]
+      @e40 link "Правила рекомендаций" [→ yandex.ru]
+    group
+      @e41 link "RU" [→ yandex.ru]
+      @e42 link "EN" [→ yandex.ru]
+    StaticText "©"
+    StaticText "2004"
+    StaticText "–"
+    StaticText "2026"
+    @e43 link "ООО «Яндекс»" [→ ya.ru]
+    @e44 button "Статистика поисковых запросов Скачать таблицу Статистика по группам Группы запросов Все запросы Группа запросов Показы Клики CTR, % Все запросы 189 94 17 12 8,99 3,73 Скачать таблицу © 2004 – 2026 Напишите нам 0 Не удалось загрузить чат Попробовать ещё раз Нет доступа к cookie. Подтвердите переход на новую страницу"
+    @e45 link "Напишите нам 0"
+    Iframe
+      @e48 button "Выберите чат, в который хотите написать"
+@warning geometry incomplete: some page or frame content has no top-level coordinates.
