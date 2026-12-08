@@ -22,6 +22,9 @@ services:
     env_file:
       - .env
     volumes:
+      # Код берём из git-чекаута на сервере, а не из образа: деплой — это
+      # git pull + restart, пересборка нужна только при смене зависимостей.
+      - .:/app:ro
       - static_volume:/app/staticfiles
       - ./logs:/var/log/django
     command: gunicorn -c gunicorn.conf.py safeisol.wsgi:application
@@ -34,6 +37,7 @@ services:
     env_file:
       - .env
     volumes:
+      - .:/app:ro
       - ./logs:/var/log/django
     command: celery -A safeisol worker -l info
     depends_on:
