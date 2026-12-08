@@ -57,13 +57,13 @@
             }
         }
         </script>
-        <link type="text/css" href="{% static 'main/css/base.css' %}?v=20261208a" rel="stylesheet">
-        <link type="text/css" href="{% static 'main/css/breadcrumbs.css' %}?v=20261208a" rel="stylesheet">
-        <link type="text/css" href="{% static 'main/css/header.css' %}?v=20261208a" rel="stylesheet">
-        <link type="text/css" href="{% static 'main/css/complete_projects.css' %}?v=20261208a" rel="stylesheet">
-        <link type="text/css" href="{% static 'main/css/adaptive.css' %}?v=20261208a" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/base.css' %}?v=20261210m" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/breadcrumbs.css' %}?v=20261210m" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/header.css' %}?v=20261210m" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/complete_projects.css' %}?v=20261210m" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/adaptive.css' %}?v=20261210m" rel="stylesheet">
         <link rel="icon" href="{% static 'main/media/logo-ico.png' %}" type="image/x-icon">
-        <link type="text/css" href="{% static 'main/css/ui.css' %}?v=20261208a" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/ui.css' %}?v=20261210m" rel="stylesheet">
 </head>
 
     <body>
@@ -74,11 +74,31 @@
 
         <div class="content">
             
-            <div class="container">
+            <div class="container projects-head">
                 <h1 class="section-title">Выполненные проекты</h1>
+
+                {% if page_obj.paginator.num_pages > 1 %}
+                <nav class="pager" aria-label="Страницы выполненных проектов">
+                    {% if page_obj.has_previous %}
+                    <a class="pager__arrow" href="?page={{ page_obj.previous_page_number }}" aria-label="Предыдущая страница">&lsaquo;</a>
+                    {% endif %}
+                    {% for num in page_range %}
+                        {% if num == page_ellipsis %}
+                        <span class="pager__dots">&hellip;</span>
+                        {% elif num == page_obj.number %}
+                        <span class="pager__page is-active">{{ num }}</span>
+                        {% else %}
+                        <a class="pager__page" href="?page={{ num }}">{{ num }}</a>
+                        {% endif %}
+                    {% endfor %}
+                    {% if page_obj.has_next %}
+                    <a class="pager__arrow" href="?page={{ page_obj.next_page_number }}" aria-label="Следующая страница">&rsaquo;</a>
+                    {% endif %}
+                </nav>
+                {% endif %}
             </div>
 
-            <div class="container tile_goods" style="justify-content: left;">
+            <div class="container tile_goods">
                 {% for product in products %}
                 <div class="product">
                     <div class="product-img-block">
@@ -87,16 +107,6 @@
                 </div>
                 {% endfor %}          
             </div>  
-            <div class="container">
-                <div class="pagination">
-                {% if page_obj.has_previous %}
-                    <a href="?page={{ page_obj.previous_page_number }}" class="previous">‹ Предыдущая</a>
-                {% endif %}
-                {% if page_obj.has_next %}
-                    <a href="?page={{ page_obj.next_page_number }}" class="next">Следующая ›</a>
-                {% endif %}
-                </div>  
-            </div>
         </div>
 
         <!-- Модальное окно -->
@@ -108,10 +118,10 @@
 
         {% footer %}
 
-        <script src="{% static 'main/js/base.js' %}?v=20261208a"></script>
-        <script src="{% static 'main/js/header.js' %}?v=20261208a"></script>
-        <script src="{% static 'main/js/complete_projects.js' %}?v=20261208a"></script>
-        <script src="{% static 'main/js/tracker.js' %}?v=20261208a"></script>
+        <script src="{% static 'main/js/base.js' %}?v=20261210m"></script>
+        <script src="{% static 'main/js/header.js' %}?v=20261210m"></script>
+        <script src="{% static 'main/js/complete_projects.js' %}?v=20261210m"></script>
+        <script src="{% static 'main/js/tracker.js' %}?v=20261210m"></script>
 
     </body>
 

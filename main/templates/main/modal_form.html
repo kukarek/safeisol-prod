@@ -4,7 +4,8 @@
 
 <div id="modal-form" class="modal-form">
     <div class="modal-form-content">
-        <h2 style="font-size: 30px;">Оставить заявку</h2>
+        <button type="button" class="close-form" id="closeFormBtn" aria-label="Закрыть форму">&times;</button>
+        <h2 style="font-size: clamp(22px, 5vw, 30px); margin: 0 0 12px;">Оставить заявку</h2>
         <form id="contactForm">
             {% csrf_token %}
             <input type="text" name="name" placeholder="Имя" required>

@@ -78,5 +78,23 @@ window.addEventListener('load', function() {
 const sidebar = document.getElementById('mob-panel-nav');
 
 function toggleMobSidebar() {
-    sidebar.classList.toggle('active');
+    const opened = sidebar.classList.toggle('active');
+    // пока меню открыто — страница под ним не прокручивается
+    document.body.style.overflow = opened ? 'hidden' : '';
 }
+
+// Панель «Оставить заявку» / звонок не должна висеть под подвалом:
+// как только футер появляется на экране — убираем её.
+document.addEventListener('DOMContentLoaded', () => {
+    const cta = document.querySelector('.product-cta');
+    const footer = document.querySelector('.footer');
+    if (!cta || !footer || !('IntersectionObserver' in window)) return;
+
+    const io = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            document.body.classList.toggle('is-at-footer', entry.isIntersecting);
+        });
+    }, { rootMargin: '0px 0px 0px 0px' });
+
+    io.observe(footer);
+});

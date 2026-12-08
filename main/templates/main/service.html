@@ -41,13 +41,13 @@
         <meta name="twitter:title" content="{{ service.name }} — SAFEISOL">
         <meta name="twitter:description" content="{{ service.name }}. Профессиональные услуги по теплоизоляции.">
 
-        <link type="text/css" href="{% static 'main/css/base.css' %}?v=20261208a" rel="stylesheet">
-        <link type="text/css" href="{% static 'main/css/service.css' %}?v=20261208a" rel="stylesheet">
-        <link type="text/css" href="{% static 'main/css/breadcrumbs.css' %}?v=20261208a" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/base.css' %}?v=20261210m" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/service.css' %}?v=20261210m" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/breadcrumbs.css' %}?v=20261210m" rel="stylesheet">
         <link rel="icon" href="{% static 'main/media/logo-ico.png' %}" type="image/x-icon">
-        <link type="text/css" href="{% static 'main/css/header.css' %}?v=20261208a" rel="stylesheet">
-        <link type="text/css" href="{% static 'main/css/modal_form.css' %}?v=20261208a" rel="stylesheet">
-        <link type="text/css" href="{% static 'main/css/adaptive.css' %}?v=20261208a" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/header.css' %}?v=20261210m" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/modal_form.css' %}?v=20261210m" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/adaptive.css' %}?v=20261210m" rel="stylesheet">
 
 
         <!-- Schema.org Service -->
@@ -69,7 +69,7 @@
             }
         }
         </script>
-        <link type="text/css" href="{% static 'main/css/ui.css' %}?v=20261208a" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/ui.css' %}?v=20261210m" rel="stylesheet">
 </head>
 
     <body>
@@ -87,10 +87,12 @@
                 <div class="service-description">
                     {% for item in service.content %}
                     {% if item.type == "paragraph" %}
-                    <p class="paragraph">{{ item.value }}</p>
+                    <div class="text-card{% if forloop.first %} text-card--lead{% endif %}">
+                        <p class="paragraph">{{ item.value }}</p>
+                    </div>
                     {% else %}
-                    <div class="list">
-                        <p class="paragraph">{{ item.value.title }}</p>
+                    <div class="text-card">
+                        <p class="paragraph text-card__title">{{ item.value.title }}</p>
                         <ul>
                             {% for li in item.value.values %}
                             <li>{{ li }}</li>
@@ -108,10 +110,10 @@
 
         {% footer %}
 
-        <script src="{% static 'main/js/base.js' %}?v=20261208a"></script>
-        <script src="{% static 'main/js/modal_form.js' %}?v=20261208a"></script>
-        <script src="{% static 'main/js/header.js' %}?v=20261208a"></script>
-        <script src="{% static 'main/js/tracker.js' %}?v=20261208a"></script>
+        <script src="{% static 'main/js/base.js' %}?v=20261210m"></script>
+        <script src="{% static 'main/js/modal_form.js' %}?v=20261210m"></script>
+        <script src="{% static 'main/js/header.js' %}?v=20261210m"></script>
+        <script src="{% static 'main/js/tracker.js' %}?v=20261210m"></script>
 
         {% include 'main/modal_form.html' %}
     </body>

@@ -5,6 +5,26 @@
    Задача файла: аккуратный десктоп и «дорогая» мобильная версия.
    ========================================================================== */
 
+/* Рукописный шрифт для слогана. Лежит локально, поэтому не зависит
+   от внешних CDN и не добавляет DNS/TLS-задержек. */
+@font-face {
+    font-family: "Marck Script";
+    src: url("../media/fonts/marck-script-cyr.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+    font-family: "Marck Script";
+    src: url("../media/fonts/marck-script-lat.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    unicode-range: U+0000-00FF, U+0100-02BA, U+2000-206F, U+20AC, U+2122, U+2191, U+2193;
+}
+
 :root {
     --brand: #d23a05;
     --brand-dark: #ad2f04;
@@ -57,10 +77,8 @@ img {
     border-radius: 4px;
 }
 
-.container {
-    max-width: var(--container);
-    width: 92%;
-}
+/* Ширина контейнера остаётся прежней (base.css: 1140px / 90%) —
+   под неё сверстана исходная шапка. */
 
 /* Подвал всегда прижат к низу, но без искусственной пустоты в 77vh */
 .content {
@@ -80,6 +98,7 @@ img {
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    box-sizing: border-box;
     width: auto;
     min-width: 200px;
     height: 52px;
@@ -127,183 +146,51 @@ img {
     color: var(--brand);
 }
 
-/* ---------- Шапка ---------- */
-
-.header {
-    background: #fff;
-    z-index: 1000;
-}
-
-/* Декоративная подложка больше не нужна: под шапкой идёт навбар */
-.header::before {
-    display: none;
-}
-
-.header-info {
-    background-repeat: no-repeat;
-    background-position: left center;
-    background-size: 100% auto;
-    width: 100%;
-    height: auto;
-    aspect-ratio: 2400 / 260;
-    max-height: 140px;
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-    gap: clamp(14px, 2vw, 30px);
-    padding-right: 4px;
-    box-sizing: border-box;
-}
-
-.header-phone-contact,
-.header-mail-contact {
-    margin: 0;
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-}
-
-.header-phone-link,
-.header-mail-link {
-    font-size: clamp(15px, 1.25vw, 18px);
-    font-weight: 600;
-    color: var(--ink);
-    white-space: nowrap;
-}
-
-.header-phone-link:hover,
-.header-mail-link:hover {
-    color: var(--brand);
-}
-
-.header-phone-contact:hover .phone-svg-path,
-.header-mail-contact:hover .mail-svg-path {
-    fill: var(--brand);
-}
-
-.flag {
-    margin: 0;
-}
-
-.flag img {
-    width: 28px;
-    height: 20px;
-    border-radius: 3px;
-    object-fit: cover;
-    box-shadow: 0 0 0 1px var(--line);
-}
-
-.header-search__btn {
-    margin: 0;
-    padding: 6px;
-    line-height: 0;
-    border-radius: 10px;
-    transition: background-color .2s var(--ease);
-}
-
-.header-search__btn:hover {
-    background: var(--surface-2);
-}
-
-.header-search__btn svg {
-    width: 22px;
-    height: 22px;
-}
-
-/* Иконка телефона в мобильной шапке: на десктопе не нужна */
-.header-phone-mobile {
-    display: none;
-}
-
-/* Навигация */
-
-.navbar {
-    background: #fff;
-    padding: 0;
-    border-top: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
-    box-shadow: 0 6px 18px -16px rgba(16, 24, 40, .45);
-}
-
-.navbar.fixed {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    z-index: 1200;
-}
-
-.header-ul {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: clamp(6px, 1.6vw, 26px);
-}
-
-.header-li {
-    margin: 0;
-}
-
-.navbar-a,
-.navbar-a-selected {
-    display: inline-block;
-    margin: 0;
-    padding: 14px 2px;
-    font-size: clamp(14px, 1.05vw, 15.5px);
-    font-weight: 600;
-    color: var(--ink-2);
-    letter-spacing: -.01em;
-}
-
-.navbar-a::after {
-    margin: 6px auto 0;
-    height: 2px;
-    border-radius: 2px;
-}
-
-.navbar-a-selected {
-    color: var(--brand);
-}
-
 /* ---------- Главный баннер ---------- */
 
+/* Узкая полоса вместо высокого блока: фото остаётся фоном,
+   а заголовок читается как слоган. */
 .main-slide {
     position: relative;
     max-height: none;
-    height: clamp(220px, 24vw, 360px);
-    margin-bottom: clamp(24px, 4vw, 44px);
+    height: clamp(96px, 8.5vw, 130px);
+    margin-bottom: clamp(20px, 3vw, 34px);
     align-items: center;
     justify-content: center;
     overflow: hidden;
     background-color: #2b3138;
     background-size: cover;
-    background-position: center 40%;
+    background-position: center 45%;
 }
 
 .main-slide::after {
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(90deg, rgba(12, 16, 22, .78) 0%, rgba(12, 16, 22, .45) 45%, rgba(12, 16, 22, .18) 100%);
+    background: linear-gradient(90deg, rgba(12, 16, 22, .82) 0%, rgba(12, 16, 22, .5) 50%, rgba(12, 16, 22, .22) 100%);
 }
 
 .main-text {
     position: relative;
     z-index: 2;
-    margin: 0;
-    padding: 0 5%;
-    text-align: center;
+    width: 90%;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0;
+    text-align: left;
 }
 
 .main-title {
     margin: 0;
-    font-family: inherit;
-    font-size: clamp(28px, 3.6vw, 52px) !important;
-    font-weight: 800;
-    line-height: 1.12;
-    letter-spacing: -.03em;
+    font-family: "Marck Script", "Segoe Script", "Brush Script MT", cursive;
+    font-size: clamp(26px, 2.9vw, 46px) !important;
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: 0;
+    text-transform: none;
+    text-align: left;
     color: #fff;
-    text-shadow: 0 4px 26px rgba(0, 0, 0, .45);
+    text-shadow: 0 3px 22px rgba(0, 0, 0, .6);
 }
 
 /* ---------- Блоки главной ---------- */
@@ -318,8 +205,17 @@ img {
 
 .about-block {
     padding-top: clamp(24px, 3vw, 44px);
-    margin: clamp(36px, 5vw, 64px) 0 clamp(28px, 4vw, 48px);
+    margin: clamp(36px, 5vw, 64px) 0 0;
     border-top: 1px solid var(--line);
+}
+
+/* Заголовок и текст в двух колонках с предсказуемым зазором,
+   а не «разъезжающиеся» по краям через space-between */
+.about-block .container {
+    display: grid;
+    grid-template-columns: minmax(180px, 260px) minmax(0, 1fr);
+    gap: clamp(20px, 4vw, 48px);
+    align-items: start;
 }
 
 .about-title {
@@ -386,14 +282,46 @@ img {
     background: var(--brand);
 }
 
-/* Карусель: ширина карточки = 20% (5 в ряд), на мобиле 50% (2 в ряд).
-   Отступы реализованы через margin, чтобы сдвиг на 20% оставался точным. */
+/* Лента товаров: горизонтальная прокрутка вместо стрелок.
+   scroll-snap останавливает ленту ровно на карточке, а не между ними. */
+.products .product-cards {
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    /* место под тень и подъём карточки, чтобы они не обрезались */
+    padding: 10px 0 16px;
+    margin: -10px 0 -16px;
+}
+
+/* Во время перетаскивания мышью «плавность» мешает — отключаем её на время */
+.products .product-cards.is-dragging {
+    scroll-behavior: auto;
+    scroll-snap-type: none;
+}
+
+.products .product-cards::-webkit-scrollbar {
+    display: none;
+}
+
+.product-cards-inner {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: 12px;
+    width: 100%;
+}
+
+/* 5 карточек в ряд: (100% − 4 отступа по 16px) / 5 */
 .product-cards-inner .product {
-    flex: 0 0 calc(20% - 6px);
-    width: calc(20% - 6px);
-    min-width: calc(20% - 6px);
-    max-width: calc(20% - 6px);
-    margin: 0 3px;
+    flex: 0 0 calc(20% - 9.6px);
+    width: calc(20% - 9.6px);
+    min-width: 0;
+    max-width: calc(20% - 9.6px);
+    margin: 0;
     padding: 0;
     display: flex;
     flex-direction: column;
@@ -403,6 +331,7 @@ img {
     border-radius: var(--radius);
     overflow: hidden;
     cursor: pointer;
+    scroll-snap-align: start;
     transition: border-color .25s var(--ease), box-shadow .25s var(--ease), transform .25s var(--ease);
 }
 
@@ -410,6 +339,40 @@ img {
     border-color: rgba(210, 58, 5, .45);
     box-shadow: var(--shadow-2);
     transform: translateY(-3px);
+}
+
+/* В категории всего один товар — показываем его широкой «витринной»
+   карточкой, чтобы справа не оставалось пустой строки */
+.product-cards-inner:has(> .product:only-child) .product {
+    flex: 0 0 50%;
+    width: 50%;
+    min-width: 0;
+    max-width: 50%;
+    flex-direction: row;
+    align-items: stretch;
+}
+
+.product-cards-inner:has(> .product:only-child) .product .product-img-block {
+    flex: 0 0 42%;
+    width: 42%;
+    height: 240px;
+    padding: 20px;
+}
+
+.product-cards-inner:has(> .product:only-child) .product .product-name-block {
+    flex: 1 1 auto;
+    min-height: 0;
+    padding: 28px 32px;
+    border-top: 0;
+    border-left: 1px solid var(--line);
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.product-cards-inner:has(> .product:only-child) .product .product-name {
+    font-size: clamp(17px, 1.4vw, 21px);
+    text-align: left;
+    line-height: 1.3;
 }
 
 .product-cards-inner .product .product-img-block {
@@ -453,43 +416,20 @@ img {
     color: var(--brand);
 }
 
-/* Стрелки карусели */
-
-.carousel-button {
-    display: none;
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    width: 40px;
-    height: 40px;
-    padding: 0;
-    border: 1px solid var(--line);
-    border-radius: 50%;
-    background: #fff;
-    color: var(--ink);
-    font-size: 15px;
-    line-height: 1;
-    box-shadow: var(--shadow-1);
-    cursor: pointer;
-    z-index: 3;
-    transition: background-color .2s var(--ease), color .2s var(--ease);
-}
-
-.carousel-button:hover {
-    background: var(--brand);
-    border-color: var(--brand);
-    color: #fff;
-}
-
-.carousel-button.left {
-    left: -6px;
-}
-
-.carousel-button.right {
-    right: -6px;
-}
-
 /* ---------- Каталог и категории (сетка карточек) ---------- */
+
+/* В каталоге не лента, а обычная сетка с переносом */
+.catalog-grid .product-cards {
+    overflow: visible;
+    padding: 0;
+    margin: 0;
+}
+
+/* Первый блок каталога отделяем от хлебных крошек так же, как заголовки
+   на остальных страницах */
+.catalog-grid > .products-block:first-child {
+    margin-top: clamp(20px, 3vw, 34px);
+}
 
 .catalog-grid .product-cards-inner {
     flex-wrap: wrap;
@@ -497,11 +437,11 @@ img {
 }
 
 .catalog-grid .product-cards-inner .product {
-    flex: 0 0 calc(25% - 6px);
-    width: calc(25% - 6px);
-    min-width: calc(25% - 6px);
-    max-width: calc(25% - 6px);
-    margin: 6px 3px;
+    flex: 0 0 calc(25% - 9px);
+    width: calc(25% - 9px);
+    min-width: 0;
+    max-width: calc(25% - 9px);
+    margin: 0;
 }
 
 .catalog-grid .product-cards-inner .product .product-img-block {
@@ -520,11 +460,11 @@ img {
 
 @media (max-width: 990px) {
     .catalog-grid .product-cards-inner .product {
-        flex: 0 0 calc(50% - 6px);
-        width: calc(50% - 6px);
-        min-width: calc(50% - 6px);
-        max-width: calc(50% - 6px);
-        margin: 5px 3px;
+        flex: 0 0 calc(50% - 5px);
+        width: calc(50% - 5px);
+        min-width: 0;
+        max-width: calc(50% - 5px);
+        margin: 0;
     }
 
     .catalog-grid .product-cards-inner .product .product-img-block {
@@ -542,12 +482,12 @@ img {
     }
 }
 
-/* ---------- Каталог (сетка) ---------- */
+/* ---------- Выполненные проекты: просто скруглённые фото без рамок ---------- */
 
 .container.tile_goods {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: clamp(12px, 1.6vw, 20px);
+    gap: clamp(6px, 0.8vw, 12px);
     align-items: stretch;
     justify-content: stretch;
 }
@@ -558,40 +498,112 @@ img {
     min-width: 0;
     margin: 0;
     padding: 0;
-    display: flex;
-    flex-direction: column;
-    background: var(--surface);
-    border: 1px solid var(--line);
+    display: block;
+    background: transparent;
+    border: 0;
     border-radius: var(--radius);
     overflow: hidden;
-    cursor: pointer;
-    transition: border-color .25s var(--ease), box-shadow .25s var(--ease), transform .25s var(--ease);
+    cursor: zoom-in;
+    transition: transform .25s var(--ease), box-shadow .25s var(--ease);
 }
 
 .container.tile_goods .product:hover {
-    border-color: rgba(210, 58, 5, .45);
+    transform: translateY(-2px);
     box-shadow: var(--shadow-2);
-    transform: translateY(-3px);
 }
 
 .container.tile_goods .product .product-img-block {
     height: auto;
     aspect-ratio: 4 / 3;
     width: 100%;
-    padding: 18px;
+    padding: 0;
     border: 0;
+    background: transparent;
 }
 
-.container.tile_goods .product .product-name-block {
+.container.tile_goods .product .product-img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: var(--radius);
+}
+
+.container.tile_goods .product:hover .product-img {
+    opacity: 1;
+}
+
+/* ---------- Услуги (страница /services/) ---------- */
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(12px, 1.4vw, 18px);
+    width: 100%;
+}
+
+.services-block {
+    margin-bottom: clamp(32px, 4vw, 56px);
+}
+
+.service {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
     height: auto;
-    flex: 1;
-    min-height: 72px;
-    padding: 14px 16px 18px;
-    border-top: 1px solid var(--line);
+    min-height: 150px;
+    padding: 24px 46px 24px 24px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: background-color .22s var(--ease), color .22s var(--ease),
+                border-color .22s var(--ease), box-shadow .22s var(--ease), transform .22s var(--ease);
 }
 
-.container.tile_goods .product .product-name {
-    font-size: 15px;
+.service:hover {
+    box-shadow: var(--shadow-2);
+    transform: translateY(-2px);
+}
+
+.service p {
+    margin: 0;
+    padding-left: 0;
+    font-size: clamp(15px, 1.15vw, 16.5px);
+    line-height: 1.45;
+    font-weight: 600;
+}
+
+.service::after {
+    content: "";
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    width: 9px;
+    height: 9px;
+    border-top: 2px solid currentColor;
+    border-right: 2px solid currentColor;
+    transform: translateY(-50%) rotate(45deg);
+    opacity: .45;
+}
+
+.service.gray,
+.service.white {
+    background: #fff;
+    color: var(--ink);
+}
+
+.service.orange,
+.service.dark {
+    color: #fff;
+}
+
+/* Как и вкладки: белая карточка, оранжевый акцент при наведении */
+.service:hover {
+    background: var(--brand);
+    border-color: var(--brand);
+    color: #fff;
 }
 
 /* ---------- Страница товара ---------- */
@@ -620,6 +632,7 @@ img {
     background: #fff;
 }
 
+.mini_imgs,
 .mini-imgs {
     flex: 0 0 auto;
     display: flex;
@@ -629,6 +642,8 @@ img {
 }
 
 .mini-img {
+    flex: 0 0 auto;
+    box-sizing: border-box;
     width: 64px;
     height: 64px;
     margin: 0;
@@ -694,39 +709,50 @@ img {
 
 .product-price-label {
     font-size: 13px;
-    font-weight: 700;
+    font-weight: 400;
     letter-spacing: .06em;
     text-transform: uppercase;
     color: var(--muted);
 }
 
 .product-price-value {
-    font-size: clamp(20px, 2vw, 24px);
-    font-weight: 800;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-transform: uppercase;
     color: var(--brand);
-    letter-spacing: -.02em;
+    line-height: 1.4;
 }
 
 .product-cta {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
     gap: 12px;
     margin-top: auto;
     width: 100%;
 }
 
+.product-cta .form-button {
+    width: 100%;
+    min-width: 0;
+}
+
 .product-call {
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     gap: 9px;
+    width: 100%;
+    min-width: 0;
     height: 52px;
-    padding: 0 22px;
+    padding: 0 14px;
     border: 1px solid var(--line);
     border-radius: var(--radius-sm);
     font-weight: 600;
     font-size: 15.5px;
     color: var(--ink);
+    white-space: nowrap;
     transition: border-color .2s var(--ease), color .2s var(--ease), background-color .2s var(--ease);
 }
 
@@ -823,102 +849,675 @@ img {
     box-shadow: var(--shadow-1);
 }
 
-/* ---------- Подвал ---------- */
+/* ---------- Контакты ---------- */
 
-.footer {
-    margin-top: clamp(36px, 5vw, 64px);
-    background: #1b1f24;
-    color: #d7dbe0;
-    padding: clamp(28px, 4vw, 48px) 0 0;
+.contacts-block {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    align-items: stretch;
 }
 
-.footer .container {
-    display: block;
-    width: 92%;
-    max-width: var(--container);
+/* Карточка «Компания» — во всю ширину, под ней карточки и карта */
+.contacts-main {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+    gap: 18px;
+    align-items: stretch;
 }
 
-.footer-nav {
+.contacts-info {
+    display: grid;
+    gap: 14px;
+    align-content: start;
+}
+
+/* Карточки: адрес и телефон — равной ширины, почта шире часов */
+.contacts-cards {
+    display: grid;
+    gap: 14px;
+}
+
+.contacts-row {
+    display: grid;
+    gap: 14px;
+    align-items: stretch;
+}
+
+.contacts-row--eq {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.contacts-row--wide {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+}
+
+.contact-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 20px 22px;
+    box-shadow: var(--shadow-1);
+}
+
+.contact-card--wide {
+    grid-column: 1 / -1;
+}
+
+.contact-card--lead {
+    background: var(--brand-soft);
+    border-color: rgba(210, 58, 5, .16);
+    box-shadow: none;
+}
+
+.contact-card__icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    background: var(--brand-soft);
+    color: var(--brand);
+}
+
+.contact-card--lead .contact-card__icon {
+    background: #fff;
+}
+
+.contact-card__label {
+    margin: 0 0 6px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.contact-card__value {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.4;
+}
+
+.contact-card__value--big {
+    font-size: clamp(18px, 1.6vw, 21px);
+    margin: 2px 0 8px;
+}
+
+.contact-card__value--link {
+    display: inline-block;
+    color: var(--brand);
+    text-decoration: none;
+    font-size: clamp(17px, 1.55vw, 22px);
+    font-weight: 800;
+    letter-spacing: -.02em;
+    white-space: nowrap;
+}
+
+.contact-card__value--link:hover {
+    color: var(--brand-dark);
+}
+
+.contact-card__note {
+    margin: 8px 0 0;
+    font-size: 13.5px;
+    color: var(--muted);
+    line-height: 1.45;
+}
+
+.contact-card__note--link {
+    display: inline-block;
+    color: var(--brand);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.contact-card__note--link:hover {
+    text-decoration: underline;
+}
+
+.contact-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 8px;
+    /* список тянется по всей ширине карточки, чтобы адреса уходили к правому краю */
     width: 100%;
 }
 
-/* Списки в подвале без маркеров (footer.css грузится не на всех страницах) */
-.footer-main-ul,
-.footer-ul,
-.footer-li {
-    list-style: none;
-    list-style-type: none;
+.contact-list li {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    padding-bottom: 7px;
+    border-bottom: 1px dashed var(--line);
+    font-size: 13.5px;
+    line-height: 1.35;
+    color: var(--ink-2);
 }
 
-.footer-main-ul {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: clamp(16px, 2.4vw, 36px);
-    padding: 0;
-    margin: 0 0 clamp(20px, 3vw, 34px);
+.contact-list li > span {
+    min-width: 0;
 }
 
-.footer-main-li {
-    margin: 0;
-    text-align: left;
+.contact-list li > a {
+    margin-left: auto;
+    text-align: right;
 }
 
-.footer-ul {
-    padding: 0;
-    margin: 0;
+.contact-list li:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
 }
 
-.footer-li {
-    margin: 0 0 12px;
-}
-
-.footer-li.bold a {
-    font-weight: 700;
-    color: #fff;
-}
-
-.footer-a {
-    color: #c3c9d0;
-    font-size: 14.5px;
+.contact-list a {
+    color: var(--brand);
     text-decoration: none;
-    transition: color .2s var(--ease);
+    font-weight: 600;
 }
 
-.footer-a:hover {
-    color: #fff;
+.contact-list a:hover {
+    text-decoration: underline;
 }
 
-.footer-phone-contact,
-.footer-mail-contact,
-.footer-address {
-    gap: 10px;
-    align-items: flex-start;
-    color: #c3c9d0;
-    font-size: 14.5px;
+/* Карта тянется по высоте колонки, чтобы блок выглядел собранным */
+.location {
+    display: flex;
+    width: 100%;
+    padding-top: 0; /* в contacts.css был отступ 50px — отсюда «дыра» над картой */
 }
 
-.footer-phone-contact .svg_phone,
-.footer-mail-contact .svg_mail,
-.footer-address .svg_loc {
-    flex: 0 0 auto;
-    width: 17px;
-    padding: 2px 0 0;
-    fill: var(--brand);
+.location > div {
+    flex: 1;
+    min-height: 380px;
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow-1);
 }
 
-.footer-phone-contact a,
-.footer-mail-contact a,
-.footer-address a {
-    color: #fff;
+.location iframe {
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 380px;
+    display: block;
+    border: 0 !important;
 }
 
-.footer-text {
+/* ---------- Кнопка «Оставить заявку» справа (страница услуги) ---------- */
+
+.service-description {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
+    height: auto; /* в service.css было height: 80vh — отсюда пустота внизу */
+}
+
+/* Текст услуги — карточками, как блоки контактов */
+.text-card {
+    box-sizing: border-box;
+    width: 100%;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 22px 26px;
+    box-shadow: var(--shadow-1);
+}
+
+.text-card--lead {
+    background: var(--brand-soft);
+    border-color: rgba(210, 58, 5, .16);
+    box-shadow: none;
+}
+
+.service-description .text-card .paragraph {
+    margin: 0 0 .8em;
+    max-width: none;
+}
+
+.text-card .paragraph:last-child {
+    margin-bottom: 0;
+}
+
+.text-card__title {
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.text-card ul {
     margin: 0;
-    padding: 18px 0 22px;
-    border-top: 1px solid rgba(255, 255, 255, .1);
-    text-align: left;
-    font-size: 13px;
+    padding-left: 1.15em;
+}
+
+.text-card li {
+    margin-bottom: .45em;
+}
+
+.text-card li:last-child {
+    margin-bottom: 0;
+}
+
+.text-card li::marker {
+    color: var(--brand);
+}
+
+.service-description .form-button {
+    align-self: flex-end;
+    margin: 8px 0 28px;
+}
+
+/* ---------- Описание товара — тоже карточками ---------- */
+
+.product-full-description {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-bottom: clamp(32px, 4vw, 56px);
+}
+
+.product-full-description .text-card ul {
+    margin: 0;
+    padding-left: 1.15em;
+}
+
+.product-full-description .text-card li {
+    margin-bottom: .45em;
+    font-size: inherit;
+}
+
+.product-full-description .text-card li::marker {
+    color: var(--brand);
+}
+
+.text-card--image {
+    padding: 0;
+    overflow: hidden;
+    text-align: center;
+}
+
+/* Картинки в описании показываем целиком, без рамок и обрезки краёв */
+.product-full-description .product-desc-img-container {
+    text-align: center;
+    margin: 6px 0;
+}
+
+.product-full-description .product-desc-img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 0;
+}
+
+.text-card--image .product-desc-img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    border-radius: var(--radius);
+}
+
+.service-description .form-button p {
+    margin: 0;
+    color: #fff;
+}
+
+/* ---------- Панель страниц (выполненные проекты) ---------- */
+
+.projects-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-top: clamp(20px, 3vw, 34px);
+    margin-bottom: 18px;
+}
+
+/* Заголовок и панель страниц на одном уровне */
+.projects-head .section-title {
+    margin: 0;
+}
+
+.pager {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    padding: 4px;
+    border-radius: 12px;
+    background: #fff;
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow-1);
+}
+
+.pager__page,
+.pager__arrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 30px;
+    height: 30px;
+    padding: 0 6px;
+    border-radius: 8px;
+    color: var(--ink-2);
+    font-size: 13.5px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background-color .18s var(--ease), color .18s var(--ease);
+}
+
+.pager__page:hover,
+.pager__arrow:hover {
+    background: var(--surface-2);
+    color: var(--ink);
+}
+
+.pager__page.is-active {
+    background: var(--brand);
+    color: #fff;
+    font-weight: 600;
+}
+
+.pager__arrow {
+    font-size: 17px;
+    line-height: 1;
+}
+
+.pager__dots {
+    padding: 0 2px;
     color: var(--muted);
+}
+
+/* ---------- Вкладки «О компании» / «Сертификаты» ---------- */
+
+.about-side-bar {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    width: 160px;
+    flex: 0 0 160px;
+    height: fit-content;
+    padding: 6px;
+    margin: 0 24px 0 0;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    box-shadow: var(--shadow-1);
+    position: sticky;
+    top: 84px;
+}
+
+.sidebar-item {
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+    color: var(--ink-2);
+    font-size: 14.5px;
+    font-weight: 600;
+    transition: background-color .18s var(--ease), color .18s var(--ease);
+}
+
+.sidebar-item:hover {
+    background: var(--surface-2);
+    color: var(--ink);
+}
+
+.about-side-bar a {
+    display: block;
+    width: 100%;
+    padding: 10px 12px;
+    box-sizing: border-box;
+}
+
+.sidebar-item.selected {
+    background: var(--brand);
+    color: #fff;
+}
+
+.sidebar-item.selected a {
+    color: #fff;
+}
+
+/* Текстовую стрелку «>» заменяет фон активного пункта */
+.sidebar-item .icon {
+    display: none;
+}
+
+/* ---------- Текстовые страницы: «О компании» и описания услуг ---------- */
+
+.about-content {
+    min-height: 0;
+    line-height: 1.75;
+    color: var(--ink-2);
+    font-size: clamp(15px, 1.1vw, 16.5px);
+    margin-left: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
+}
+
+/* Карточки текста на «О компании» — как на страницах услуг */
+.about-content .text-card {
+    width: 100%;
+    max-width: 100%;
+}
+
+.about-content .text-card p,
+.about-content .text-card li {
+    max-width: none;
+}
+
+.about-content .text-card p {
+    margin: 0 0 .7em;
+}
+
+.about-content .text-card p:last-child {
+    margin-bottom: 0;
+}
+
+.about-content .text-card ul {
+    margin: 0;
+    padding-left: 1.15em;
+}
+
+.about-content .text-card li {
+    margin-bottom: .4em;
+}
+
+.about-content .text-card li:last-child {
+    margin-bottom: 0;
+}
+
+.about-content .text-card li::marker {
+    color: var(--brand);
+}
+
+/* Вводная карточка */
+.about-content .text-card--lead .subtitle {
+    margin: 0;
+    max-width: none;
+    font-size: clamp(16px, 1.3vw, 19px);
+    font-weight: 600;
+    line-height: 1.55;
+    color: var(--ink);
+}
+
+/* Цитата-философия */
+.text-card--quote {
+    background: var(--surface-2);
+    border-color: var(--line);
+    box-shadow: none;
+}
+
+.text-card--quote p {
+    font-style: italic;
+    color: var(--ink-2);
+}
+
+.about-content p,
+.service-description .paragraph,
+.service-description p {
+    margin: 0 0 1.05em;
+    max-width: 74ch;
+    text-indent: 0;
+    line-height: 1.75;
+    color: var(--ink-2);
+    font-size: clamp(15px, 1.1vw, 16.5px);
+}
+
+/* Первый абзац — лид: крупнее и темнее */
+.about-content > .subtitle:first-child,
+.service-description > .paragraph:first-child {
+    font-size: clamp(17px, 1.45vw, 20px);
+    font-weight: 600;
+    line-height: 1.55;
+    color: var(--ink);
+    max-width: 62ch;
+    margin-bottom: 1.2em;
+}
+
+.about-content .subtitle,
+.service-description .subtitle {
+    font-size: clamp(17px, 1.4vw, 20px);
+    font-weight: 700;
+    line-height: 1.45;
+    color: var(--ink);
+    margin: 0 0 .7em;
+    max-width: 62ch;
+}
+
+.about-content ul,
+.service-description ul,
+.service-description .list ul {
+    margin: 0 0 1.2em;
+    padding-left: 1.1em;
+}
+
+.about-content li,
+.service-description li,
+.service-description .list ul li {
+    margin-bottom: .45em;
+    padding-left: .15em;
+    line-height: 1.65;
+    color: var(--ink-2);
+    font-size: clamp(15px, 1.1vw, 16.5px);
+}
+
+.about-content li::marker,
+.service-description li::marker {
+    color: var(--brand);
+}
+
+.about-content strong,
+.service-description strong {
+    color: var(--ink);
+    font-weight: 600;
+}
+
+/* Описание услуги — в аккуратной колонке, кнопка справа снизу */
+.service-description {
+    max-width: 100%;
+    line-height: 1.75;
+}
+
+.service-description .list {
+    margin-bottom: 1.2em;
+}
+
+.service-description .list p {
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: .6em;
+}
+
+/* Цифры-факты «О компании»: прежние оранжевые блоки, только со скруглением.
+   Селекторы с .about-content, чтобы общие правила абзацев не сбивали размер. */
+.about-content .stats-container {
+    justify-content: center;
+    margin: 4px 0 8px;
+}
+
+.about-content .stats-grid {
+    width: 100%;
+    max-width: 100%;
+    gap: 12px;
+}
+
+.about-content .stats-item {
+    height: 250px;
+    padding: 0;
+    border: 1px solid var(--light_gray);
+    border-radius: 16px;
+    background: transparent;
+    box-shadow: none;
+    color: var(--orange);
+    align-items: center;
+    text-align: center;
+}
+
+/* Второй блок — оранжевый с белым текстом */
+.about-content .stats-item:last-child {
+    background: var(--brand);
+    border-color: var(--brand);
+    color: #fff;
+}
+
+.about-content .stats-item:last-child .stats-number {
+    color: #fff;
+}
+
+.about-content .stats-item:last-child .stats-title {
+    color: #fff;
+}
+
+.about-content .stats-item:last-child .stats-subtitle {
+    color: rgba(255, 255, 255, .82);
+}
+
+.about-content .stats-number {
+    margin: -20px;
+    font-size: 100px;
+    font-weight: 700;
+    line-height: normal;
+    color: var(--orange);
+    letter-spacing: normal;
+}
+
+.about-content .stats-symbol {
+    font-size: 60px;
+    font-weight: 400;
+    vertical-align: baseline;
+}
+
+.about-content .stats-title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--dark_gray);
+    max-width: none;
+}
+
+.about-content .stats-subtitle {
+    margin: 0;
+    font-size: 16px;
+    color: var(--dark_gray);
+    max-width: none;
 }
 
 /* ---------- Поиск и мобильное меню ---------- */
@@ -944,6 +1543,90 @@ img {
     box-shadow: var(--shadow-2);
 }
 
+/* ---------- Шапка: одна линия на всю ширину ---------- */
+
+/* Линию в шапке раньше собирали две картинки (сама шапка + продолжение
+   header-background.webp, растянутое на всю ширину окна). Их пропорции
+   не совпадали — на стыке у границы контейнера появлялся разрыв.
+   Теперь у картинки шапки прозрачный внешний фон (header-logo.webp),
+   а вся линия рисуется градиентом на всю ширину — стыка нет вообще. */
+.header::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 130px;
+    background-color: transparent;
+    background-image:
+        linear-gradient(to bottom, rgba(236, 49, 0, 0), #ec3100 1px, #ec3100 calc(100% - 1px), rgba(236, 49, 0, 0)),
+        linear-gradient(to bottom, rgba(236, 49, 0, 0), #ec3100 1px, #ec3100 calc(100% - 1px), rgba(236, 49, 0, 0));
+    background-repeat: no-repeat;
+    /* Дорисовываем линию только за пределами контейнера: его ширина —
+       min(90vw, 1140px), значит половина — min(45vw, 570px) */
+    background-size: calc(50% - min(45vw, 570px) + 10px) 6px, calc(50% - min(45vw, 570px) + 10px) 6px;
+    background-position: left 75px, right 14px;
+}
+
+.header-info {
+    background-image: url(/static/main/media/header-logo.webp);
+    background-color: transparent;
+    background-repeat: no-repeat;
+    background-position: left center;
+    /* высота = высоте шапки, ширина по пропорции картинки: логотип не плющит */
+    background-size: auto 100%;
+}
+
+/* Модальная форма всегда выше шапки и меню */
+.modal-form {
+    z-index: 3000;
+}
+
+/* Кнопка меню: без «серой» подложки после тапа */#mobile-menu-button {
+    background: transparent;
+    border: 0;
+    padding: 0;
+    outline: none;
+    -webkit-appearance: none;
+    appearance: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+#mobile-menu-button:active,
+#mobile-menu-button:focus,
+#mobile-menu-button:focus-visible {
+    background: transparent;
+    border: 0;
+    outline: none;
+}
+
+/* ---------- Подвал ---------- */
+
+/* Опускаем подвал ниже и делаем его компактнее по высоте.
+   Селекторы с .footer — иначе их перебивает footer.css, который
+   подключается позже (внутри footer.html). */
+.footer {
+    margin-top: clamp(32px, 3.5vw, 48px);
+}
+
+.footer .footer-main-li {
+    margin: 12px 0 8px;
+}
+
+.footer .footer-li {
+    margin: 0 0 9px;
+}
+
+.footer .footer-text {
+    margin: 0;
+    padding: 12px 0 16px;
+}
+
+/* Навигационные колонки в подвале скрыты: остаётся только копирайт */
+.footer .footer-nav {
+    display: none;
+}
+
 /* ==========================================================================
    МОБИЛЬНАЯ ВЕРСИЯ
    ========================================================================== */
@@ -954,112 +1637,189 @@ img {
         width: 92%;
     }
 
-    /* --- Шапка --- */
+    /* --- Опрятная мобильная типографика и «приложенческая» шапка --- */
+
+    html {
+        -webkit-text-size-adjust: 100%;
+        text-size-adjust: 100%;
+    }
+
+    body {
+        -webkit-tap-highlight-color: transparent;
+        font-size: 15px;
+    }
+
+    /* iOS: убираем задержку тапа и подсветку, добавляем место под
+       «домашний индикатор» */
+    a,
+    button,
+    .product,
+    .service,
+    .sidebar-item,
+    .pager__page,
+    .pager__arrow {
+        -webkit-tap-highlight-color: transparent;
+        touch-action: manipulation;
+    }
+
+    .footer {
+        padding-bottom: env(safe-area-inset-bottom);
+    }
+
+    /* Мягкие тени — «карточки как в приложении» */
+    .product-cards-inner .product,
+    .catalog-grid .product-cards-inner .product,
+    .contact-card,
+    .text-card,
+    .service {
+        box-shadow: 0 1px 2px rgba(16, 24, 40, .05), 0 8px 18px -14px rgba(16, 24, 40, .25);
+        border-color: rgba(16, 24, 40, .07);
+    }
+
+    .header {
+        position: sticky;
+        top: 0;
+        z-index: 1100;
+        background: #fff;
+        box-shadow: 0 1px 0 var(--line), 0 6px 18px -14px rgba(16, 24, 40, .5);
+    }
+
+    .header .container {
+        width: 100%;
+    }
 
     .header-info {
-        display: block;
-        width: 100%;
+        aspect-ratio: 696 / 202;
+        min-height: 0;
+        max-height: none;
         height: auto;
-        aspect-ratio: 3.5 / 1;
-        max-height: 130px;
-        min-height: 88px;
-        background-image: url(/static/main/media/mobile-header.webp);
-        background-size: 80% auto;
+        background-image: url(/static/main/media/mobile-header2.webp);
+        background-size: 100% 100%;
         background-position: left center;
-        background-repeat: no-repeat;
-        background-color: #f3f4f6;
-        border: 0;
-        box-shadow: 0 1px 0 var(--line);
-        position: relative;
     }
 
-    #mobile-menu-button {
-        position: absolute;
-        left: 4%;
-        top: 50%;
-        transform: translateY(-50%);
-        width: 26px;
-        height: 19px;
-        margin: 0;
-        padding: 0;
-        border: 0;
-        background: transparent;
-        display: block;
-        z-index: 3;
-    }
-
-    #mobile-menu-button svg {
-        width: 26px;
-        height: 19px;
-    }
-
-    .header-search__btn {
-        position: absolute;
-        right: 4%;
-        top: 50%;
-        transform: translateY(-50%);
-        width: 24px;
-        height: 24px;
-        margin: 0;
-        padding: 0;
-        background: transparent;
-    }
-
-    .header-search__btn svg {
-        width: 24px;
-        height: 24px;
-    }
-
-    .header-phone-mobile {
-        position: absolute;
-        right: 16%;
-        top: 50%;
-        transform: translateY(-50%);
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        width: 24px;
-        height: 24px;
-        z-index: 3;
-    }
-
-    .header-phone-mobile path {
-        fill: var(--brand);
-    }
-
-    .header-phone-contact,
-    .header-mail-contact,
-    .flag {
+    /* На мобильном у шапки своя картинка во всю ширину — дорисованные
+       линии не нужны */
+    .header::before {
         display: none;
     }
 
-    /* --- Навигация скрыта, её роль выполняет боковое меню --- */
-
-    .navbar {
-        display: none;
-    }
-
-    /* --- Баннер: показываем и на мобильном --- */
+    /* --- Баннер на мобильном скрыт: оставляем только H1 для поиска и
+           скринридеров, саму картинку не показываем --- */
 
     .main-slide {
-        display: flex;
-        height: clamp(150px, 42vw, 230px);
-        margin-bottom: 18px;
-        background-position: center 45%;
+        display: block;
+        height: 0;
+        min-height: 0;
+        margin: 0;
+        background: none;
+        overflow: hidden;
     }
 
     .main-slide::after {
-        background: linear-gradient(90deg, rgba(12, 16, 22, .82) 0%, rgba(12, 16, 22, .55) 70%, rgba(12, 16, 22, .35) 100%);
+        display: none;
     }
 
     .main-text {
-        padding: 0 6%;
-        text-align: left;
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        margin: -1px;
+        padding: 0;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        white-space: nowrap;
+        border: 0;
     }
 
     .main-title {
-        font-size: clamp(24px, 7.2vw, 34px) !important;
-        line-height: 1.14;
+        font-size: 1px !important;
+        letter-spacing: 0;
+        line-height: 1;
+    }
+
+    /* --- Главная: текст «О компании» мельче --- */
+
+    .about-text {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    /* --- Карточки: одинаковая типографика и высота фото --- */
+
+    .product-cards-inner .product .product-img-block {
+        height: 132px;
+        flex: 0 0 132px;
+        padding: 12px;
+    }
+
+    .product-cards-inner .product .product-name {
+        font-size: 13.5px;
+        line-height: 1.32;
+    }
+
+    .catalog-grid .product-cards-inner .product .product-img-block {
+        height: 132px;
+    }
+
+    /* --- Карточка единственного товара на мобильном — как все остальные --- */
+
+    .product-cards-inner:has(> .product:only-child) .product {
+        flex: 0 0 calc(50% - 5px);
+        width: calc(50% - 5px);
+        min-width: 0;
+        max-width: calc(50% - 5px);
+        flex-direction: column;
+        margin: 0;
+    }
+
+    .product-cards-inner:has(> .product:only-child) .product .product-img-block {
+        flex: none;
+        width: 100%;
+        height: clamp(118px, 34vw, 160px);
+        padding: 12px;
+    }
+
+    .product-cards-inner:has(> .product:only-child) .product .product-name-block {
+        flex: 0 0 auto;
+        min-height: 68px;
+        padding: 14px 12px 18px;
+        justify-content: center;
+        align-items: center;
+        border-left: 0;
+        border-top: 1px solid var(--line);
+    }
+
+    .product-cards-inner:has(> .product:only-child) .product .product-name {
+        font-size: 13.5px;
+        text-align: center;
+        line-height: 1.32;
+    }
+
+    /* --- Футер: копирайт в одну строку, без растягивания на iPhone --- */
+
+    .footer {
+        overflow-x: hidden;
+    }
+
+    .footer .container {
+        width: 96%;
+    }
+
+    .footer .footer-text {
+        font-size: 10px;
+        letter-spacing: 0;
+        line-height: 1.35;
+        padding: 12px 0 14px;
+        white-space: nowrap;
+        max-width: 100%;
+        overflow: hidden;
+    }
+
+    /* --- Блок «Стоимость по запросу» на мобильном не показываем --- */
+
+    .product-price-note {
+        display: none;
     }
 
     /* --- Заголовки и отступы --- */
@@ -1068,12 +1828,22 @@ img {
         margin-bottom: 8px;
     }
 
+    /* Первый блок не прилипает к липкой шапке */
+    .content > .products-block:first-child {
+        margin-top: 16px;
+    }
+
+    /* На главной отступ от шапки до первого раздела */
+    .div-for-indent {
+        padding-top: 22px;
+    }
+
     .products {
         margin: 14px 0 26px;
     }
 
     .products-title {
-        font-size: clamp(19px, 5.2vw, 24px);
+        font-size: 18px;
     }
 
     .about-block {
@@ -1082,7 +1852,7 @@ img {
     }
 
     .about-title {
-        font-size: clamp(21px, 5.6vw, 26px);
+        font-size: 19px;
         text-align: left;
     }
 
@@ -1091,18 +1861,26 @@ img {
     }
 
     .about-text {
-        font-size: 15.5px;
-        line-height: 1.65;
+        font-size: 14px;
+        line-height: 1.6;
     }
 
     /* --- Карточки --- */
 
+    .product-cards-inner {
+        gap: 10px;
+    }
+
     .product-cards-inner .product {
-        flex: 0 0 calc(50% - 6px);
-        width: calc(50% - 6px);
-        min-width: calc(50% - 6px);
-        max-width: calc(50% - 6px);
-        margin: 0 3px;
+        flex: 0 0 calc(50% - 5px);
+        width: calc(50% - 5px);
+        min-width: 0;
+        max-width: calc(50% - 5px);
+        margin: 0;
+    }
+
+    .about-block .container {
+        display: block;
     }
 
     .product-cards-inner .product .product-img-block {
@@ -1120,15 +1898,11 @@ img {
         line-height: 1.32;
     }
 
-    .carousel-button {
-        display: none !important;
-    }
-
     /* --- Каталог --- */
 
     .container.tile_goods {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 12px;
+        gap: 6px;
         width: 100%;
     }
 
@@ -1160,6 +1934,7 @@ img {
         border-radius: var(--radius);
     }
 
+    .mini_imgs,
     .mini-imgs {
         flex-direction: column;
         margin-right: 10px;
@@ -1196,10 +1971,6 @@ img {
         padding: 14px 16px;
     }
 
-    .product-price-value {
-        font-size: 20px;
-    }
-
     /* Кнопки на мобиле — на всю ширину и всегда «под рукой» */
     .product-cta {
         position: fixed;
@@ -1207,6 +1978,8 @@ img {
         right: 0;
         bottom: 0;
         z-index: 900;
+        display: grid;
+        grid-template-columns: 1fr 52px;
         margin: 0;
         padding: 10px 4% calc(10px + env(safe-area-inset-bottom));
         gap: 8px;
@@ -1214,25 +1987,32 @@ img {
         border-top: 1px solid var(--line);
         box-shadow: 0 -8px 24px -18px rgba(16, 24, 40, .6);
         box-sizing: border-box;
+        transition: transform .25s var(--ease), opacity .2s linear;
+    }
+
+    /* У футера панель уезжает вниз — кнопки не висят под подвалом */
+    body.is-at-footer .product-cta {
+        transform: translateY(110%);
+        opacity: 0;
+        pointer-events: none;
     }
 
     .product-cta .form-button {
-        flex: 1 1 auto;
-        width: auto;
+        width: 100%;
         min-width: 0;
         height: 48px;
         font-size: 15px;
-        padding: 0 16px;
+        padding: 0 12px;
     }
 
     .product-call {
-        flex: 0 0 auto;
         height: 48px;
-        width: 48px;
+        width: 52px;
         padding: 0;
         font-size: 0;
         gap: 0;
         border-color: var(--line);
+        box-sizing: border-box;
     }
 
     .product-call svg {
@@ -1244,27 +2024,44 @@ img {
         fill: var(--brand);
     }
 
-    /* Место под фиксированные кнопки, чтобы они не перекрывали текст */
-    body:has(.product-cta) .content {
-        padding-bottom: 64px;
-    }
-
-    body:has(.product-cta) .footer {
-        padding-bottom: 76px;
-    }
+    /* Панель уезжает при появлении подвала, поэтому запас под неё не нужен */
 
     .product-navbar {
         margin: 18px 0 20px;
         border-bottom: 1px solid var(--line);
     }
 
+    /* Короткое описание под галереей на мобильном скрываем:
+       вся информация есть в блоке «Описание» ниже */
+    .product-desc {
+        display: none;
+    }
+
+    /* Вкладки «Описание / Характеристики / Документы» — во всю ширину,
+       равными долями по центру */
     .product-navbar-ul {
-        gap: 20px;
+        gap: 0;
+        width: 100%;
+        justify-content: space-between;
+        overflow: visible;
     }
 
     .product-navbar-li {
-        font-size: 13px;
-        padding: 10px 0;
+        flex: 1 1 0;
+        min-width: 0;
+        padding: 10px 4px;
+        text-align: center;
+        font-size: 12.5px;
+        letter-spacing: .02em;
+    }
+
+    .product-navbar-li a {
+        display: inline-block;
+        padding-bottom: 8px;
+    }
+
+    .product-navbar-li a.selected {
+        padding-bottom: 8px;
     }
 
     .paragraph {
@@ -1284,47 +2081,33 @@ img {
         flex-direction: column;
     }
 
-    /* --- Подвал: показываем контакты, а не только копирайт --- */
+    /* --- Форма заявки --- */
 
-    .footer {
-        padding-top: 26px;
+    .modal-form {
+        justify-content: center;
+        align-items: flex-end;
     }
 
-    .footer-main-ul {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 8px 18px;
-        margin-bottom: 16px;
+    .modal-form-content {
+        max-width: 100%;
+        width: 100%;
+        height: auto;
+        max-height: 92vh;
+        border-radius: 16px 16px 0 0;
+        padding: 20px 18px calc(20px + env(safe-area-inset-bottom));
     }
 
-    .footer-nav {
-        display: block;
-    }
-
-    .footer-a {
-        font-size: 14.5px;
-    }
-
-    .footer-li {
-        margin-bottom: 10px;
-    }
-
-    .footer-phone-contact,
-    .footer-mail-contact,
-    .footer-address {
-        font-size: 14px;
-    }
-
-    .footer-text {
-        font-size: 12px;
-        text-align: center;
-        padding: 14px 0 18px;
+    .modal-form-content .submit-btn {
+        height: 52px;
+        font-size: 16px;
     }
 
     /* --- Разное --- */
 
     .section-title {
-        font-size: clamp(22px, 6vw, 28px);
-        margin: 16px 0 14px;
+        font-size: 21px;
+        line-height: 1.25;
+        margin: 18px 0 14px;
     }
 
     .breadcrumbs {
@@ -1342,53 +2125,11 @@ img {
         font-size: 15px;
     }
 
-    .mob-panel-header {
-        font-size: 26px;
-        margin: 18px 0 6px 6%;
-        align-items: center;
-    }
-
-    .mob-panel-nav {
-        font-size: 17px;
-    }
-
-    .lnav__item {
-        padding: 15px 6%;
-        border-bottom: 1px solid var(--line);
-    }
-
-    .lnav__link {
-        display: block;
-        color: var(--ink);
-        font-weight: 600;
-    }
-
-    .mob-panel-footer {
-        margin-top: 22px;
-        padding-bottom: 24px;
-    }
-
-    .mob-panel__phone {
-        font-size: 15px;
-        font-weight: 500;
-        color: var(--muted);
-        margin: 0 6%;
-    }
-
-    .mob-panel__number {
-        margin-top: 6px;
-        font-size: 21px;
-        font-weight: 800;
-    }
-
-    .close-mob-sidebar {
-        width: 34px;
-        height: 34px;
-        margin: 0 6% 0 auto;
-    }
+    /* --- Мобильное меню: ровные строки, аккуратный низ --- */
 
     .mobile-sidebar {
-        display: block;
+        display: flex;
+        flex-direction: column;
         width: min(84%, 340px);
         height: 100%;
         background: #fff;
@@ -1398,10 +2139,123 @@ img {
         box-shadow: var(--shadow-2);
         transition: left .3s var(--ease);
         overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+        padding-bottom: env(safe-area-inset-bottom);
+        box-sizing: border-box;
     }
 
     .mobile-sidebar.active {
         left: 0;
+    }
+
+    /* Затемнение страницы под открытым меню */
+    body:has(.mobile-sidebar.active)::after {
+        content: '';
+        position: fixed;
+        inset: 0;
+        background: rgba(12, 16, 22, .4);
+        z-index: 1999;
+    }
+
+    .mob-panel-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: auto;
+        box-sizing: border-box;
+        margin: 0;
+        padding: 14px 20px;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: .14em;
+        color: var(--muted);
+        border-bottom: 1px solid var(--line);
+    }
+
+    .mob-panel-header p {
+        margin: 0;
+    }
+
+    .mob-panel-nav {
+        display: flex;
+        flex-direction: column;
+        padding: 6px 0;
+    }
+
+    .lnav__item {
+        padding: 0;
+        border-bottom: 0;
+    }
+
+    .lnav__link {
+        display: flex;
+        align-items: center;
+        min-height: 52px;
+        padding: 0 20px;
+        font-size: 16px;
+        font-weight: 600;
+        color: var(--ink);
+        text-decoration: none;
+        -webkit-tap-highlight-color: transparent;
+        touch-action: manipulation;
+    }
+
+    .lnav__link:active {
+        background: rgba(210, 58, 5, .07);
+    }
+
+    .lnav__link .icn {
+        width: 8px;
+        height: 8px;
+        margin-left: auto;
+        border-right: 2px solid var(--muted);
+        border-bottom: 2px solid var(--muted);
+        transform: rotate(-45deg);
+        opacity: .5;
+    }
+
+    .close-mob-sidebar {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 34px;
+        height: 34px;
+        margin: 0;
+        padding: 8px;
+        background: var(--surface-2);
+        border: 0;
+        border-radius: 10px;
+        box-shadow: none;
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    .close-mob-sidebar svg {
+        width: 100%;
+        height: 100%;
+    }
+
+    .mob-panel-footer {
+        margin-top: auto;
+        padding: 16px 20px 20px;
+        border-top: 1px solid var(--line);
+    }
+
+    .mob-panel__phone {
+        margin: 0;
+        font-size: 13px;
+        color: var(--muted);
+        font-weight: 500;
+    }
+
+    .mob-panel__number {
+        margin-top: 4px;
+        font-size: 19px;
+        font-weight: 800;
+    }
+
+    .mob-panel__number a {
+        color: var(--brand);
+        text-decoration: none;
     }
 
     /* Внутренние страницы: чуть плотнее */
@@ -1409,6 +2263,108 @@ img {
     .services,
     .stats-grid {
         gap: 16px;
+    }
+
+    /* --- Контакты: карточки в одну колонку --- */
+    .contacts-block {
+        display: block;
+    }
+
+    .contacts-main {
+        display: block;
+    }
+
+    .contacts-grid,
+    .contacts-cards,
+    .contacts-row {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin-top: 0;
+    }
+
+    .contacts-cards {
+        margin-top: 12px;
+    }
+
+    .location {
+        display: none;
+    }
+
+    .contacts-info {
+        gap: 12px;
+    }
+
+    .contact-card {
+        padding: 16px 18px;
+    }
+
+    .contact-card__value {
+        font-size: 16px;
+    }
+
+    .contact-card__value--link {
+        font-size: 20px;
+    }
+
+    /* --- Панель страниц: слева, под заголовком --- */
+    .projects-head {
+        gap: 10px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .pager {
+        padding: 3px;
+        margin-left: 0;
+    }
+
+    .pager__page,
+    .pager__arrow {
+        min-width: 28px;
+        height: 28px;
+        font-size: 13px;
+    }
+
+    /* --- Вкладки «О компании» / «Сертификаты» на мобильном --- */
+    .about-side-bar {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        flex: none;
+        margin: 0 0 16px;
+        padding: 5px;
+        gap: 4px;
+        position: static;
+        overflow: visible;
+        box-sizing: border-box;
+    }
+
+    .sidebar-item {
+        flex: 1 1 0;
+        min-width: 0;
+        width: auto;
+        white-space: nowrap;
+        text-align: center;
+    }
+
+    .about-side-bar a {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 10px 8px;
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .main {
+        flex-direction: column;
+    }
+
+    /* На мобильном карточки услуг идут в одну колонку
+       (правило выше по файлу перебивает adaptive.css) */
+    .services {
+        grid-template-columns: 1fr;
     }
 
     /* Карточки услуг: сохраняем фирменную «полосатую» палитру,
@@ -1453,16 +2409,30 @@ img {
         color: var(--ink);
     }
 
-    .stats-item .stats-number {
-        font-size: clamp(48px, 16vw, 84px);
+    .about-content .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        max-width: none;
     }
 
-    .stats-item .stats-title {
-        font-size: 17px;
+    .about-content .stats-item {
+        height: auto;
+        min-height: 150px;
+        padding: 18px 12px;
     }
 
-    .stats-item .stats-subtitle {
-        font-size: 14px;
+    .about-content .stats-number {
+        font-size: clamp(38px, 12vw, 54px);
+        margin: -6px;
+    }
+
+    .about-content .stats-title {
+        font-size: 13.5px;
+        margin-top: 6px;
+    }
+
+    .about-content .stats-subtitle {
+        font-size: 12px;
     }
 
     .service-description .paragraph,

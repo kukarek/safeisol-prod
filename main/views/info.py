@@ -102,4 +102,9 @@ class CompleteProjects(mixins.BreadcrumbsMixin, mixins.SectionMixin, TemplateVie
 
         context['page_obj'] = page_obj
         context['products'] = page_obj.object_list
+        # Номера страниц для компактной панели (1 … 4 5 6 … 12)
+        context['page_range'] = paginator.get_elided_page_range(
+            page_obj.number, on_each_side=1, on_ends=1
+        )
+        context['page_ellipsis'] = paginator.ELLIPSIS
         return context

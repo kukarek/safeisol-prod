@@ -1,49 +1,88 @@
-
-
-
 window.addEventListener('load', () => {
     const modal_form = document.getElementById('modal-form');
-    const openModalBtns = document.querySelectorAll('.openModalForm'); // Получаем все кнопки
+    const openModalBtns = document.querySelectorAll('.openModalForm'); // все кнопки «Оставить заявку»
+    let savedScroll = 0;
 
-    // Добавляем обработчик события для каждой кнопки
-    openModalBtns.forEach(button => {
-        button.addEventListener('click', () => {
-            modal_form.style.display = 'flex';
-            setTimeout(() => {
-                modal_form.style.opacity = 1; // Плавное появление
-            }, 1);
+    // Пока форма открыта — страница под ней не прокручивается.
+    // На iOS надёжнее всего «заморозить» body через position: fixed.
+    function lockScroll() {
+        savedScroll = window.scrollY || document.documentElement.scrollTop || 0;
+        document.body.style.position = 'fixed';
+        document.body.style.top = `-${savedScroll}px`;
+        document.body.style.left = '0';
+        document.body.style.right = '0';
+        document.body.style.width = '100%';
+        document.body.style.overflow = 'hidden';
+        document.documentElement.style.overflow = 'hidden';
+    }
+
+    function unlockScroll() {
+        document.body.style.position = '';
+        document.body.style.top = '';
+        document.body.style.left = '';
+        document.body.style.right = '';
+        document.body.style.width = '';
+        document.body.style.overflow = '';
+        document.documentElement.style.overflow = '';
+        window.scrollTo(0, savedScroll);
+    }
+
+    function openModal() {
+        modal_form.style.display = 'flex';
+        lockScroll();
+        requestAnimationFrame(() => {
+            modal_form.style.opacity = 1; // плавное появление
         });
+    }
+
+    function closeModal() {
+        modal_form.style.opacity = 0; // плавное исчезновение
+        setTimeout(() => {
+            modal_form.style.display = 'none';
+            unlockScroll();
+        }, 300); // задержка должна соответствовать времени анимации
+    }
+
+    openModalBtns.forEach(button => {
+        button.addEventListener('click', openModal);
     });
 
-    // Закрываем модал при клике вне его содержимого
+    // Клик вне содержимого — закрыть
     window.addEventListener('click', (e) => {
-        if (e.target === modal_form) {
-            modal_form.style.opacity = 0; // Плавное исчезновение
-            setTimeout(() => {
-                modal_form.style.display = 'none'; // Скрываем модал
-            }, 300); // Задержка должна соответствовать времени анимации
+        if (e.target === modal_form && modal_form.style.display === 'flex') {
+            closeModal();
         }
     });
 
-    // Закрываем модал при клике на кнопку "Отправить"
-    document.querySelector('.submit-btn').addEventListener('click', () => {
-        modal_form.style.opacity = 0;
-        setTimeout(() => {
-            modal_form.style.display = 'none';
-        }, 300);
+    // Крестик
+    const closeFormBtn = document.getElementById('closeFormBtn');
+    if (closeFormBtn) {
+        closeFormBtn.addEventListener('click', closeModal);
+    }
+
+    // Esc
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && modal_form.style.display === 'flex') {
+            closeModal();
+        }
     });
 
+    // Не даём фону прокручиваться пальцем (iOS/Android)
+    modal_form.addEventListener('touchmove', (e) => {
+        const content = e.target.closest('.modal-form-content');
+        if (!content) {
+            e.preventDefault();
+        }
+    }, { passive: false });
 
+    const contactForm = document.getElementById('contactForm');
+    if (!contactForm) return;
 
-
-    document.getElementById('contactForm').addEventListener('submit', (e) => {
-    e.preventDefault();
+    contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
 
         const form = e.target;
         const formData = new FormData(form);
-
-        // Логируем данные формы для проверки
-        console.log('Form Data:', Array.from(formData.entries()));
 
         fetch('/api/send_contacts/', {
             method: 'POST',
@@ -55,12 +94,10 @@ window.addEventListener('load', () => {
         .then(response => {
             if (!response.ok) {
                 if (response.status === 429) {
-                    // Специальное сообщение при статусе 429
                     throw new Error('Заявка уже отправлена.');
                 }
                 throw new Error('Ошибка при отправке. Код ответа: ' + response.status);
             }
-
             return response.json().catch(error => {
                 throw new Error('Ошибка при обработке ответа от сервера: ' + error.message);
             });
@@ -68,10 +105,7 @@ window.addEventListener('load', () => {
         .then(data => {
             if (data.success) {
                 alert('Заявка принята!');
-                modal_form.style.opacity = 0;
-                setTimeout(() => {
-                    modal_form.style.display = 'none';
-                }, 300);
+                closeModal();
             } else {
                 alert('Ошибка: ' + data.message);
             }
@@ -95,5 +129,4 @@ window.addEventListener('load', () => {
             return cookieValue;
         }
     });
-
-})
+});

@@ -42,13 +42,13 @@
         <meta name="twitter:description" content="{{ product.description }} Цена от производителя, доставка по РФ.">
 {% if product.content.images %}<meta name="twitter:image" content="https://safeisol.ru{% static 'main/media/' %}{{ product.content.images.0.src }}">{% endif %}
 
-        <link type="text/css" href="{% static 'main/css/base.css' %}?v=20261208a" rel="stylesheet">
-        <link type="text/css" href="{% static 'main/css/breadcrumbs.css' %}?v=20261208a" rel="stylesheet">
-        <link type="text/css" href="{% static 'main/css/product.css' %}?v=20261208a" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/base.css' %}?v=20261210m" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/breadcrumbs.css' %}?v=20261210m" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/product.css' %}?v=20261210m" rel="stylesheet">
         <link rel="icon" href="{% static 'main/media/logo-ico.png' %}" type="image/x-icon">
-        <link type="text/css" href="{% static 'main/css/header.css' %}?v=20261208a" rel="stylesheet">
-        <link type="text/css" href="{% static 'main/css/modal_form.css' %}?v=20261208a" rel="stylesheet">
-        <link type="text/css" href="{% static 'main/css/adaptive.css' %}?v=20261208a" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/header.css' %}?v=20261210m" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/modal_form.css' %}?v=20261210m" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/adaptive.css' %}?v=20261210m" rel="stylesheet">
 
 
         <!-- Schema.org Product -->
@@ -71,7 +71,7 @@
         }
         </script>
 
-        <link type="text/css" href="{% static 'main/css/ui.css' %}?v=20261208a" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/ui.css' %}?v=20261210m" rel="stylesheet">
 </head>
 
     <body>
@@ -144,10 +144,12 @@
                     <div class="product-full-description" id="content-desc">
                         {% for item in product.content.description %}
                         {% if item.type == "paragraph" %}
-                        <p class="paragraph">{{ item.value }}</p>
+                        <div class="text-card">
+                            <p class="paragraph">{{ item.value }}</p>
+                        </div>
                         {% elif item.type == "list"  %}
-                        <div class="list">
-                            <p class="paragraph">{{ item.value.title }}</p>
+                        <div class="text-card">
+                            <p class="paragraph text-card__title">{{ item.value.title }}</p>
                             <ul>
                                 {% for li in item.value.values %}
                                 <li class="product-li">{{ li }}</li>
@@ -233,11 +235,11 @@
         
         {% include 'main/modal_form.html' %}
         
-        <script src="{% static 'main/js/product.js' %}?v=20261208a"></script>
-        <script src="{% static 'main/js/header.js' %}?v=20261208a"></script>
-        <script src="{% static 'main/js/modal_form.js' %}?v=20261208a"></script>
-        <script src="{% static 'main/js/base.js' %}?v=20261208a"></script>
-        <script src="{% static 'main/js/tracker.js' %}?v=20261208a"></script>
+        <script src="{% static 'main/js/product.js' %}?v=20261210m"></script>
+        <script src="{% static 'main/js/header.js' %}?v=20261210m"></script>
+        <script src="{% static 'main/js/modal_form.js' %}?v=20261210m"></script>
+        <script src="{% static 'main/js/base.js' %}?v=20261210m"></script>
+        <script src="{% static 'main/js/tracker.js' %}?v=20261210m"></script>
     </body>
 
 </html>

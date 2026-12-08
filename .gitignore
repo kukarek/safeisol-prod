@@ -24,3 +24,5 @@ screens/
 screens_local/
 _*.py
 
+
+screens*/
