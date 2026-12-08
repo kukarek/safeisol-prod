@@ -43,12 +43,12 @@ fi
 # статику «освежаем», иначе css/js/картинки не доедут до nginx.
 git diff --name-only -z "$PREV" "$NEW" -- main/static static | xargs -0 -r touch --
 
-if grep -qE '(^Dockerfile$|^requirements\.txt$|^docker-compose\.yml$)' <<<"$CHANGED"; then
+if grep -qE '(^Dockerfile$|^requirements\.txt$|^requirements/)' <<<"$CHANGED"; then
     c "Менялись Dockerfile/requirements — пересобираю образ"
     "${COMPOSE[@]}" build || die "сборка не удалась, работающая версия не тронута"
     "${COMPOSE[@]}" up -d
 else
-    "${COMPOSE[@]}" up -d --no-build 2>/dev/null || "${COMPOSE[@]}" up -d
+    "${COMPOSE[@]}" up -d --no-build
 fi
 
 if [[ -n "$CHANGED" ]]; then
