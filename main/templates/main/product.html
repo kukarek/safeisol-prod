@@ -142,7 +142,7 @@
                 <div class="container">
 
                     <div class="product-full-description" id="content-desc">
-                        {% for item in product.content.description %}
+                        {% for item in description_blocks %}
                         {% if item.type == "paragraph" %}
                         <div class="text-card">
                             <p class="paragraph">{{ item.value }}</p>

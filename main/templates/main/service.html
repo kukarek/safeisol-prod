@@ -85,7 +85,7 @@
             <div class="container"> 
                 
                 <div class="service-description">
-                    {% for item in service.content %}
+                    {% for item in content_blocks %}
                     {% if item.type == "paragraph" %}
                     <div class="text-card{% if forloop.first %} text-card--lead{% endif %}">
                         <p class="paragraph">{{ item.value }}</p>

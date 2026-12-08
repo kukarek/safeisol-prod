@@ -1,6 +1,7 @@
 from django.views.generic import ListView, DetailView
 from django.shortcuts import get_object_or_404
 from main import models, mixins
+from main.content import group_content_blocks
 
 
 class Services(mixins.BreadcrumbsMixin, ListView):
@@ -43,5 +44,6 @@ class Service(mixins.BreadcrumbsMixin, DetailView):
         context = super().get_context_data(**kwargs)
         service = self.get_object()
         context['service'] = service
+        context['content_blocks'] = group_content_blocks(service.content)
         context['breadcrumbs'] = self.get_breadcrumbs(service)
         return context

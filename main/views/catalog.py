@@ -1,6 +1,7 @@
 from django.views.generic import TemplateView, DetailView
 from django.shortcuts import get_object_or_404, redirect
 from main import models, mixins
+from main.content import group_content_blocks
 from django.db.models import QuerySet
 
 
@@ -111,9 +112,13 @@ class Product(mixins.BreadcrumbsMixin, DetailView):
     def get_context_data(self, **kwargs) -> dict:
         """
         Returns the context data for the product page.
-        Adds the product object to the context.
+        Adds the product object to the context, а описание — уже сгруппированным
+        (заголовок списка и сам список идут одним блоком).
         """
         context = super().get_context_data(**kwargs)
         product = self.get_object()
         context['product'] = product
+        context['description_blocks'] = group_content_blocks(
+            (product.content or {}).get('description') or []
+        )
         return context
