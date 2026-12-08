@@ -23,10 +23,13 @@ class NotifyManager:
         serializer = ContactRequestSerializer(contact)
         data = serializer.data
 
+        page_title = (data.get('page_title') or '').strip()
+
         message = f"""
 Имя: {data['name']}
 Телефон: {data['phone']}
 Email: {data['email']}
+{f"Страница: {page_title}" if page_title else "Страница: не определена"}
 
 {data['comment']}
 """.strip()

@@ -1,7 +1,24 @@
 window.addEventListener('load', () => {
     const modal_form = document.getElementById('modal-form');
     const openModalBtns = document.querySelectorAll('.openModalForm'); // все кнопки «Оставить заявку»
+    const pageTitleInput = document.getElementById('pageTitleInput');
     let savedScroll = 0;
+
+    // Заголовок раздела, с которого открыли форму: только текст, без URL.
+    function sectionTitle() {
+        const el = document.querySelector('.section-title')
+            || document.querySelector('.products-title')
+            || document.querySelector('.main-title')
+            || document.querySelector('h1');
+        const text = el ? el.textContent : document.title;
+        return (text || '').replace(/\s+/g, ' ').trim();
+    }
+
+    function syncPageTitle() {
+        if (pageTitleInput) {
+            pageTitleInput.value = sectionTitle();
+        }
+    }
 
     // Пока форма открыта — страница под ней не прокручивается.
     // На iOS надёжнее всего «заморозить» body через position: fixed.
@@ -28,6 +45,7 @@ window.addEventListener('load', () => {
     }
 
     function openModal() {
+        syncPageTitle();
         modal_form.style.display = 'flex';
         lockScroll();
         requestAnimationFrame(() => {
@@ -80,6 +98,8 @@ window.addEventListener('load', () => {
 
     contactForm.addEventListener('submit', (e) => {
         e.preventDefault();
+
+        syncPageTitle();
 
         const form = e.target;
         const formData = new FormData(form);

@@ -235,6 +235,12 @@ class ContactRequest(models.Model):
     phone = models.CharField(max_length=50)
     email = models.EmailField()
     comment = models.TextField(blank=True)
+    page_title = models.CharField(
+        "Страница заявки",
+        max_length=255,
+        blank=True,
+        help_text="Заголовок раздела, с которого отправили заявку",
+    )
     created_at = models.DateTimeField(auto_now_add=True)
     status = models.CharField(max_length=10, choices=STATUS_CHOICES, default=STATUS_PENDING)
     error_message = models.TextField(blank=True)

@@ -436,26 +436,28 @@ img {
     align-content: flex-start;
 }
 
+/* Каталог — 5 карточек в ряд */
 .catalog-grid .product-cards-inner .product {
-    flex: 0 0 calc(25% - 9px);
-    width: calc(25% - 9px);
+    flex: 0 0 calc(20% - 9.6px);
+    width: calc(20% - 9.6px);
     min-width: 0;
-    max-width: calc(25% - 9px);
+    max-width: calc(20% - 9.6px);
     margin: 0;
 }
 
 .catalog-grid .product-cards-inner .product .product-img-block {
-    height: clamp(140px, 14vw, 196px);
-    padding: 16px;
+    height: clamp(120px, 11vw, 168px);
+    padding: 14px;
 }
 
 .catalog-grid .product-cards-inner .product .product-name-block {
-    min-height: 76px;
-    padding: 14px 14px 18px;
+    min-height: 72px;
+    padding: 12px 12px 16px;
 }
 
 .catalog-grid .product-cards-inner .product .product-name {
-    font-size: 14.5px;
+    font-size: 13px;
+    line-height: 1.35;
 }
 
 @media (max-width: 990px) {
@@ -2096,7 +2098,38 @@ img {
         height: auto;
         max-height: 92vh;
         border-radius: 16px 16px 0 0;
-        padding: 20px 18px calc(20px + env(safe-area-inset-bottom));
+        padding: 46px 18px calc(18px + env(safe-area-inset-bottom));
+    }
+
+    .modal-form-title {
+        margin-bottom: 12px;
+        font-size: 21px;
+    }
+
+    /* На телефоне лист подстраивается под содержимое — ничего не растягиваем */
+    #contactForm {
+        flex: 0 0 auto;
+    }
+
+    .submit-btn {
+        margin-top: 18px;
+    }
+
+    .questionnaire {
+        margin-top: 10px;
+    }
+
+    .close-form {
+        top: 12px;
+        right: 12px;
+        width: 36px;
+        height: 36px;
+        border-radius: 10px;
+    }
+
+    .close-form svg {
+        width: 16px;
+        height: 16px;
     }
 
     .modal-form-content .submit-btn {

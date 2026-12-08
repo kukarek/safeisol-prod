@@ -28,4 +28,4 @@ class ContactRequestSerializer(serializers.ModelSerializer):
     """
     class Meta:
         model = ContactRequest
-        fields = ['name', 'phone', 'email', 'comment']
+        fields = ['name', 'phone', 'email', 'comment', 'page_title']

@@ -62,8 +62,8 @@ class ProductsAdmin(admin.ModelAdmin):
 class ContactRequestAdmin(admin.ModelAdmin):
     """Admin interface for managing contact requests."""
 
-    list_display = ('name', 'email', 'phone', 'created_at', 'status')
-    search_fields = ('name', 'email', 'phone')
+    list_display = ('name', 'email', 'phone', 'page_title', 'created_at', 'status')
+    search_fields = ('name', 'email', 'phone', 'page_title')
     list_filter = ('created_at', 'status')
     readonly_fields = ('error_message',)
 

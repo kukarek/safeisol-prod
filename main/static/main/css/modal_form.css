@@ -15,8 +15,11 @@
 
 .modal-form-content {
     position: relative;
+    display: flex;
+    flex-direction: column;
     background-color: #fff;
-    padding: 30px;
+    /* большой отступ сверху + контент тянется на всю высоту */
+    padding: 64px 32px 26px;
     border-radius: 10px;
     max-width: 500px;
     width: 100%;
@@ -26,25 +29,58 @@
     overflow-y: auto;
 }
 
+.modal-form-title {
+    margin: 0 0 16px;
+    font-size: clamp(22px, 2.4vw, 30px);
+    line-height: 1.2;
+}
+
+/* форма занимает всё свободное место, кнопка — у нижнего края */
+#contactForm {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    min-height: 0;
+}
+
 .close-form {
-    cursor: pointer;
-    font-size: 30px;
-    line-height: 1;
     position: absolute;
-    top: 14px;
-    right: 18px;
+    top: 16px;
+    right: 16px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     width: 40px;
     height: 40px;
     padding: 0;
-    border: 0;
-    border-radius: 50%;
-    background: transparent;
-    color: var(--dark_gray);
-    transition: background-color .2s ease;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: #fff;
+    color: var(--muted);
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    transition: color .2s var(--ease), background-color .2s var(--ease),
+                border-color .2s var(--ease), transform .15s var(--ease);
+}
+
+.close-form svg {
+    width: 18px;
+    height: 18px;
+    transition: transform .25s var(--ease);
 }
 
 .close-form:hover {
-    background: var(--light_gray);
+    color: var(--brand);
+    border-color: rgba(210, 58, 5, .35);
+    background: var(--brand-soft);
+}
+
+.close-form:hover svg {
+    transform: rotate(90deg);
+}
+
+.close-form:active {
+    transform: scale(.94);
 }
 
 /* Поля только внутри формы заявки: раньше селектор `input` был глобальным
@@ -86,7 +122,7 @@
     font-size: 18px;
     color: var(--light_gray);
     border: 1px solid var(--orange);
-    margin-top: 20px;
+    margin-top: auto;      /* кнопка прижата к низу формы */
     transition: background-color 0.3s ease, border 0.3s ease;
 }
 
