@@ -26,3 +26,5 @@ _*.py
 
 
 screens*/
+
+_*.sh
