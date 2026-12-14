@@ -1599,6 +1599,48 @@ img {
     z-index: 3000;
 }
 
+/* ---------- Просмотр картинок (лайтбокс) ---------- */
+
+/* Лайтбокс выше липкой шапки, меню и формы */
+.modal {
+    z-index: 4000;
+}
+
+/* Крестик закрытия в правом верхнем углу: серый, без рамки */
+.lightbox-close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: 0;
+    outline: none;
+    background: transparent;
+    color: #9aa1ab;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    transition: color .2s var(--ease), transform .15s var(--ease);
+}
+
+.lightbox-close svg {
+    width: 22px;
+    height: 22px;
+    pointer-events: none;
+}
+
+.lightbox-close:hover {
+    color: #fff;
+}
+
+.lightbox-close:active {
+    transform: scale(.94);
+}
+
 /* Кнопка меню: без «серой» подложки после тапа */#mobile-menu-button {
     background: transparent;
     border: 0;
@@ -2143,6 +2185,48 @@ img {
     .close-form svg {
         width: 16px;
         height: 16px;
+    }
+
+    /* --- Лайтбокс на мобильном: картинка целиком, без обрезки краёв --- */
+
+    .modal {
+        overflow: hidden;
+        padding: 0;
+    }
+
+    .modal-content {
+        display: flex;
+        width: 100%;
+        height: 100%;
+        padding: 58px 12px 16px;
+        box-sizing: border-box;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .modal .modal-image {
+        position: static;
+        top: auto;
+        left: auto;
+        width: auto;
+        height: auto;
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+        transform: none;
+        transform-origin: center;
+    }
+
+    .lightbox-close {
+        top: 10px;
+        right: 10px;
+        width: 44px;
+        height: 44px;
+    }
+
+    .lightbox-close svg {
+        width: 24px;
+        height: 24px;
     }
 
     .modal-form-content .submit-btn {

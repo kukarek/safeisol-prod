@@ -7,11 +7,23 @@ function openModal(imgElement) {
   const modalImage = document.getElementById('modalImage');
 
   modalImage.src = imgElement.src;
-  modalImage.style.transform = 'scale(1) translate(-50%, -50%)';  // Убираем начальный зум и центрируем
-  modalImage.style.position = 'absolute';  // Устанавливаем позицию абсолютную
-  modalImage.style.top = '50%';  // Центрируем по вертикали
-  modalImage.style.left = '50%'; // Центрируем по горизонтали
-  modalImage.style.transformOrigin = 'center center'; // Увеличение по центру
+
+  if (window.matchMedia('(max-width: 990px)').matches) {
+    // На телефоне картинка просто вписывается в экран (без абсолютного
+    // позиционирования и зума по удержанию) — края не обрезаются.
+    modalImage.style.position = '';
+    modalImage.style.top = '';
+    modalImage.style.left = '';
+    modalImage.style.transform = '';
+    modalImage.style.transformOrigin = '';
+  } else {
+    modalImage.style.transform = 'scale(1) translate(-50%, -50%)';  // Убираем начальный зум и центрируем
+    modalImage.style.position = 'absolute';  // Устанавливаем позицию абсолютную
+    modalImage.style.top = '50%';  // Центрируем по вертикали
+    modalImage.style.left = '50%'; // Центрируем по горизонтали
+    modalImage.style.transformOrigin = 'center center'; // Увеличение по центру
+  }
+
   modal.style.display = "flex";
 
   setTimeout(() => {
@@ -25,6 +37,9 @@ function openModal(imgElement) {
 const modalImage = document.getElementById('modalImage');
 
 modalImage.addEventListener('mousedown', (e) => {
+  // На телефоне зум по удержанию не нужен — картинка и так целиком
+  if (window.matchMedia('(max-width: 990px)').matches) return;
+
   // Устанавливаем флаг, что пользователь удерживает ЛКМ
   isZooming = true;
 

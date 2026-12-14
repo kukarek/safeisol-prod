@@ -57,13 +57,13 @@
             }
         }
         </script>
-        <link type="text/css" href="{% static 'main/css/base.css' %}?v=20261213a" rel="stylesheet">
-        <link type="text/css" href="{% static 'main/css/breadcrumbs.css' %}?v=20261213a" rel="stylesheet">
-        <link type="text/css" href="{% static 'main/css/header.css' %}?v=20261213a" rel="stylesheet">
-        <link type="text/css" href="{% static 'main/css/complete_projects.css' %}?v=20261213a" rel="stylesheet">
-        <link type="text/css" href="{% static 'main/css/adaptive.css' %}?v=20261213a" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/base.css' %}?v=20261214a" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/breadcrumbs.css' %}?v=20261214a" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/header.css' %}?v=20261214a" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/complete_projects.css' %}?v=20261214a" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/adaptive.css' %}?v=20261214a" rel="stylesheet">
         <link rel="icon" href="{% static 'main/media/logo-ico.png' %}" type="image/x-icon">
-        <link type="text/css" href="{% static 'main/css/ui.css' %}?v=20261213a" rel="stylesheet">
+        <link type="text/css" href="{% static 'main/css/ui.css' %}?v=20261214a" rel="stylesheet">
 </head>
 
     <body>
@@ -111,6 +111,9 @@
 
         <!-- Модальное окно -->
         <div id="modal" class="modal" onclick="closeModal(event)">
+            <button type="button" class="lightbox-close close" onclick="closeModal(event)" aria-label="Закрыть просмотр">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </button>
             <div class="modal-content" onclick="closeModal(event)">
               <img class="modal-image zoomable" id="modalImage" />
             </div>
@@ -118,10 +121,10 @@
 
         {% footer %}
 
-        <script src="{% static 'main/js/base.js' %}?v=20261213a"></script>
-        <script src="{% static 'main/js/header.js' %}?v=20261213a"></script>
-        <script src="{% static 'main/js/complete_projects.js' %}?v=20261213a"></script>
-        <script src="{% static 'main/js/tracker.js' %}?v=20261213a"></script>
+        <script src="{% static 'main/js/base.js' %}?v=20261214a"></script>
+        <script src="{% static 'main/js/header.js' %}?v=20261214a"></script>
+        <script src="{% static 'main/js/complete_projects.js' %}?v=20261214a"></script>
+        <script src="{% static 'main/js/tracker.js' %}?v=20261214a"></script>
 
     </body>
 
