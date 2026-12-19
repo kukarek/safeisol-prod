@@ -1,7 +1,6 @@
 # Safeisol migration architecture (implementation spec)
 
-Status: implementation complete and locally verified; **not deployed**. The existing Django site
-stays untouched and remains the production site until the owner reviews the new stack locally.
+Status: implemented, locally verified and **deployed to production on 2026-12-19**. The legacy Django stack is stopped and retained for rollback; see [production-deployment.md](production-deployment.md).
 
 ## Target decision
 
@@ -13,7 +12,7 @@ stays untouched and remains the production site until the owner reviews the new 
   database. Content changes ship by rebuild/redeploy. This is intentional: the old admin was never used.
 - **Runtime data:** PostgreSQL for contact requests and tracker events. Celery + Redis for email
   delivery, using an explicit task enqueued by FastAPI (no Django signals).
-- **Local verification first.** No deployment, no production database connection, no service restart.
+- **Local verification first.** The migration was implemented and verified locally before the owner-approved production cutover on 2026-12-19.
 - **URLs:** all public page URLs and public static URLs remain exactly the same.
 - **Design:** port the existing markup and CSS 1:1. Do not redesign, restructure sections, or change
   visible copy. Accessibility and semantic fixes are allowed only if they do not alter appearance.
@@ -130,11 +129,11 @@ products/services; display order follows the live site where it differs.
 - frontend-engineer: frontend/** except frontend/public/static/**; reads content/** and legacy
   files; must not edit content/** or legacy files.
 - qa-reviewer (after first integration): qa/** only; reports, does not patch product code.
-- No role may modify legacy Django files, git branches, production services, or deploy anything.
+- During the migration phase no role modified legacy Django files, git branches, production services, or deployed anything. The owner approved the cutover and the Lead performed it on 2026-12-19.
 
 ## Non-goals for this pass
 
-- No deployment, DNS/TLS changes, or production DB migration.
+- No deployment, DNS/TLS changes or production DB migration during the implementation phase; the owner-approved production cutover on 2026-12-19 is documented in production-deployment.md.
 - No new admin/CRM/content editor.
 - No redesign or new marketing features.
 - No migration of historical Django leads/tracker records (new tables); public content is migrated.

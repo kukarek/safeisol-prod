@@ -1,8 +1,9 @@
 # Local verification — Safeisol Nuxt 3 + FastAPI
 
-This document is for the owner's local review. **Nothing is deployed. Production is still the
-legacy Django site.** Do not run `deploy.py`, `deploy.sh`, the legacy `Dockerfile` or the
-legacy `docker-compose.yml` while checking this migration.
+This document is for local development and review. **Production was cut over to the Nuxt 3 +
+FastAPI stack on 2026-12-19** (see [production-deployment.md](production-deployment.md)). The legacy
+Django stack is stopped for rollback. Do not run the retired `deploy.py` / `deploy.sh`; the
+production runbook and rollback commands are in the production-deployment document.
 
 ## Option A — fast local review (no Docker)
 
@@ -123,6 +124,5 @@ Mailpit at http://127.0.0.1:8025/.
 - External geo enrichment for tracker events.
 - A content editor/admin.
 
-After the owner's review, deployment requires switching the production deployment configuration
-(and TLS/DB/SMTP env mapping) from the legacy Django stack to this stack. Those old deploy files
-were deliberately left untouched.
+The owner-approved production cutover was completed on 2026-12-19. The legacy deploy files are kept
+for rollback reference and are now guarded from accidental use; see production-deployment.md.

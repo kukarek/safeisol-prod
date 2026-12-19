@@ -7,7 +7,7 @@
 #
 # Prerequisites on the server:
 #   - /root/safeisol-prod/.env.production (gitignored, generated from .env)
-#   - images safeisol-api:2026-12-19 and safeisol-frontend:2026-12-19 loaded
+#   - images safeisol-api:2026-12-19 and safeisol-frontend:2026-12-19b loaded
 #   - Let's Encrypt certificate at /etc/letsencrypt/live/safeisol.ru/
 #   - /var/www/certbot for ACME renewal and the Yandex verification file
 #   - legacy nginx stopped before this stack binds ports 80/443
@@ -65,7 +65,7 @@ services:
     logging: *default-logging
 
   frontend:
-    image: safeisol-frontend:2026-12-19
+    image: safeisol-frontend:2026-12-19b
     build:
       context: .
       dockerfile: deploy/frontend.Dockerfile

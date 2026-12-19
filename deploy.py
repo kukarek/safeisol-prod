@@ -1,15 +1,12 @@
 #!/usr/bin/env python3
 """
-Деплой safeisol.
+[RETIRED] Legacy deployment helper for the old Django stack.
 
-Локально: коммитит изменения, пушит в origin/main и запускает по SSH
-серверный скрипт `deploy.sh`, который делает всё остальное:
-git pull -> миграции -> collectstatic -> перезапуск -> проверка сайта.
+Production cut over to Nuxt 3 + FastAPI on 2026-12-19. This entrypoint now
+refuses to run; use docs/production-deployment.md for the current rollout
+and rollback procedure.
 
-Использование:
-    python deploy.py -m "сообщение коммита"
-
-Доступы к серверу (SERVER, SERVER_PASS) берутся из .env и в git не попадают.
+Use: (historical) python deploy.py -m "сообщение коммита"
 """
 
 from __future__ import annotations
@@ -120,6 +117,16 @@ def deploy_on_server(server: str, password: str, branch: str) -> None:
 
 
 def main() -> int:
+    # Retired after the 2026-12-19 production cutover to Nuxt 3 + FastAPI.
+    # Do not commit/push/restart the legacy Django stack from this entrypoint;
+    # see docs/production-deployment.md for the current rollout and rollback.
+    print(
+        "Legacy deployment entrypoint is retired. Production now runs the Nuxt 3/FastAPI stack; "
+        "see docs/production-deployment.md.",
+        file=sys.stderr,
+    )
+    return 2
+
     parser = argparse.ArgumentParser(description="Коммит + деплой safeisol")
     parser.add_argument("-m", "--message", dest="message", default="",
                         help="Сообщение коммита (по умолчанию — с датой)")

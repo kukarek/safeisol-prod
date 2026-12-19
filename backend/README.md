@@ -411,4 +411,4 @@ Covered by the suite (88 tests): product endpoint (valid, missing, invalid JSON/
 - Follow-up dedup round: migration 0002 must run (the stack entrypoint runs migrations before uvicorn), which adds and backfills `contact_requests.fingerprint`; no data reset is needed for existing leads. `DUPLICATE_WINDOW_HOURS` defaults to 24 and is the Lead/owner policy knob.
 - Content for `/api/products/` is baked into the image at `/srv/content/products.json`; rebuild the images after changing `content/`.
 - Do not put production DB/SMTP credentials in `backend/.env` for local review; use placeholders. This deliverable did not connect to any production service.
-- The legacy Django app/static site remains the production site until the owner approves the local review and the deployment configuration is switched.
+- Production cut over to this stack on 2026-12-19; see docs/production-deployment.md. The legacy Django stack is stopped and retained for rollback; its lead/tracker rows were not imported into the new tables.

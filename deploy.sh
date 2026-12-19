@@ -20,6 +20,11 @@ c()   { printf '\n\033[1;36m==> %s\033[0m\n' "$*"; }
 die() { printf '\n\033[1;31m!! %s\033[0m\n' "$*" >&2; exit 1; }
 trap 'die "прервано на строке $LINENO"' ERR
 
+# Retired after the 2026-12-19 production cutover to Nuxt 3 + FastAPI.
+# Keeping this guard prevents the legacy Django stack from being started by
+# accident while the new stack owns ports 80/443.
+die "Legacy Django deployment is retired. Production now runs the Nuxt 3/FastAPI stack; see docs/production-deployment.md (including the rollback procedure)."
+
 [[ -z "$(git status --porcelain --untracked-files=no)" ]] || die "в каталоге есть локальные изменения — уберите их перед деплоем"
 
 PREV="$(git rev-parse --short HEAD)"

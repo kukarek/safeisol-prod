@@ -3,6 +3,24 @@ const route = useRoute()
 const runtimeConfig = useRuntimeConfig()
 const metrikaEnabled = computed(() => Boolean(runtimeConfig.public.metrikaEnabled))
 
+/*
+ * The Metrika no-JS pixel must not live inside the Vue root: with scripting
+ * enabled browsers parse <noscript> content as text, which makes Vue see a
+ * hydration mismatch. Unhead renders it at the end of <body> instead, outside
+ * the hydrated tree.
+ */
+useHead(() => ({
+  noscript: metrikaEnabled.value
+    ? [
+        {
+          innerHTML:
+            '<div><img src="https://mc.yandex.ru/watch/111835805" style="position:absolute; left:-9999px;" alt="" /></div>',
+          tagPosition: 'bodyClose' as const,
+        },
+      ]
+    : [],
+}))
+
 /* Sticky navbar, ported from base.js (desktop only, > 1080px). */
 let navbarEl: HTMLElement | null = null
 let threshold = 0
@@ -45,7 +63,4 @@ watch(
   <slot />
   <SiteFooter />
   <LeadModal />
-  <noscript v-if="metrikaEnabled">
-    <div><img src="https://mc.yandex.ru/watch/111835805" style="position:absolute; left:-9999px;" alt="" /></div>
-  </noscript>
 </template>

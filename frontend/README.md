@@ -72,7 +72,10 @@ npm run generate:production
 
 The client plugin calls `init` once (initial hit) and `ym(..., 'hit', url, { referer })`
 on later SPA route changes — the initial URL is not counted twice. The Yandex
-verification meta stays in the global head.
+verification meta stays in the global head. The Metrika `<noscript>` pixel is added by the
+layout through `useHead` with `tagPosition: 'bodyClose'`, outside `#__nuxt`; do not put it
+back into the Vue template, because browsers parse noscript content as text and Vue would
+report a hydration mismatch in Metrika-enabled production builds.
 
 ## Tracker
 

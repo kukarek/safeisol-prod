@@ -1,9 +1,6 @@
 # Safeisol — Nuxt 3 + FastAPI migration
 
-**Status: implemented, owner-review bug fixes applied, local QA PASS; NOT DEPLOYED.** Production still serves the legacy
-Django site. Do not run `deploy.py`, `deploy.sh`, the legacy `Dockerfile`, or the legacy
-`docker-compose.yml` for this migration until the owner approves the local review and the
-production cutover is explicitly prepared.
+**Status: deployed to production at safeisol.ru on 2026-12-19 (Nuxt 3 + FastAPI).** The legacy Django stack is stopped and retained for rollback. Do not run the retired legacy `deploy.py` / `deploy.sh`; see [docs/production-deployment.md](docs/production-deployment.md). The local-development instructions below remain valid.
 
 ## What changed
 
@@ -16,12 +13,19 @@ production cutover is explicitly prepared.
   No Django, DRF, admin, auth or sessions remain in the new stack.
 - **`content/`** — versioned JSON content (the old admin was never used). Changes ship by
   rebuild/redeploy.
-- **`deploy/`**, **`docker-compose.local.yml`** — local preview image/config and generated
-  Nginx redirects.
+- **`deploy/`**, **`docker-compose.local.yml`**, **`docker-compose.prod.yml`** — local and
+  production container configs, Nginx configs and generated redirects.
 - **`main/`**, **`safeisol/`**, **`manage.py`**, old `Dockerfile`/`docker-compose.yml` —
   legacy Django files kept as reference/rollback only. The new stack never imports or reads them.
 
-## Local review
+## Production
+
+The production site is the new Nuxt 3 + FastAPI stack; the legacy Django stack is stopped and kept for rollback.
+The full rollout, backup, verification, TLS-renewal and rollback procedure is in
+[docs/production-deployment.md](docs/production-deployment.md). Legacy Django contact/tracker tables remain in the
+database untouched; their rows were not imported into the new tables.
+
+## Local development and review
 
 Start here: [docs/local-verification.md](docs/local-verification.md).
 
@@ -64,6 +68,7 @@ production counter. Production builds use `npm run generate:production` or
 ## Docs and evidence
 
 - [docs/migration-architecture.md](docs/migration-architecture.md) — architecture, URL/API/content contracts.
+- [docs/production-deployment.md](docs/production-deployment.md) — production topology, release, verification, TLS renewal and rollback.
 - [docs/local-verification.md](docs/local-verification.md) — exact local review commands and checklist.
 - [frontend/README.md](frontend/README.md) — build, CSS, tracker, Metrika and preview details.
 - [backend/README.md](backend/README.md) — API, env, database, Celery, email and resend CLI.
@@ -80,4 +85,4 @@ Push-Location frontend; npm run generate; npm run test:e2e; Pop-Location
 docker compose -f docker-compose.local.yml config --quiet
 ```
 
-Deployment: **blocked pending owner review**.
+Production was cut over on 2026-12-19. Legacy deployment entrypoints are retired; see [docs/production-deployment.md](docs/production-deployment.md).
