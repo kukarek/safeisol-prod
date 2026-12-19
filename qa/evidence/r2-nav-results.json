@@ -1,0 +1,22 @@
+{
+  "site": "http://127.0.0.1:8080",
+  "checks": [
+    {
+      "check": "Breadcrumb certificates -> about scrolls to top",
+      "ok": true,
+      "detail": "before=700 after=0"
+    },
+    {
+      "check": "Header nav from scrolled certificates -> services scrolls to top",
+      "ok": true,
+      "detail": "scrollY=0"
+    },
+    {
+      "check": "Breadcrumb about -> home scrolls to top",
+      "ok": true,
+      "detail": "scrollY=0"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": []
+}

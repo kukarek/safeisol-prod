@@ -1,0 +1,79 @@
+{
+  "checks": [
+    {
+      "check": "Modal first submit shows success text",
+      "ok": true,
+      "detail": "dialogs=['Заявка принята!']"
+    },
+    {
+      "check": "Modal first submit returned 200",
+      "ok": true,
+      "detail": "responses=[{'status': 200, 'url': 'http://127.0.0.1:3100/api/send_contacts/'}]"
+    },
+    {
+      "check": "Modal first submit inserted exactly one row",
+      "ok": true,
+      "detail": "by_email=1 total 5->6"
+    },
+    {
+      "check": "Modal duplicate shows exact 'Заявка уже отправлена.'",
+      "ok": true,
+      "detail": "new_dialogs=['Заявка уже отправлена.'] all=['Заявка принята!', 'Заявка уже отправлена.']"
+    },
+    {
+      "check": "Modal duplicate request returned 409",
+      "ok": true,
+      "detail": "new_responses=[{'status': 409, 'url': 'http://127.0.0.1:3100/api/send_contacts/'}]"
+    },
+    {
+      "check": "Modal stays open after duplicate",
+      "ok": true,
+      "detail": "display=flex"
+    },
+    {
+      "check": "Duplicate modal submit added no row",
+      "ok": true,
+      "detail": "by_email=1 total 6->6"
+    },
+    {
+      "check": "Modal 429 shows server rate-limit detail exactly",
+      "ok": true,
+      "detail": "new_dialogs=['Слишком много заявок. Попробуйте позже.']"
+    },
+    {
+      "check": "Modal 429 request returned 429",
+      "ok": true,
+      "detail": "responses=[{'status': 429, 'url': 'http://127.0.0.1:3101/api/send_contacts/'}]"
+    },
+    {
+      "check": "Modal stays open after 429",
+      "ok": true,
+      "detail": "display=flex"
+    },
+    {
+      "check": "429 modal submit added no row (rate DB still 4 rows)",
+      "ok": true,
+      "detail": "by_email=0 total=4"
+    }
+  ],
+  "dialogs": [
+    "Заявка принята!",
+    "Заявка уже отправлена.",
+    "Слишком много заявок. Попробуйте позже."
+  ],
+  "responses": [
+    {
+      "status": 200,
+      "url": "http://127.0.0.1:3100/api/send_contacts/"
+    },
+    {
+      "status": 409,
+      "url": "http://127.0.0.1:3100/api/send_contacts/"
+    }
+  ],
+  "console_errors": [
+    "Failed to load resource: the server responded with a status of 409 (Conflict)",
+    "Failed to load resource: the server responded with a status of 429 (Too Many Requests)"
+  ],
+  "page_errors": []
+}

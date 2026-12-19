@@ -1,0 +1,7 @@
+run=C:\Users\mik16\AppData\Local\Temp\safeisol-qa-r2-20261219-194402
+mailpit=qa-r2-mailpit-194402
+api8200=6752
+api8201=18208
+api8202=8392
+preview3100=25048
+preview3101=19048

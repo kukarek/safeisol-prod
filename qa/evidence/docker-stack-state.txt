@@ -1,0 +1,64 @@
+﻿=== final Docker stack state generated 2026-12-19T18:46:52.1742970+03:00 ===
+NOTE: the QA contact-endpoint 429s are the shared 5/hour limiter (3 Lead leads + QA invalid POSTs); no QA lead/email was added.
+=== docker compose ps ===
+NAME                        IMAGE                     COMMAND                  SERVICE    CREATED         STATUS                   PORTS
+safeisol-local-api-1        safeisol-local-api        "sh -c 'python -m al…"   api        8 minutes ago   Up 8 minutes (healthy)   127.0.0.1:8100->8000/tcp
+safeisol-local-db-1         postgres:17-alpine        "docker-entrypoint.s…"   db         8 minutes ago   Up 8 minutes (healthy)   5432/tcp
+safeisol-local-frontend-1   safeisol-local-frontend   "/docker-entrypoint.…"   frontend   2 minutes ago   Up 2 minutes             127.0.0.1:8080->80/tcp
+safeisol-local-mailpit-1    axllent/mailpit:latest    "/mailpit"               mailpit    8 minutes ago   Up 8 minutes (healthy)   127.0.0.1:8025->8025/tcp
+safeisol-local-redis-1      redis:7-alpine            "docker-entrypoint.s…"   redis      8 minutes ago   Up 8 minutes (healthy)   6379/tcp
+safeisol-local-worker-1     safeisol-local-worker     "python -m celery -A…"   worker     7 minutes ago   Up 7 minutes             8000/tcp
+=== images ===
+CONTAINER                   REPOSITORY                TAG                 PLATFORM            IMAGE ID            SIZE                CREATED
+safeisol-local-api-1        safeisol-local-api        latest              linux/amd64         8a11076e1c14        207MB               10 minutes ago
+safeisol-local-db-1         postgres                  17-alpine           linux/amd64         14ade0acda6a        310MB               292 years ago
+safeisol-local-frontend-1   safeisol-local-frontend   latest              linux/amd64         58899d042ba7        168MB               2 minutes ago
+safeisol-local-mailpit-1    axllent/mailpit           latest              linux/amd64         5ad1749a748c        36.8MB              292 years ago
+safeisol-local-redis-1      redis                     7-alpine            linux/amd64         bb8953020f65        39.6MB              292 years ago
+safeisol-local-worker-1     safeisol-local-worker     latest              linux/amd64         8a11076e1c14        207MB               10 minutes ago
+=== nginx absolute_redirect ===
+absolute_redirect off;
+=== nginx -t ===
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+=== redirect headers (relative) ===
+--- /about ---
+HTTP/1.1 301 Moved Permanently
+Location: /about/
+--- /catalog ---
+HTTP/1.1 301 Moved Permanently
+Location: /catalog/
+--- /category/sistemy-asu-tp/ ---
+HTTP/1.1 301 Moved Permanently
+Location: /product/avtomatizirovannye-sistemy-upravleniya-tehnologicheskimi-processami-i-zashity/
+=== follow on :8080 ===
+/about -> 200 final=http://127.0.0.1:8080/about/ redirects=1
+/catalog -> 200 final=http://127.0.0.1:8080/catalog/ redirects=1
+/category/sistemy-asu-tp/ -> 200 final=http://127.0.0.1:8080/product/avtomatizirovannye-sistemy-upravleniya-tehnologicheskimi-processami-i-zashity/ redirects=1
+=== worker health/api health/packaging ===
+worker health=no-healthcheck
+api health=healthy
+packaging 26.4 kombu 5.7.0
+=== contacts ===
+1|Docker Compose Lead|docker-lead@example.com|sent||Product page
+2|Docker Alias|alias@example.com|sent||
+3|Docker Final Lead|docker-final@example.com|sent||Contacts
+status_counts:
+sent=3
+=== tracker_events ===
+1|page_view|http://127.0.0.1:8080/|docker-visitor
+2|page_view|http://127.0.0.1:8080/|docker-visitor
+3|page_view|http://127.0.0.1:8080/qa-docker-reverify/|qa-docker-reverify
+4|page_view|http://127.0.0.1:8080/qa-docker-reverify/|qa-docker-reverify
+=== Mailpit total ===
+total=3 subjects=ÐÐ¾Ð²Ð°Ñ Ð·Ð°ÑÐ²ÐºÐ°!, ÐÐ¾Ð²Ð°Ñ Ð·Ð°ÑÐ²ÐºÐ°!, ÐÐ¾Ð²Ð°Ñ Ð·Ð°ÑÐ²ÐºÐ°!
+=== ports ===
+port 8080 listeners=1 pid=22716
+port 8100 listeners=1 pid=22716
+port 8025 listeners=1 pid=22716
+port 8000 listeners=1 pid=20812
+port 3000 listeners=0 pid=
+
+=== post-addendum Mailpit pin check ===
+compose source/config image: axllent/mailpit:v1.35.1
+running container image (not recreated): axllent/mailpit:latest (healthy); pin applies on next compose up/recreate

@@ -1,0 +1,267 @@
+{
+  "site": "http://127.0.0.1:8080",
+  "checks": [
+    {
+      "check": "/catalog/ @1366 first products-block margin-top=34 and title top=258",
+      "ok": true,
+      "detail": "{'marginTop': 34, 'titleTop': 258, 'scrollY': 0}"
+    },
+    {
+      "check": "/category/termochehly/ @1366 first products-block margin-top=34 and title top=258",
+      "ok": true,
+      "detail": "{'marginTop': 34, 'titleTop': 258, 'scrollY': 0}"
+    },
+    {
+      "check": "Home @1366 unaffected (first products-block margin-top=0, no .catalog-grid)",
+      "ok": true,
+      "detail": "{'marginTop': 0, 'hasCatalogGrid': False}"
+    },
+    {
+      "check": "/catalog/ @390 first products-block margin-top=16",
+      "ok": true,
+      "detail": "{'marginTop': 16, 'titleTop': 130, 'scrollY': 0}"
+    },
+    {
+      "check": "/category/termochehly/ @390 first products-block margin-top=16",
+      "ok": true,
+      "detail": "{'marginTop': 16, 'titleTop': 130, 'scrollY': 0}"
+    },
+    {
+      "check": "Home @390 unaffected (first products-block margin-top=0, no .catalog-grid)",
+      "ok": true,
+      "detail": "{'marginTop': 0, 'hasCatalogGrid': False}"
+    },
+    {
+      "check": "tiermochiekhly-vzryvozashchishchionnyie-safeisol-ex: initial exactly one visible panel (DESC), selected DESC, scrollable, no hash",
+      "ok": true,
+      "detail": "visible=[True, False, False] selected=['navbar-desc'] scrollY=120 hash=''"
+    },
+    {
+      "check": "tiermochiekhly-vzryvozashchishchionnyie-safeisol-ex: feature tab switches (one panel, selected class, content, scroll 120 preserved, no hash)",
+      "ok": true,
+      "detail": "visible=[False, True, False] selected=['navbar-feature'] classes={'navbar-desc': 'navbar-link', 'navbar-feature': 'selected', 'navbar-docs': 'navbar-link'} scroll=120 hash='' featureRows=22 docs=1 descChildren=4"
+    },
+    {
+      "check": "tiermochiekhly-vzryvozashchishchionnyie-safeisol-ex: docs tab switches (one panel, selected class, content, scroll 120 preserved, no hash)",
+      "ok": true,
+      "detail": "visible=[False, False, True] selected=['navbar-docs'] classes={'navbar-desc': 'navbar-link', 'navbar-feature': 'navbar-link', 'navbar-docs': 'selected'} scroll=120 hash='' featureRows=22 docs=1 descChildren=4"
+    },
+    {
+      "check": "tiermochiekhly-vzryvozashchishchionnyie-safeisol-ex: desc tab switches (one panel, selected class, content, scroll 120 preserved, no hash)",
+      "ok": true,
+      "detail": "visible=[True, False, False] selected=['navbar-desc'] classes={'navbar-desc': 'selected', 'navbar-feature': 'navbar-link', 'navbar-docs': 'navbar-link'} scroll=120 hash='' featureRows=22 docs=1 descChildren=4"
+    },
+    {
+      "check": "termochehly-safeisol-dlya-zaporno-reguliruyushej-armatury: initial exactly one visible panel (DESC), selected DESC, scrollable, no hash",
+      "ok": true,
+      "detail": "visible=[True, False, False] selected=['navbar-desc'] scrollY=120 hash=''"
+    },
+    {
+      "check": "termochehly-safeisol-dlya-zaporno-reguliruyushej-armatury: feature tab switches (one panel, selected class, content, scroll 120 preserved, no hash)",
+      "ok": true,
+      "detail": "visible=[False, True, False] selected=['navbar-feature'] classes={'navbar-desc': 'navbar-link', 'navbar-feature': 'selected'} scroll=120 hash='' featureRows=8 docs=0 descChildren=6"
+    },
+    {
+      "check": "termochehly-safeisol-dlya-zaporno-reguliruyushej-armatury: desc tab switches (one panel, selected class, content, scroll 120 preserved, no hash)",
+      "ok": true,
+      "detail": "visible=[True, False, False] selected=['navbar-desc'] classes={'navbar-desc': 'selected', 'navbar-feature': 'navbar-link'} scroll=120 hash='' featureRows=8 docs=0 descChildren=6"
+    },
+    {
+      "check": "termochehly-ognestojkie-safeisol: initial exactly one visible panel (DESC), selected DESC, scrollable, no hash",
+      "ok": true,
+      "detail": "visible=[True, False, False] selected=['navbar-desc'] scrollY=120 hash=''"
+    },
+    {
+      "check": "termochehly-ognestojkie-safeisol: feature tab switches (one panel, selected class, content, scroll 120 preserved, no hash)",
+      "ok": true,
+      "detail": "visible=[False, True, False] selected=['navbar-feature'] classes={'navbar-desc': 'navbar-link', 'navbar-feature': 'selected', 'navbar-docs': 'navbar-link'} scroll=120 hash='' featureRows=5 docs=1 descChildren=3"
+    },
+    {
+      "check": "termochehly-ognestojkie-safeisol: docs tab switches (one panel, selected class, content, scroll 120 preserved, no hash)",
+      "ok": true,
+      "detail": "visible=[False, False, True] selected=['navbar-docs'] classes={'navbar-desc': 'navbar-link', 'navbar-feature': 'navbar-link', 'navbar-docs': 'selected'} scroll=120 hash='' featureRows=5 docs=1 descChildren=3"
+    },
+    {
+      "check": "termochehly-ognestojkie-safeisol: desc tab switches (one panel, selected class, content, scroll 120 preserved, no hash)",
+      "ok": true,
+      "detail": "visible=[True, False, False] selected=['navbar-desc'] classes={'navbar-desc': 'selected', 'navbar-feature': 'navbar-link', 'navbar-docs': 'navbar-link'} scroll=120 hash='' featureRows=5 docs=1 descChildren=3"
+    },
+    {
+      "check": "termochehly-safeisol-dlya-parovyh-i-gazovyh-turbin: initial exactly one visible panel (DESC), selected DESC, scrollable, no hash",
+      "ok": true,
+      "detail": "visible=[True, False, False] selected=['navbar-desc'] scrollY=120 hash=''"
+    },
+    {
+      "check": "termochehly-safeisol-dlya-parovyh-i-gazovyh-turbin: feature tab switches (one panel, selected class, content, scroll 120 preserved, no hash)",
+      "ok": true,
+      "detail": "visible=[False, True, False] selected=['navbar-feature'] classes={'navbar-desc': 'navbar-link', 'navbar-feature': 'selected', 'navbar-docs': 'navbar-link'} scroll=120 hash='' featureRows=5 docs=1 descChildren=4"
+    },
+    {
+      "check": "termochehly-safeisol-dlya-parovyh-i-gazovyh-turbin: docs tab switches (one panel, selected class, content, scroll 120 preserved, no hash)",
+      "ok": true,
+      "detail": "visible=[False, False, True] selected=['navbar-docs'] classes={'navbar-desc': 'navbar-link', 'navbar-feature': 'navbar-link', 'navbar-docs': 'selected'} scroll=120 hash='' featureRows=5 docs=1 descChildren=4"
+    },
+    {
+      "check": "termochehly-safeisol-dlya-parovyh-i-gazovyh-turbin: desc tab switches (one panel, selected class, content, scroll 120 preserved, no hash)",
+      "ok": true,
+      "detail": "visible=[True, False, False] selected=['navbar-desc'] classes={'navbar-desc': 'selected', 'navbar-feature': 'navbar-link', 'navbar-docs': 'navbar-link'} scroll=120 hash='' featureRows=5 docs=1 descChildren=4"
+    },
+    {
+      "check": "korobki-soedinitelnye-vzryvozashishennye-safeisol-ex: initial exactly one visible panel (DESC), selected DESC, scrollable, no hash",
+      "ok": true,
+      "detail": "visible=[True, False, False] selected=['navbar-desc'] scrollY=120 hash=''"
+    },
+    {
+      "check": "korobki-soedinitelnye-vzryvozashishennye-safeisol-ex: feature tab switches (one panel, selected class, content, scroll 120 preserved, no hash)",
+      "ok": true,
+      "detail": "visible=[False, True, False] selected=['navbar-feature'] classes={'navbar-desc': 'navbar-link', 'navbar-feature': 'selected'} scroll=120 hash='' featureRows=8 docs=0 descChildren=3"
+    },
+    {
+      "check": "korobki-soedinitelnye-vzryvozashishennye-safeisol-ex: desc tab switches (one panel, selected class, content, scroll 120 preserved, no hash)",
+      "ok": true,
+      "detail": "visible=[True, False, False] selected=['navbar-desc'] classes={'navbar-desc': 'selected', 'navbar-feature': 'navbar-link'} scroll=120 hash='' featureRows=8 docs=0 descChildren=3"
+    },
+    {
+      "check": "termochehly-safeisol-fl-dlya-evropallet-i-roll-kontejnerov: initial exactly one visible panel (DESC), selected DESC, scrollable, no hash",
+      "ok": true,
+      "detail": "visible=[True, False, False] selected=['navbar-desc'] scrollY=120 hash=''"
+    },
+    {
+      "check": "termochehly-safeisol-fl-dlya-evropallet-i-roll-kontejnerov: feature tab switches (one panel, selected class, content, scroll 120 preserved, no hash)",
+      "ok": true,
+      "detail": "visible=[False, True, False] selected=['navbar-feature'] classes={'navbar-desc': 'navbar-link', 'navbar-feature': 'selected'} scroll=120 hash='' featureRows=26 docs=0 descChildren=3"
+    },
+    {
+      "check": "termochehly-safeisol-fl-dlya-evropallet-i-roll-kontejnerov: desc tab switches (one panel, selected class, content, scroll 120 preserved, no hash)",
+      "ok": true,
+      "detail": "visible=[True, False, False] selected=['navbar-desc'] classes={'navbar-desc': 'selected', 'navbar-feature': 'navbar-link'} scroll=120 hash='' featureRows=26 docs=0 descChildren=3"
+    },
+    {
+      "check": "avtomatizirovannye-sistemy-upravleniya-tehnologicheskimi-processami-i-zashity: initial exactly one visible panel (DESC), selected DESC, scrollable, no hash",
+      "ok": true,
+      "detail": "visible=[True, False, False] selected=['navbar-desc'] scrollY=120 hash=''"
+    },
+    {
+      "check": "avtomatizirovannye-sistemy-upravleniya-tehnologicheskimi-processami-i-zashity: desc tab switches (one panel, selected class, content, scroll 120 preserved, no hash)",
+      "ok": true,
+      "detail": "visible=[True, False, False] selected=['navbar-desc'] classes={'navbar-desc': 'selected'} scroll=120 hash='' featureRows=0 docs=0 descChildren=5"
+    },
+    {
+      "check": "All 7 products tested; tab coverage (6 with CHARACTERISTICS, 3 with DOCUMENTS)",
+      "ok": true,
+      "detail": "products=[{'slug': 'tiermochiekhly-vzryvozashchishchionnyie-safeisol-ex', 'has_feature': True, 'has_docs': True, 'scroll': 120}, {'slug': 'termochehly-safeisol-dlya-zaporno-reguliruyushej-armatury', 'has_feature': True, 'has_docs': False, 'scroll': 120}, {'slug': 'termochehly-ognestojkie-safeisol', 'has_feature': True, 'has_docs': True, 'scroll': 120}, {'slug': 'termochehly-safeisol-dlya-parovyh-i-gazovyh-turbin', 'has_feature': True, 'has_docs': True, 'scroll': 120}, {'slug': 'korobki-soedinitelnye-vzryvozashishennye-safeisol-ex', 'has_feature': True, 'has_docs': False, 'scroll': 120}, {'slug': 'termochehly-safeisol-fl-dlya-evropallet-i-roll-kontejnerov', 'has_feature': True, 'has_docs': False, 'scroll': 120}, {'slug': 'avtomatizirovannye-sistemy-upravleniya-tehnologicheskimi-processami-i-zashity', 'has_feature': False, 'has_docs': False, 'scroll': 120}]"
+    },
+    {
+      "check": "About scrolled to ~700; sidebar link visible (sticky)",
+      "ok": true,
+      "detail": "scrollY=700 sidebar={'top': 135, 'bottom': 175, 'width': 160, 'height': 40, 'inView': True}"
+    },
+    {
+      "check": "About page uses /css/pages/about.css",
+      "ok": true,
+      "detail": "/css/pages/about.css?v=20261219b"
+    },
+    {
+      "check": "About -> Certificates preserves window scroll (~700)",
+      "ok": true,
+      "detail": "before=700 after=700 samples=[{'y': 700, 'path': '/about/certificates/'}, {'y': 700, 'path': '/about/certificates/'}, {'y': 700, 'path': '/about/certificates/'}, {'y': 700, 'path': '/about/certificates/'}, {'y': 700, 'path': '/about/certificates/'}, {'y': 700, 'path': '/about/certificates/'}, {'y': 700, 'path': '/about/certificates/'}, {'y': 700, 'path': '/about/certificates/'}, {'y': 700, 'path': '/about/certificates/'}, {'y': 700, 'path': '/about/certificates/'}, {'y': 700, 'path': '/about/certificates/'}, {'y': 700, 'path': '/about/certificates/'}, {'y': 700, 'path': '/about/certificates/'}, {'y': 700, 'path': '/about/certificates/'}]"
+    },
+    {
+      "check": "About -> Certificates: no jump to top during transition",
+      "ok": true,
+      "detail": "samples=[{'y': 700, 'path': '/about/certificates/'}, {'y': 700, 'path': '/about/certificates/'}, {'y': 700, 'path': '/about/certificates/'}, {'y': 700, 'path': '/about/certificates/'}, {'y': 700, 'path': '/about/certificates/'}, {'y': 700, 'path': '/about/certificates/'}, {'y': 700, 'path': '/about/certificates/'}, {'y': 700, 'path': '/about/certificates/'}, {'y': 700, 'path': '/about/certificates/'}, {'y': 700, 'path': '/about/certificates/'}, {'y': 700, 'path': '/about/certificates/'}, {'y': 700, 'path': '/about/certificates/'}, {'y': 700, 'path': '/about/certificates/'}, {'y': 700, 'path': '/about/certificates/'}]"
+    },
+    {
+      "check": "About -> Certificates: stylesheet href unchanged and no link swap",
+      "ok": true,
+      "detail": "href=/css/pages/about.css?v=20261219b snapshots=['/css/pages/about.css?v=20261219b']"
+    },
+    {
+      "check": "About -> Certificates: no new stylesheet/document request; CSS link node identity kept",
+      "ok": true,
+      "detail": "css_requests=[] docs=[] link_identity=True"
+    },
+    {
+      "check": "All 11 certificate images have numeric width/height attributes",
+      "ok": true,
+      "detail": "count=11 first=[{'src': '/static/main/media/certificates/iso_ooo_bezopasnaya_teploizolyaciya.jpg', 'w': '899', 'h': '1280', 'nw': 899, 'nh': 1280, 'complete': True}, {'src': '/static/main/media/certificates/iso_ooo_bezopasnaya_teploizolyaciya2.jpg', 'w': '899', 'h': '1280', 'nw': 899, 'nh': 1280, 'complete': True}]"
+    },
+    {
+      "check": "Certificate images loaded; intrinsic attrs match natural dimensions",
+      "ok": true,
+      "detail": "first=[{'src': '/static/main/media/certificates/iso_ooo_bezopasnaya_teploizolyaciya.jpg', 'w': '899', 'h': '1280', 'nw': 899, 'nh': 1280, 'complete': True}, {'src': '/static/main/media/certificates/iso_ooo_bezopasnaya_teploizolyaciya2.jpg', 'w': '899', 'h': '1280', 'nw': 899, 'nh': 1280, 'complete': True}]"
+    },
+    {
+      "check": "Certificates page scrolls to ~700",
+      "ok": true,
+      "detail": "scrollY=700"
+    },
+    {
+      "check": "Certificates -> About preserves window scroll (~700)",
+      "ok": true,
+      "detail": "before=700 after=700 samples=[{'y': 700, 'path': '/about/'}, {'y': 700, 'path': '/about/'}, {'y': 700, 'path': '/about/'}, {'y': 700, 'path': '/about/'}, {'y': 700, 'path': '/about/'}, {'y': 700, 'path': '/about/'}, {'y': 700, 'path': '/about/'}, {'y': 700, 'path': '/about/'}, {'y': 700, 'path': '/about/'}, {'y': 700, 'path': '/about/'}, {'y': 700, 'path': '/about/'}, {'y': 700, 'path': '/about/'}, {'y': 700, 'path': '/about/'}, {'y': 700, 'path': '/about/'}]"
+    },
+    {
+      "check": "Certificates -> About: no jump to top during transition",
+      "ok": true,
+      "detail": "samples=[{'y': 700, 'path': '/about/'}, {'y': 700, 'path': '/about/'}, {'y': 700, 'path': '/about/'}, {'y': 700, 'path': '/about/'}, {'y': 700, 'path': '/about/'}, {'y': 700, 'path': '/about/'}, {'y': 700, 'path': '/about/'}, {'y': 700, 'path': '/about/'}, {'y': 700, 'path': '/about/'}, {'y': 700, 'path': '/about/'}, {'y': 700, 'path': '/about/'}, {'y': 700, 'path': '/about/'}, {'y': 700, 'path': '/about/'}, {'y': 700, 'path': '/about/'}]"
+    },
+    {
+      "check": "Certificates -> About: stylesheet href unchanged; no new CSS/document request",
+      "ok": true,
+      "detail": "href=/css/pages/about.css?v=20261219b snapshots=['/css/pages/about.css?v=20261219b'] css=[] docs=[]"
+    },
+    {
+      "check": "Header nav still scrolls to top after a scrolled sidebar session",
+      "ok": true,
+      "detail": "scrollY=0"
+    },
+    {
+      "check": "ABOUT/CERT exception",
+      "ok": false,
+      "detail": "AttributeError(\"'str' object has no attribute 'pathname'\")"
+    },
+    {
+      "check": "Certificates page has no obvious layout shift (CLS < 0.1)",
+      "ok": false,
+      "detail": "CLS=0.5396099351369873 entries=[{'value': 0.5396099351369873, 'sources': 3}] imgs=11"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "stylesheet_requests": [
+    "http://127.0.0.1:8080/css/pages/catalog.css?v=20261219b",
+    "http://127.0.0.1:8080/css/pages/category.css?v=20261219b",
+    "http://127.0.0.1:8080/css/pages/home.css?v=20261219b",
+    "http://127.0.0.1:8080/css/pages/catalog.css?v=20261219b",
+    "http://127.0.0.1:8080/css/pages/category.css?v=20261219b",
+    "http://127.0.0.1:8080/css/pages/home.css?v=20261219b",
+    "http://127.0.0.1:8080/css/pages/product.css?v=20261219b",
+    "http://127.0.0.1:8080/css/pages/product.css?v=20261219b",
+    "http://127.0.0.1:8080/css/pages/product.css?v=20261219b",
+    "http://127.0.0.1:8080/css/pages/product.css?v=20261219b",
+    "http://127.0.0.1:8080/css/pages/product.css?v=20261219b",
+    "http://127.0.0.1:8080/css/pages/product.css?v=20261219b",
+    "http://127.0.0.1:8080/css/pages/product.css?v=20261219b",
+    "http://127.0.0.1:8080/css/pages/about.css?v=20261219b",
+    "http://127.0.0.1:8080/css/pages/catalog.css?v=20261219b",
+    "http://127.0.0.1:8080/css/pages/about.css?v=20261219b"
+  ],
+  "document_requests": [
+    "http://127.0.0.1:8080/catalog/",
+    "http://127.0.0.1:8080/category/termochehly/",
+    "http://127.0.0.1:8080/",
+    "http://127.0.0.1:8080/catalog/",
+    "http://127.0.0.1:8080/category/termochehly/",
+    "http://127.0.0.1:8080/",
+    "http://127.0.0.1:8080/product/tiermochiekhly-vzryvozashchishchionnyie-safeisol-ex/",
+    "http://127.0.0.1:8080/product/termochehly-safeisol-dlya-zaporno-reguliruyushej-armatury/",
+    "http://127.0.0.1:8080/product/termochehly-ognestojkie-safeisol/",
+    "http://127.0.0.1:8080/product/termochehly-safeisol-dlya-parovyh-i-gazovyh-turbin/",
+    "http://127.0.0.1:8080/product/korobki-soedinitelnye-vzryvozashishennye-safeisol-ex/",
+    "http://127.0.0.1:8080/product/termochehly-safeisol-fl-dlya-evropallet-i-roll-kontejnerov/",
+    "http://127.0.0.1:8080/product/avtomatizirovannye-sistemy-upravleniya-tehnologicheskimi-processami-i-zashity/",
+    "http://127.0.0.1:8080/about/",
+    "http://127.0.0.1:8080/about/certificates/"
+  ]
+}

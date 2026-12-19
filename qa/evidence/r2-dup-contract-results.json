@@ -1,0 +1,134 @@
+{
+  "base": "http://127.0.0.1:8200",
+  "db": "C:\\Users\\mik16\\AppData\\Local\\Temp\\safeisol-qa-r2-20261219-194402\\dupe.db",
+  "expected_409": "{\"success\":false,\"code\":\"duplicate\",\"message\":\"Заявка уже отправлена.\"}",
+  "checks": [
+    {
+      "check": "First lead A accepted",
+      "ok": true,
+      "detail": "status=200 body={\"success\":true} count=1"
+    },
+    {
+      "check": "Exactly one row after first lead",
+      "ok": true,
+      "detail": "count=1"
+    },
+    {
+      "check": "Identical lead with case/whitespace/phone formatting changes -> 409",
+      "ok": true,
+      "detail": "status=409 body='{\"success\":false,\"code\":\"duplicate\",\"message\":\"Заявка уже отправлена.\"}' count=1"
+    },
+    {
+      "check": "Different page_title still duplicate (409) in same request",
+      "ok": true,
+      "detail": "status=409"
+    },
+    {
+      "check": "No second row after duplicate",
+      "ok": true,
+      "detail": "count=1"
+    },
+    {
+      "check": "Duplicate with another page_title -> 409",
+      "ok": true,
+      "detail": "status=409 body='{\"success\":false,\"code\":\"duplicate\",\"message\":\"Заявка уже отправлена.\"}'"
+    },
+    {
+      "check": "Duplicate via /form/ alias -> 409 (same body)",
+      "ok": true,
+      "detail": "status=409 body='{\"success\":false,\"code\":\"duplicate\",\"message\":\"Заявка уже отправлена.\"}' count=1"
+    },
+    {
+      "check": "Still one row after alias duplicate",
+      "ok": true,
+      "detail": "count=1"
+    },
+    {
+      "check": "Different email allowed -> 200",
+      "ok": true,
+      "detail": "status=200 count=2"
+    },
+    {
+      "check": "Different phone allowed -> 200",
+      "ok": true,
+      "detail": "status=200 count=3"
+    },
+    {
+      "check": "Different name allowed -> 200",
+      "ok": true,
+      "detail": "status=200 count=4"
+    },
+    {
+      "check": "Four rows total after four distinct leads (A,B,C,D)",
+      "ok": true,
+      "detail": "count=4"
+    },
+    {
+      "check": "Identical lead after 24h window -> accepted again (200)",
+      "ok": true,
+      "detail": "status=200 count=5 body={\"success\":true}"
+    },
+    {
+      "check": "Row count increased by one after window expiry",
+      "ok": true,
+      "detail": "count=5"
+    }
+  ],
+  "rows": [
+    [
+      1,
+      "QA R2 Lead A",
+      "+7 (900) 111-22-33",
+      "QA.R2.A@Example.com",
+      "Хочу КП срочно",
+      "QA Round2 Dupe Page A",
+      "pending",
+      "6ff0a7924a8abe91fed26ee36ce137ee36567686e7f876c7853df2359135ce70",
+      "2026-12-18 15:45:18.828205"
+    ],
+    [
+      2,
+      "QA R2 Lead A",
+      "+7 (900) 111-22-33",
+      "qa.r2.b@example.com",
+      "Хочу КП срочно",
+      "QA Round2 Dupe Page A",
+      "pending",
+      "8e57961463ea6669c4d174b40dad0f86152b3843ec6ccec63b4f633f8990c804",
+      "2026-12-19 16:45:18.796355"
+    ],
+    [
+      3,
+      "QA R2 Lead A",
+      "+7 (900) 111-22-44",
+      "QA.R2.A@Example.com",
+      "Хочу КП срочно",
+      "QA Round2 Dupe Page A",
+      "pending",
+      "f8878231abd6d935e874c3cf2644483ea19a49e31d11c5bfb90ac11a3e7877cf",
+      "2026-12-19 16:45:18.806881"
+    ],
+    [
+      4,
+      "QA R2 Lead D",
+      "+7 (900) 111-22-33",
+      "QA.R2.A@Example.com",
+      "Хочу КП срочно",
+      "QA Round2 Dupe Page A",
+      "pending",
+      "e2dcdb438b86e42a5380273f914f35db4cae518e4d2bcc459afbd5d8d0ac39d5",
+      "2026-12-19 16:45:18.817479"
+    ],
+    [
+      5,
+      "QA R2 Lead A",
+      "+7 (900) 111-22-33",
+      "QA.R2.A@Example.com",
+      "Хочу КП срочно",
+      "After Window",
+      "pending",
+      "6ff0a7924a8abe91fed26ee36ce137ee36567686e7f876c7853df2359135ce70",
+      "2026-12-19 16:45:18.834718"
+    ]
+  ]
+}

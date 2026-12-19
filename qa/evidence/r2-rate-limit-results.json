@@ -1,0 +1,75 @@
+{
+  "base": "http://127.0.0.1:8201",
+  "db": "C:\\Users\\mik16\\AppData\\Local\\Temp\\safeisol-qa-r2-20261219-194402\\rate.db",
+  "checks": [
+    {
+      "check": "1: valid lead A via /api/send_contacts/",
+      "ok": true,
+      "detail": "status=200 count=1"
+    },
+    {
+      "check": "2: valid lead B via /form/",
+      "ok": true,
+      "detail": "status=200 count=2"
+    },
+    {
+      "check": "3: duplicate of A via /api/send_contacts/ -> 409",
+      "ok": true,
+      "detail": "status=409 body='{\"success\":false,\"code\":\"duplicate\",\"message\":\"Заявка уже отправлена.\"}' count=2"
+    },
+    {
+      "check": "4: valid lead C via /form/ (duplicate attempt counted)",
+      "ok": true,
+      "detail": "status=200 count=3"
+    },
+    {
+      "check": "5: valid lead D via /api/send_contacts/",
+      "ok": true,
+      "detail": "status=200 count=4"
+    },
+    {
+      "check": "6: sixth request across both endpoints -> 429 with Retry-After + detail",
+      "ok": true,
+      "detail": "status=429 body={'detail': 'Слишком много заявок. Попробуйте позже.'} Retry-After='3600' count=4"
+    },
+    {
+      "check": "7: other endpoint also 429 (shared bucket)",
+      "ok": true,
+      "detail": "status=429 body={'detail': 'Слишком много заявок. Попробуйте позже.'} Retry-After='3600'"
+    },
+    {
+      "check": "Only four rows created (A,B,C,D); duplicate and 429s added none",
+      "ok": true,
+      "detail": "count=4"
+    }
+  ],
+  "rows": [
+    [
+      1,
+      "QA R2 Rate 1",
+      "qa.r2.rate1@example.com",
+      "pending"
+    ],
+    [
+      2,
+      "QA R2 Rate 2",
+      "qa.r2.rate2@example.com",
+      "pending"
+    ],
+    [
+      3,
+      "QA R2 Rate 3",
+      "qa.r2.rate3@example.com",
+      "pending"
+    ],
+    [
+      4,
+      "QA R2 Rate 4",
+      "qa.r2.rate4@example.com",
+      "pending"
+    ]
+  ],
+  "expected_429": {
+    "detail": "Слишком много заявок. Попробуйте позже."
+  }
+}

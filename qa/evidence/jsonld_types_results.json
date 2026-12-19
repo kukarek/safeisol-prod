@@ -1,0 +1,161 @@
+{
+  "ok": true,
+  "rows": [
+    {
+      "page": "home",
+      "legacy_types": [
+        "FAQPage",
+        "Organization",
+        "WebSite"
+      ],
+      "generated_types": [
+        "FAQPage",
+        "Organization",
+        "WebSite"
+      ],
+      "missing": [],
+      "extra": []
+    },
+    {
+      "page": "catalog",
+      "legacy_types": [
+        "CollectionPage"
+      ],
+      "generated_types": [
+        "BreadcrumbList",
+        "CollectionPage"
+      ],
+      "missing": [],
+      "extra": [
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "page": "category",
+      "legacy_types": [
+        "CollectionPage"
+      ],
+      "generated_types": [
+        "BreadcrumbList",
+        "CollectionPage"
+      ],
+      "missing": [],
+      "extra": [
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "page": "product",
+      "legacy_types": [
+        "Product"
+      ],
+      "generated_types": [
+        "BreadcrumbList",
+        "Product"
+      ],
+      "missing": [],
+      "extra": [
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "page": "services",
+      "legacy_types": [
+        "Service"
+      ],
+      "generated_types": [
+        "BreadcrumbList",
+        "Service"
+      ],
+      "missing": [],
+      "extra": [
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "page": "service",
+      "legacy_types": [
+        "Service"
+      ],
+      "generated_types": [
+        "BreadcrumbList",
+        "Service"
+      ],
+      "missing": [],
+      "extra": [
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "page": "about",
+      "legacy_types": [
+        "AboutPage"
+      ],
+      "generated_types": [
+        "AboutPage",
+        "BreadcrumbList"
+      ],
+      "missing": [],
+      "extra": [
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "page": "certificates",
+      "legacy_types": [],
+      "generated_types": [
+        "BreadcrumbList"
+      ],
+      "missing": [],
+      "extra": [
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "page": "contacts",
+      "legacy_types": [
+        "LocalBusiness"
+      ],
+      "generated_types": [
+        "BreadcrumbList",
+        "LocalBusiness"
+      ],
+      "missing": [],
+      "extra": [
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "page": "delivery",
+      "legacy_types": [],
+      "generated_types": [
+        "BreadcrumbList"
+      ],
+      "missing": [],
+      "extra": [
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "page": "projects",
+      "legacy_types": [
+        "CollectionPage"
+      ],
+      "generated_types": [
+        "BreadcrumbList",
+        "CollectionPage"
+      ],
+      "missing": [],
+      "extra": [
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "page": "404",
+      "legacy_types": [],
+      "generated_types": [],
+      "missing": [],
+      "extra": []
+    }
+  ]
+}

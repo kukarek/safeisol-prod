@@ -1,0 +1,24 @@
+# Safeisol FastAPI backend runtime dependencies (Python 3.13).
+# Install: python -m pip install -r requirements.txt
+# Keep versions pinned for reproducible builds.
+
+# Web API
+fastapi==0.115.12
+uvicorn==0.34.2
+python-multipart==0.0.20
+email-validator==2.2.0
+
+# Settings, validation, database
+pydantic==2.14.4
+pydantic-settings==2.9.1
+SQLAlchemy==2.0.41
+alembic==1.15.2
+psycopg[binary]==3.3.6
+
+# Email delivery queue (worker). redis is the production broker client;
+# local development uses the in-process memory:// broker and does not seed Redis.
+celery==5.6.3
+redis==6.4.0
+# Needed by kombu's Redis transport when a real worker connects (not pulled in
+# by Celery's base requirements); without it the worker exits on startup.
+packaging==26.4

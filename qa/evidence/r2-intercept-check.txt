@@ -1,0 +1,4 @@
+pattern=**/api/track/**
+fetch_status=200
+rows_for_marker_in_isolated_db=0
+interception=WORKS

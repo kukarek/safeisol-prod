@@ -1,0 +1,545 @@
+{
+  "base": "http://127.0.0.1:3000",
+  "profile": "C:\\Users\\mik16\\AppData\\Local\\Temp\\safeisol-qa-profile-tjq7rd1j",
+  "start_tracker_id": 232,
+  "start_contact_id": 7,
+  "results": [
+    {
+      "check": "Home returns 200",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "check": "Home title",
+      "ok": true,
+      "detail": "Термочехлы SAFEISOL — купить съёмную теплоизоляцию от производителя | Москва"
+    },
+    {
+      "check": "Home header+footer rendered",
+      "ok": true,
+      "detail": "header=1 footer=1"
+    },
+    {
+      "check": "Home canonical",
+      "ok": true,
+      "detail": "https://safeisol.ru/"
+    },
+    {
+      "check": "Home active-nav recorded",
+      "ok": true,
+      "detail": "selected=[] (legacy home had no highlight)"
+    },
+    {
+      "check": "Site Metrika script NOT loaded (default build)",
+      "ok": true,
+      "detail": "site_scripts=0 ym=undefined counter111835805_requests=[]"
+    },
+    {
+      "check": "Initial home page_view emitted exactly once (no double count)",
+      "ok": true,
+      "detail": "page_view=1 product_view=0"
+    },
+    {
+      "check": "Client nav home->catalog made no document request",
+      "ok": true,
+      "detail": "delta=0"
+    },
+    {
+      "check": "Client nav home->catalog kept JS context/header DOM",
+      "ok": true,
+      "detail": "marker and header node preserved"
+    },
+    {
+      "check": "Catalog title updated",
+      "ok": true,
+      "detail": "Каталог термочехлов и теплоизоляционной продукции | SAFEISOL"
+    },
+    {
+      "check": "Catalog canonical updated",
+      "ok": true,
+      "detail": "https://safeisol.ru/catalog/"
+    },
+    {
+      "check": "Catalog description updated",
+      "ok": true,
+      "detail": "Каталог термочехлов SAFEISOL: съёмная теплоизоляция для арматуры, КИПиА, фланцев, турбин. Взрывозащищённые, огнестойкие, логистические термочехлы. Цены от производителя."
+    },
+    {
+      "check": "Active nav = Каталог товаров",
+      "ok": true,
+      "detail": "['Каталог товаров']"
+    },
+    {
+      "check": "Header/footer still present after client nav",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "check": "Nav 'О компании' -> /about/: no reload + active state",
+      "ok": true,
+      "detail": "doc_delta=0 marker=alive active=['О компании']"
+    },
+    {
+      "check": "Nav 'Услуги' -> /services/: no reload + active state",
+      "ok": true,
+      "detail": "doc_delta=0 marker=alive active=['Услуги']"
+    },
+    {
+      "check": "Nav 'Выполненные проекты' -> /complete_projects/: no reload + active state",
+      "ok": true,
+      "detail": "doc_delta=0 marker=alive active=['Выполненные проекты']"
+    },
+    {
+      "check": "Nav 'Доставка' -> /delivery/: no reload + active state",
+      "ok": true,
+      "detail": "doc_delta=0 marker=alive active=['Доставка']"
+    },
+    {
+      "check": "Nav 'Контакты' -> /contacts/: no reload + active state",
+      "ok": true,
+      "detail": "doc_delta=0 marker=alive active=['Контакты']"
+    },
+    {
+      "check": "Nav 'Главная' -> /: no reload + active state",
+      "ok": true,
+      "detail": "doc_delta=0 marker=alive active=[]"
+    },
+    {
+      "check": "Home title restored after nav",
+      "ok": true,
+      "detail": "Термочехлы SAFEISOL — купить съёмную теплоизоляцию от производителя | Москва"
+    },
+    {
+      "check": "Search popup opens and shows 5 matching products",
+      "ok": true,
+      "detail": "count=5 titles=['Термочехлы взрывозащищенные SAFEISOL Ex', 'Термочехлы SAFEISOL для запорно-регулирующей арматуры', 'Термочехлы огнестойкие SAFEISOL', 'Термочехлы SAFEISOL для паровых и газовых турбин', 'Термочехлы SAFEISOL FL для европаллет и Ролл контейнеров']"
+    },
+    {
+      "check": "Search result click -> product page, popup closed, no reload",
+      "ok": true,
+      "detail": "popup=none doc_delta=0 marker=alive"
+    },
+    {
+      "check": "Product title",
+      "ok": true,
+      "detail": "Термочехлы взрывозащищенные SAFEISOL Ex — купить от производителя, цена | SAFEISOL"
+    },
+    {
+      "check": "Product canonical",
+      "ok": true,
+      "detail": "https://safeisol.ru/product/tiermochiekhly-vzryvozashchishchionnyie-safeisol-ex/"
+    },
+    {
+      "check": "Product has 4 mini images",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "check": "Clicking mini image changes main image",
+      "ok": true,
+      "detail": "/static/main/media/explosion-proof thermal cover/1111.webp -> /static/main/media/explosion-proof thermal cover/2222.webp"
+    },
+    {
+      "check": "Product lightbox opens with loaded full image",
+      "ok": true,
+      "detail": "naturalWidth=900 src=/static/main/media/explosion-proof thermal cover/2222.webp"
+    },
+    {
+      "check": "Product lightbox closes",
+      "ok": true,
+      "detail": "closed, no-scroll removed"
+    },
+    {
+      "check": "Characteristics tab shows table",
+      "ok": true,
+      "detail": "display=block rows=22"
+    },
+    {
+      "check": "Documents tab shows document(s)",
+      "ok": true,
+      "detail": "display=block docs=1"
+    },
+    {
+      "check": "Questionnaire link present in lead modal and resolves",
+      "ok": true,
+      "detail": "count=1 href=/static/main/documents/ОПРОСНЫЙ ЛИСТ ДЛЯ ТЕРМОЧЕХЛОВ ВЗРЫВОЗАЩИЩЕННЫЙ SAFEISOL Ex.docx http=200"
+    },
+    {
+      "check": "Questionnaire modal closes",
+      "ok": true,
+      "detail": "closed"
+    },
+    {
+      "check": "Lead modal submit shows success dialog and closes",
+      "ok": true,
+      "detail": "dialogs=[{'type': 'alert', 'message': 'Заявка принята!'}]"
+    },
+    {
+      "check": "Lead persisted in throwaway DB after browser submit",
+      "ok": true,
+      "detail": "row={'id': 8, 'name': 'QA Browser Lead', 'phone': '+7 900 000-00-77', 'email': 'qa-browser@example.com', 'status': 'pending', 'page_title': 'Термочехлы взрывозащищенные SAFEISOL Ex'}"
+    },
+    {
+      "check": "Lead modal closes on client navigation and unlocks scroll",
+      "ok": true,
+      "detail": "display=none body={'position': '', 'overflow': '', 'htmlOverflow': ''}"
+    },
+    {
+      "check": "About active nav after modal navigation",
+      "ok": true,
+      "detail": "['О компании']"
+    },
+    {
+      "check": "Certificates page has 11 images",
+      "ok": true,
+      "detail": "11"
+    },
+    {
+      "check": "Sidebar client nav to certificates without reload",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "check": "Certificates active nav = О компании",
+      "ok": true,
+      "detail": "['О компании']"
+    },
+    {
+      "check": "Certificate lightbox opens with loaded image",
+      "ok": true,
+      "detail": "naturalWidth=899 src=/static/main/media/certificates/iso_ooo_bezopasnaya_teploizolyaciya.jpg"
+    },
+    {
+      "check": "Certificate lightbox closes",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "check": "Projects page 1 has 8 items",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "check": "Projects ?page=2 has 8 items and different images",
+      "ok": true,
+      "detail": "count=8 first=/static/main/media/thumbnails/complete projects/1.png -> /static/main/media/thumbnails/complete projects/9.png"
+    },
+    {
+      "check": "Projects pager client navigation (no reload, title stable)",
+      "ok": true,
+      "detail": "doc_delta=0 title=Выполненные проекты по теплоизоляции | SAFEISOL"
+    },
+    {
+      "check": "Projects ?page=5 has 5 items (37 total)",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "check": "Direct load /complete_projects/?page=2 shows 8 items",
+      "ok": true,
+      "detail": "http=200 count=8"
+    },
+    {
+      "check": "Single-product category link ends on product page without document reload",
+      "ok": true,
+      "detail": "url=http://127.0.0.1:3000/product/avtomatizirovannye-sistemy-upravleniya-tehnologicheskimi-processami-i-zashity/ doc_delta=0"
+    },
+    {
+      "check": "ASUTP product title after category redirect",
+      "ok": true,
+      "detail": "Системы АСУ ТП — купить от производителя, цена | SAFEISOL"
+    },
+    {
+      "check": "Normal category shows 6 products without reload",
+      "ok": true,
+      "detail": "cards=6 doc_delta=0"
+    },
+    {
+      "check": "Category page has no active nav (legacy behavior)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "check": "Mobile menu opens",
+      "ok": true,
+      "detail": "button_visible=True class=mobile-sidebar active left=0px"
+    },
+    {
+      "check": "Mobile menu link navigates, menu closes, no reload",
+      "ok": true,
+      "detail": "class=mobile-sidebar doc_delta=0 title=Контакты ООО «Безопасная теплоизоляция» | SAFEISOL"
+    },
+    {
+      "check": "Mobile contacts title",
+      "ok": true,
+      "detail": "Контакты ООО «Безопасная теплоизоляция» | SAFEISOL"
+    },
+    {
+      "check": "Unknown URL returns styled 404 with HTTP 404",
+      "ok": true,
+      "detail": "http=404 mess=True title=Страница не найдена header=1 footer=1"
+    },
+    {
+      "check": "404 title/meta",
+      "ok": true,
+      "detail": "title=Страница не найдена robots=noindex, follow"
+    },
+    {
+      "check": "Site Yandex Metrika counter 111835805 NOT loaded (default build)",
+      "ok": true,
+      "detail": "counter111835805_requests=0 site_scripts=0 ym=undefined third_party_map_metrika=8"
+    },
+    {
+      "check": "Tracker cookies set (visitor_id 365d, session_id)",
+      "ok": true,
+      "detail": "visitor_id=acb65e8bacf9ed3eb07f392608b2ced5 session_id=2743435ae1525a528c88e6b0a83b0496"
+    },
+    {
+      "check": "Tracker events emitted by this browser carry its visitor/session cookies",
+      "ok": true,
+      "detail": "this_browser_events=56 all_events_have_cookie_ids=56/56 other_headless_client_rows=0"
+    },
+    {
+      "check": "Tracker event types cover navigation/product/search/lead",
+      "ok": true,
+      "detail": "counts={'catalog_view': 3, 'category_view': 1, 'doc_download': 1, 'lead_submit': 1, 'page_view': 23, 'product_image_view': 2, 'product_tab': 3, 'product_view': 15, 'search_click': 1, 'search_query': 1, 'time_on_page': 5} missing=[]"
+    },
+    {
+      "check": "No tracked page_view for the 404 test URL",
+      "ok": true,
+      "detail": "page_view_urls=['http://127.0.0.1:3000/', 'http://127.0.0.1:3000/catalog/', 'http://127.0.0.1:3000/about/', 'http://127.0.0.1:3000/services/', 'http://127.0.0.1:3000/complete_projects/', 'http://127.0.0.1:3000/delivery/', 'http://127.0.0.1:3000/contacts/', 'http://127.0.0.1:3000/', 'http://127.0.0.1:3000/product/tiermochiekhly-vzryvozashchishchionnyie-safeisol-ex/', 'http://127.0.0.1:3000/about/', 'http://127.0.0.1:3000/about/certificates/', 'http://127.0.0.1:3000/complete_projects/', 'http://127.0.0.1:3000/complete_projects/?page=2', 'http://127.0.0.1:3000/complete_projects/?page=5', 'http://127.0.0.1:3000/complete_projects/', 'http://127.0.0.1:3000/complete_projects/?page=2', 'http://127.0.0.1:3000/catalog/', 'http://127.0.0.1:3000/product/avtomatizirovannye-sistemy-upravleniya-tehnologicheskimi-processami-i-zashity/', 'http://127.0.0.1:3000/catalog/', 'http://127.0.0.1:3000/category/termochehly/', 'http://127.0.0.1:3000/', 'http://127.0.0.1:3000/contacts/', 'http://127.0.0.1:3000/']"
+    },
+    {
+      "check": "Tracker metadata carries browser fields; search/tab payloads present",
+      "ok": true,
+      "detail": "meta_with_browser_fields=56/56"
+    },
+    {
+      "check": "Browser lead row saved once with pending status",
+      "ok": true,
+      "detail": "new_contact_rows=[{'id': 8, 'name': 'QA Browser Lead', 'phone': '+7 900 000-00-77', 'email': 'qa-browser@example.com', 'comment': 'QA browser modal submit (throwaway SQLite)', 'page_title': 'Термочехлы взрывозащищенные SAFEISOL Ex', 'status': 'pending'}]"
+    },
+    {
+      "check": "Home page_view events across session (initial counted once; revisits are new navigations)",
+      "ok": true,
+      "detail": "home_page_views=4 total_page_views=23"
+    }
+  ],
+  "console_errors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "page_errors": [],
+  "failed_requests": [
+    {
+      "url": "https://maps.yastatic.net/s3/home/fonts/ys/4/text-bold.woff2",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://maps.yastatic.net/s3/home/fonts/ys/4/text-regular.woff2",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/metrika/tag_turbo.js",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://maps.yastatic.net/s3/home/fonts/ys/4/text-heavy.woff2",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://maps.yastatic.net/s3/home/fonts/ys/4/text-medium.woff2",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://static-mon.yandex.net/static/main.js?pid=maps.yandex.ru",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://yandex.ru/static-mon/remove_cookie?rnd=60",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/watch/44120344?wmode=7&page-url=https%3A%2F%2Fyandex.ru%2Fmap-widget%2Fv1%2F%3Fll%3D37.622530%252C55.626567%26mode%3Dwhatshere%26whatshere%255Bpoint%255D%3D37.621056%252C55.628476%26whatshere%255Bzoom%255D%3D17%26z%3D16.76&page-ref=http%3A%2F%2F127.0.0.1%3A3000%2F&nohit=1&charset=utf-8&ut=noindex&uah=chu%0A%22HeadlessChrome%22%3Bv%3D%22147%22%2C%22Not.A%2FBrand%22%3Bv%3D%228%22%2C%22Chromium%22%3Bv%3D%22147%22%0Acha%0Ax86%0Achb%0A64%0Achf%0A147.0.7727.15%0Achl%0A%22HeadlessChrome%22%3Bv%3D%22147.0.7727.15%22%2C%22Not.A%2FBrand%22%3Bv%3D%228.0.0.0%22%2C%22Chromium%22%3Bv%3D%22147.0.7727.15%22%0Achm%0A%3F0%0Achp%0AWindows%0Achv%0A19.0.0&browser-info=pv%3A1%3Avf%3A2qgpwq3r1q977mwkdqfkp2klflr8i%3Afu%3A0%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2760%3Acn%3A2%3Adp%3A1%3Als%3A35789170553%3Ahid%3A80277654%3Az%3A180%3Ai%3A20261219182942%3Aet%3A1797694183%3Aetms%3A1797694182728%3Ac%3A1%3Arn%3A988850653%3Au%3A1797694183620382676%3Aw%3A475x432%3As%3A1366x900x24%3Ask%3A1%3Aifr%3A1%3Aadb%3A2%3Arqnl%3A1%3Ast%3A1797694183%3At%3Amap%20frame&t=gdpr(8)gqp(%2C%2C%2C%2C%2C%2C%2C1)mc(h-1)rfs(1)ufs(1)yu(7702403121797694163)cdl(na)eco(50280)ti(2)",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://maps-yandex-ru.naydex.net/FuXJ10857/ece2726E3efi/sdYyiRR7bXZR8O3xP0QlTHXZO16fuQgbt1z5WtHlNF4P6JlDi5ZOw3_qki5CFj2UyKyxrTZDHJ4yJ8T5Ur9FYVFyw_lFG6mGMDMq4/build/client/map-widget/chunks/ymaps/0242dcbbe675344ad47f.yandex.ru.js",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/_payload.json?_b=b52dbe33-5440-4ed2-adc3-33c73b26da4a",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/delivery/_payload.json?_b=b52dbe33-5440-4ed2-adc3-33c73b26da4a",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/_payload.json?_b=b52dbe33-5440-4ed2-adc3-33c73b26da4a",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/contacts/_payload.json?_b=b52dbe33-5440-4ed2-adc3-33c73b26da4a",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/complete_projects/_payload.json?_b=b52dbe33-5440-4ed2-adc3-33c73b26da4a",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/about/_payload.json?_b=b52dbe33-5440-4ed2-adc3-33c73b26da4a",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/catalog/_payload.json?_b=b52dbe33-5440-4ed2-adc3-33c73b26da4a",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/services/_payload.json?_b=b52dbe33-5440-4ed2-adc3-33c73b26da4a",
+      "failure": "net::ERR_ABORTED"
+    }
+  ],
+  "http_errors": [
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:3000/qa-missing-route/",
+      "type": "document"
+    }
+  ],
+  "metrika_requests": [],
+  "third_party_yandex_map_metrika_requests": [
+    "https://mc.yandex.ru/metrika/tag_turbo.js",
+    "https://mc.yandex.ru/metrika/tag_turbo.js",
+    "https://mc.yandex.ru/metrika/advert.gif",
+    "https://mc.yandex.ru/watch/3?wmode=7&page-url=https%3A%2F%2Fyandex.ru%2Fmap-widget%2Fv1%2F%3Fll%3D37.622530%252C55.626567%26mode%3Dwhatshere%26whatshere%255Bpoint%255D%3D37.621056%252C55.628476%26whatshere%255Bzoom%255D%3D17%26z%3D16.76&page-ref=http%3A%2F%2F127.0.0.1%3A3000%2F&charset=utf-8&ut=noindex&browser-info=pv%3A1%3Avf%3A2qgpwq3r1q977mwkdqfkp2klflr8i%3Afu%3A0%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2760%3Acn%3A1%3Adp%3A0%3Als%3A127858847747%3Ahid%3A80277654%3Az%3A180%3Ai%3A20261219182942%3Aet%3A1797694183%3Aetms%3A1797694182623%3Ac%3A1%3Arn%3A404112982%3Arqn%3A1%3Au%3A1797694183620382676%3Aw%3A0x0%3As%3A390x844x24%3Ask%3A1%3Aifr%3A1%3Ads%3A0%2C0%2C471%2C31%2C1%2C0%2C%2C3%2C%2C%2C%2C%2C%3Ast%3A1797694183%3At%3Amap%20frame&t=mc(h-1)yu(7702403121797694163)cdl(na)eco(1024)ti(2)",
+    "https://mc.yandex.ru/watch/3?wmode=7&page-url=https%3A%2F%2Fyandex.ru%2Fmap-widget%2Fv1%2F%3Fll%3D37.622530%252C55.626567%26mode%3Dwhatshere%26whatshere%255Bpoint%255D%3D37.621056%252C55.628476%26whatshere%255Bzoom%255D%3D17%26z%3D16.76&page-ref=http%3A%2F%2F127.0.0.1%3A3000%2F&charset=utf-8&ut=noindex&browser-info=pv%3A1%3Avf%3A2qgpwq3r1q977mwkdqfkp2klflr8i%3Afu%3A0%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2760%3Acn%3A1%3Adp%3A0%3Als%3A127858847747%3Ahid%3A80277654%3Az%3A180%3Ai%3A20261219182942%3Aet%3A1797694183%3Aetms%3A1797694182644%3Ac%3A1%3Arn%3A898866908%3Arqn%3A2%3Au%3A1797694183620382676%3Aw%3A0x0%3As%3A390x844x24%3Ask%3A1%3Aifr%3A1%3Ast%3A1797694183%3At%3Amap%20frame&t=mc(h-1)yu(7702403121797694163)cdl(na)eco(1024)ti(2)",
+    "https://mc.yandex.ru/watch/3/1?wmode=7&page-url=https%3A%2F%2Fyandex.ru%2Fmap-widget%2Fv1%2F%3Fll%3D37.622530%252C55.626567%26mode%3Dwhatshere%26whatshere%255Bpoint%255D%3D37.621056%252C55.628476%26whatshere%255Bzoom%255D%3D17%26z%3D16.76&page-ref=http%3A%2F%2F127.0.0.1%3A3000%2F&charset=utf-8&ut=noindex&browser-info=pv%3A1%3Avf%3A2qgpwq3r1q977mwkdqfkp2klflr8i%3Afu%3A0%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2760%3Acn%3A1%3Adp%3A0%3Als%3A127858847747%3Ahid%3A80277654%3Az%3A180%3Ai%3A20261219182942%3Aet%3A1797694183%3Aetms%3A1797694182644%3Ac%3A1%3Arn%3A898866908%3Arqn%3A2%3Au%3A1797694183620382676%3Aw%3A0x0%3As%3A390x844x24%3Ask%3A1%3Aifr%3A1%3Ast%3A1797694183%3At%3Amap%20frame&t=mc%28h-1%29yu%287702403121797694163%29cdl%28na%29eco%281024%29ti%282%29",
+    "https://mc.yandex.ru/watch/3/1?wmode=7&page-url=https%3A%2F%2Fyandex.ru%2Fmap-widget%2Fv1%2F%3Fll%3D37.622530%252C55.626567%26mode%3Dwhatshere%26whatshere%255Bpoint%255D%3D37.621056%252C55.628476%26whatshere%255Bzoom%255D%3D17%26z%3D16.76&page-ref=http%3A%2F%2F127.0.0.1%3A3000%2F&charset=utf-8&ut=noindex&browser-info=pv%3A1%3Avf%3A2qgpwq3r1q977mwkdqfkp2klflr8i%3Afu%3A0%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2760%3Acn%3A1%3Adp%3A0%3Als%3A127858847747%3Ahid%3A80277654%3Az%3A180%3Ai%3A20261219182942%3Aet%3A1797694183%3Aetms%3A1797694182623%3Ac%3A1%3Arn%3A404112982%3Arqn%3A1%3Au%3A1797694183620382676%3Aw%3A0x0%3As%3A390x844x24%3Ask%3A1%3Aifr%3A1%3Ads%3A0%2C0%2C471%2C31%2C1%2C0%2C%2C3%2C%2C%2C%2C%2C%3Ast%3A1797694183%3At%3Amap%20frame&t=mc%28h-1%29yu%287702403121797694163%29cdl%28na%29eco%281024%29ti%282%29",
+    "https://mc.yandex.ru/watch/44120344?wmode=7&page-url=https%3A%2F%2Fyandex.ru%2Fmap-widget%2Fv1%2F%3Fll%3D37.622530%252C55.626567%26mode%3Dwhatshere%26whatshere%255Bpoint%255D%3D37.621056%252C55.628476%26whatshere%255Bzoom%255D%3D17%26z%3D16.76&page-ref=http%3A%2F%2F127.0.0.1%3A3000%2F&nohit=1&charset=utf-8&ut=noindex&uah=chu%0A%22HeadlessChrome%22%3Bv%3D%22147%22%2C%22Not.A%2FBrand%22%3Bv%3D%228%22%2C%22Chromium%22%3Bv%3D%22147%22%0Acha%0Ax86%0Achb%0A64%0Achf%0A147.0.7727.15%0Achl%0A%22HeadlessChrome%22%3Bv%3D%22147.0.7727.15%22%2C%22Not.A%2FBrand%22%3Bv%3D%228.0.0.0%22%2C%22Chromium%22%3Bv%3D%22147.0.7727.15%22%0Achm%0A%3F0%0Achp%0AWindows%0Achv%0A19.0.0&browser-info=pv%3A1%3Avf%3A2qgpwq3r1q977mwkdqfkp2klflr8i%3Afu%3A0%3Aen%3Autf-8%3Ala%3Aru-RU%3Av%3A2760%3Acn%3A2%3Adp%3A1%3Als%3A35789170553%3Ahid%3A80277654%3Az%3A180%3Ai%3A20261219182942%3Aet%3A1797694183%3Aetms%3A1797694182728%3Ac%3A1%3Arn%3A988850653%3Au%3A1797694183620382676%3Aw%3A475x432%3As%3A1366x900x24%3Ask%3A1%3Aifr%3A1%3Aadb%3A2%3Arqnl%3A1%3Ast%3A1797694183%3At%3Amap%20frame&t=gdpr(8)gqp(%2C%2C%2C%2C%2C%2C%2C1)mc(h-1)rfs(1)ufs(1)yu(7702403121797694163)cdl(na)eco(50280)ti(2)"
+  ],
+  "dialogs": [
+    {
+      "type": "alert",
+      "message": "Заявка принята!"
+    }
+  ],
+  "tracker_event_counts": {
+    "page_view": 23,
+    "time_on_page": 5,
+    "catalog_view": 3,
+    "product_view": 15,
+    "search_query": 1,
+    "search_click": 1,
+    "product_image_view": 2,
+    "product_tab": 3,
+    "doc_download": 1,
+    "lead_submit": 1,
+    "category_view": 1
+  },
+  "page_view_urls": [
+    "http://127.0.0.1:3000/",
+    "http://127.0.0.1:3000/catalog/",
+    "http://127.0.0.1:3000/about/",
+    "http://127.0.0.1:3000/services/",
+    "http://127.0.0.1:3000/complete_projects/",
+    "http://127.0.0.1:3000/delivery/",
+    "http://127.0.0.1:3000/contacts/",
+    "http://127.0.0.1:3000/",
+    "http://127.0.0.1:3000/product/tiermochiekhly-vzryvozashchishchionnyie-safeisol-ex/",
+    "http://127.0.0.1:3000/about/",
+    "http://127.0.0.1:3000/about/certificates/",
+    "http://127.0.0.1:3000/complete_projects/",
+    "http://127.0.0.1:3000/complete_projects/?page=2",
+    "http://127.0.0.1:3000/complete_projects/?page=5",
+    "http://127.0.0.1:3000/complete_projects/",
+    "http://127.0.0.1:3000/complete_projects/?page=2",
+    "http://127.0.0.1:3000/catalog/",
+    "http://127.0.0.1:3000/product/avtomatizirovannye-sistemy-upravleniya-tehnologicheskimi-processami-i-zashity/",
+    "http://127.0.0.1:3000/catalog/",
+    "http://127.0.0.1:3000/category/termochehly/",
+    "http://127.0.0.1:3000/",
+    "http://127.0.0.1:3000/contacts/",
+    "http://127.0.0.1:3000/"
+  ],
+  "tracker_events_sample": [
+    {
+      "id": 233,
+      "event_type": "page_view",
+      "url": "http://127.0.0.1:3000/",
+      "product": "",
+      "category": "",
+      "metadata": "{\"screen\": \"1366x900\", \"viewport\": \"1366x900\", \"device_type\": \"desktop\", \"language\": \"ru-RU\", \"timezone\": \"Europe/Moscow\", \"connection\": \"4g\", \"platform\": \"Win32\"}",
+      "visitor_id": "acb65e8bacf9ed3eb07f392608b2ced5",
+      "session_id": "2743435ae1525a528c88e6b0a83b0496",
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/147.0.7727.15 Safari/537.36"
+    },
+    {
+      "id": 234,
+      "event_type": "time_on_page",
+      "url": "http://127.0.0.1:3000/",
+      "product": "",
+      "category": "",
+      "metadata": "{\"seconds\": 2, \"max_scroll\": 0, \"screen\": \"1366x900\", \"viewport\": \"1366x900\", \"device_type\": \"desktop\", \"language\": \"ru-RU\", \"timezone\": \"Europe/Moscow\", \"connection\": \"4g\", \"platform\": \"Win32\"}",
+      "visitor_id": "acb65e8bacf9ed3eb07f392608b2ced5",
+      "session_id": "2743435ae1525a528c88e6b0a83b0496",
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/147.0.7727.15 Safari/537.36"
+    },
+    {
+      "id": 235,
+      "event_type": "page_view",
+      "url": "http://127.0.0.1:3000/catalog/",
+      "product": "",
+      "category": "",
+      "metadata": "{\"navigation_click\": true, \"nav_text\": \"\\u041a\\u0430\\u0442\\u0430\\u043b\\u043e\\u0433 \\u0442\\u043e\\u0432\\u0430\\u0440\\u043e\\u0432\", \"nav_href\": \"/catalog/\", \"screen\": \"1366x900\", \"viewport\": \"1366x900\", \"device_type\": \"desktop\", \"language\": \"ru-RU\", \"timezone\": \"Europe/Moscow\", \"connection\": \"4g\", \"platform\": \"Win32\"}",
+      "visitor_id": "acb65e8bacf9ed3eb07f392608b2ced5",
+      "session_id": "2743435ae1525a528c88e6b0a83b0496",
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/147.0.7727.15 Safari/537.36"
+    }
+  ],
+  "contact_rows_new": [
+    {
+      "id": 8,
+      "name": "QA Browser Lead",
+      "phone": "+7 900 000-00-77",
+      "email": "qa-browser@example.com",
+      "comment": "QA browser modal submit (throwaway SQLite)",
+      "page_title": "Термочехлы взрывозащищенные SAFEISOL Ex",
+      "status": "pending"
+    }
+  ],
+  "foreign_tracker_rows": [],
+  "cookies": {
+    "visitor_id": "acb65e8bacf9ed3eb07f392608b2ced5",
+    "session_id": "2743435ae1525a528c88e6b0a83b0496",
+    "is_gdpr": "0",
+    "pi": "c2/FRuaVsZBz0TTML8RyF54aTHMrUE2qcGywksbtdMKHUre1a/Fpl2gud02v6uJTCZRbEfP2fMKeV1mzJcfOh3k9e7Y=",
+    "i": "Ixh33DfvVOpyRGIht43JzSmPVqnuORpU1jKJ7lNk35DQPS1StiiVQUKmugIr9AnbEU3hMnQ4Z0FYk9oDxjp6pcqgzzc=",
+    "yandexuid": "7702403121797694163",
+    "yashr": "4333679841797694163",
+    "bh": "EkEiSGVhZGxlc3NDaHJvbWUiO3Y9IjE0NyIsICJOb3QuQS9CcmFuZCI7dj0iOCIsICJDaHJvbWl1bSI7dj0iMTQ3IioCPzA6CSJXaW5kb3dzImDTxZrZBmoe3Mrh/wiS2KGxA5/P4eoD+/rw5w3r//32D573zYcI",
+    "is_gdpr_b": "CNOvbRDyrQMoAg==",
+    "_yasc": "7j+L0/xvdU5NNgMxqIgTmIUZK02tUjCiHXkO/iNqkrleI/z4w+j6ZPf5nVLHpQ+7VCYq3v2h",
+    "yuidss": "7702403121797694163",
+    "ymex": "2113054184.yrts.1797694184",
+    "yabs-sid": "476417991797694184"
+  },
+  "screenshots": [
+    "01-home-desktop.png",
+    "02-catalog-desktop.png",
+    "03-search-popup.png",
+    "04-product-lightbox.png",
+    "05-lead-modal-questionnaire.png",
+    "06-lead-modal-filled.png",
+    "07-certificates-lightbox.png",
+    "08-projects-page2.png",
+    "09-home-mobile.png",
+    "10-mobile-menu.png",
+    "11-404.png",
+    "12-home-final.png",
+    "probe-about-or-footer.png"
+  ],
+  "document_request_count": 5
+}

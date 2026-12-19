@@ -1,0 +1,90 @@
+/*
+ * Nuxt mount shim. On the legacy site <body> was the flex column that held
+ * header / .content / footer. Nuxt inserts #__nuxt between body and the
+ * layout, so the same layout behaviour is restored here.
+ */
+#__nuxt {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+}
+
+body {
+  min-height: 100vh;
+}
+
+/*
+ * Legacy base.js added .margin-navbar to .content while the navbar was
+ * fixed. The .content element is owned by each page component now, so the
+ * fixed state is mirrored on <body> and applied to the page container.
+ */
+body.navbar-fixed .content {
+  margin-top: 58px;
+}
+
+/*
+ * Catalog / category top spacing.
+ * ProductStrip wraps the legacy .products-block elements in a component root
+ * <div>, so the legacy rules
+ *   .catalog-grid > .products-block:first-child { margin-top: clamp(20px, 3vw, 34px) }
+ *   .content > .products-block:first-child       { margin-top: 16px }   (<= 990px)
+ * no longer reach them. Re-apply the intended spacing through the wrapper.
+ * Scoped to .catalog-grid: the home carousel (.div-for-indent) is unaffected.
+ */
+.catalog-grid > div > .products-block:first-child,
+.catalog-grid > .products-block:first-child {
+  margin-top: clamp(20px, 3vw, 34px);
+}
+
+@media (max-width: 990px) {
+  .catalog-grid > div > .products-block:first-child,
+  .catalog-grid > .products-block:first-child {
+    margin-top: 16px;
+  }
+}
+
+/*
+ * Certificates grid stability.
+ * .main sits inside the flex .container, so without an explicit width it
+ * shrink-wrapped to the images' intrinsic width. Before the certificate images
+ * loaded that width was zero, then expanded when they arrived, shifting the
+ * whole page. Give .main the full row width, give .about-content an automatic
+ * min-width of 0, and keep the grid tracks minmax(0,1fr); the images' own
+ * width/height attributes then reserve their final boxes from the first layout.
+ */
+.content .main {
+  width: 100%;
+}
+
+.main > .about-content {
+  min-width: 0;
+}
+
+.about-content .certificates-content {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.about-content .certificates-content img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/*
+ * Mobile lead bar on service pages.
+ * The bar reuses the product mobile CTA (button + phone). It is hidden on
+ * desktop, where service pages keep their existing inline button; on mobile the
+ * inline button is hidden so there are not two identical CTAs.
+ */
+@media (min-width: 991px) {
+  .product-cta.mobile-only-cta {
+    display: none;
+  }
+}
+
+@media (max-width: 990px) {
+  .service-description > .form-button {
+    display: none;
+  }
+}

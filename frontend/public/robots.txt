@@ -1,0 +1,22 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /api/
+Disallow: /form/
+Disallow: /media/
+Allow: /static/main/css/
+Allow: /static/main/js/
+Allow: /static/main/media/
+Allow: /static/main/documents/
+Allow: /
+Host: https://safeisol.ru
+
+# Yandex-specific directives
+User-agent: Yandex
+Disallow: /admin/
+Disallow: /api/
+Disallow: /form/
+Disallow: /media/
+Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term
+Clean-param: yclid&gclid&fbclid
+
+Sitemap: https://safeisol.ru/sitemap.xml

@@ -1,0 +1,804 @@
+{
+  "home": {
+    "meta": {
+      "utf-8": [
+        null
+      ],
+      "viewport": [
+        "width=device-width, initial-scale=1"
+      ],
+      "yandex-verification": [
+        "7c0358a3a0d6bcfb"
+      ],
+      "description": [
+        "Производство съёмных термочехлов SAFEISOL для арматуры, КИПиА, фланцев, турбин. Цена от производителя, расчёт теплопотерь, монтаж, доставка по РФ. 10 лет опыта, 1000+ проектов."
+      ],
+      "keywords": [
+        "термочехлы купить, съёмная теплоизоляция, термочехлы для арматуры цена, теплоизоляция КИПиА, термочехлы от производителя, теплоизоляция трубопроводов, утепление арматуры, теплоизоляция фланцев, термочехлы Москва, SAFEISOL"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "og:type": [
+        "website"
+      ],
+      "og:title": [
+        "Термочехлы SAFEISOL — съёмная теплоизоляция от производителя"
+      ],
+      "og:description": [
+        "Производство термочехлов для арматуры, КИПиА, фланцев, турбин. Цена от производителя, расчёт, монтаж, доставка по РФ."
+      ],
+      "og:url": [
+        "https://safeisol.ru/"
+      ],
+      "og:site_name": [
+        "SAFEISOL — Безопасная теплоизоляция"
+      ],
+      "og:locale": [
+        "ru_RU"
+      ],
+      "og:image": [
+        "https://safeisol.ru/static/main/media/logo-ico.png"
+      ],
+      "twitter:card": [
+        "summary"
+      ],
+      "twitter:title": [
+        "Термочехлы SAFEISOL — съёмная теплоизоляция от производителя"
+      ],
+      "twitter:description": [
+        "Производство термочехлов для арматуры, КИПиА, фланцев, турбин. Цена от производителя, доставка по РФ."
+      ],
+      "twitter:image": [
+        "https://safeisol.ru/static/main/media/logo-ico.png"
+      ]
+    },
+    "links": [
+      {
+        "rel": "icon",
+        "href": "/static/main/media/logo-ico.png"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://safeisol.ru/"
+      }
+    ],
+    "jsonld": [
+      "{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"ООО «Безопасная теплоизоляция»\",\"alternateName\":\"SAFEISOL\",\"url\":\"https://safeisol.ru\",\"logo\":\"https://safeisol.ru/static/main/media/logo-ico.png\",\"description\":\"Производитель съёмных теплоизоляционных чехлов (термочехлов) SAFEISOL для запорной арматуры, КИПиА, фланцевых соединений, паровых и газовых турбин. Более 10 лет на рынке, свыше 1000 реализованных проектов.\",\"foundingDate\":\"2015\",\"numberOfEmployees\":{\"@type\":\"QuantitativeValue\",\"minValue\":10,\"maxValue\":50},\"areaServed\":{\"@type\":\"Country\",\"name\":\"Россия\"},\"knowsAbout\":[\"съёмная теплоизоляция\",\"термочехлы\",\"теплоизоляция арматуры\",\"взрывозащищённые термочехлы\",\"огнестойкие термочехлы\"],\"contactPoint\":{\"@type\":\"ContactPoint\",\"telephone\":\"+7-499-499-21-27\",\"contactType\":\"sales\",\"email\":\"sale@safeisol.ru\",\"areaServed\":\"RU\",\"availableLanguage\":\"Russian\"},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Варшавское шоссе д.125 стр. 1\",\"addressLocality\":\"Москва\",\"postalCode\":\"117587\",\"addressCountry\":\"RU\"},\"sameAs\":[]}",
+      "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"SAFEISOL — Безопасная теплоизоляция\",\"url\":\"https://safeisol.ru\"}",
+      "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Что такое съёмная теплоизоляция?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Съёмная теплоизоляция (термочехлы) — это многоразовые теплоизоляционные конструкции, которые надеваются на арматуру, фланцы, КИПиА и другое оборудование. В отличие от традиционной изоляции, термочехлы можно быстро снять для обслуживания и установить обратно.\"}},{\"@type\":\"Question\",\"name\":\"Какой диапазон рабочих температур у термочехлов SAFEISOL?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Термочехлы SAFEISOL работают в диапазоне от −60°C до +900°C в зависимости от типа изделия и применяемых материалов. Для взрывозащищённых термочехлов SAFEISOL Ex диапазон составляет от −60°C до +80°C.\"}},{\"@type\":\"Question\",\"name\":\"Как заказать термочехлы SAFEISOL?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Оставьте заявку на сайте или позвоните по телефону +7 (499) 499-21-27. Специалисты проведут предпроектное обследование, выполнят расчёт теплопотерь, разработают проект и изготовят термочехлы. Доставка по всей России.\"}},{\"@type\":\"Question\",\"name\":\"Какие отрасли используют термочехлы SAFEISOL?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Термочехлы SAFEISOL применяются в нефтегазовой, химической, нефтехимической промышленности, энергетике, теплоснабжении, пищевой промышленности и фармацевтической логистике.\"}}]}"
+    ]
+  },
+  "catalog": {
+    "meta": {
+      "utf-8": [
+        null
+      ],
+      "viewport": [
+        "width=device-width, initial-scale=1"
+      ],
+      "yandex-verification": [
+        "7c0358a3a0d6bcfb"
+      ],
+      "description": [
+        "Каталог термочехлов SAFEISOL: съёмная теплоизоляция для арматуры, КИПиА, фланцев, турбин. Взрывозащищённые, огнестойкие, логистические термочехлы. Цены от производителя."
+      ],
+      "keywords": [
+        "каталог термочехлов, термочехлы SAFEISOL купить, теплоизоляция арматуры каталог, взрывозащищённые термочехлы, огнестойкие термочехлы, термочехлы для логистики, съёмная изоляция цена"
+      ],
+      "author": [
+        "ООО «Безопасная теплоизоляция»"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "og:type": [
+        "website"
+      ],
+      "og:title": [
+        "Каталог термочехлов SAFEISOL — цены от производителя"
+      ],
+      "og:description": [
+        "Съёмная теплоизоляция для арматуры, КИПиА, фланцев, турбин. Взрывозащищённые, огнестойкие, логистические термочехлы."
+      ],
+      "og:image": [
+        "https://safeisol.ru/static/logo.webp"
+      ],
+      "og:url": [
+        "https://safeisol.ru/catalog/"
+      ],
+      "og:site_name": [
+        "SAFEISOL"
+      ],
+      "og:locale": [
+        "ru_RU"
+      ],
+      "twitter:card": [
+        "summary"
+      ],
+      "twitter:title": [
+        "Каталог термочехлов SAFEISOL — цены от производителя"
+      ],
+      "twitter:description": [
+        "Съёмная теплоизоляция для арматуры, КИПиА, фланцев, турбин."
+      ]
+    },
+    "links": [
+      {
+        "rel": "icon",
+        "href": "/static/main/media/logo-ico.png"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://safeisol.ru/catalog/"
+      }
+    ],
+    "jsonld": [
+      "{\"@context\":\"https://schema.org\",\"@type\":\"CollectionPage\",\"name\":\"Каталог термочехлов SAFEISOL\",\"description\":\"Каталог съёмной теплоизоляции: термочехлы для арматуры, КИПиА, фланцев, турбин\",\"url\":\"https://safeisol.ru/catalog/\",\"provider\":{\"@type\":\"Organization\",\"name\":\"SAFEISOL\",\"url\":\"https://safeisol.ru\"}}",
+      "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Главная\",\"item\":\"https://safeisol.ru/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Каталог\"}]}"
+    ]
+  },
+  "category": {
+    "meta": {
+      "utf-8": [
+        null
+      ],
+      "viewport": [
+        "width=device-width, initial-scale=1"
+      ],
+      "yandex-verification": [
+        "7c0358a3a0d6bcfb"
+      ],
+      "description": [
+        "Термочехлы от производителя SAFEISOL — купить съёмную теплоизоляцию с доставкой по РФ. Расчёт, проектирование, монтаж. Цены на сайте."
+      ],
+      "keywords": [
+        "Термочехлы купить, Термочехлы цена, Термочехлы от производителя, съёмная теплоизоляция, SAFEISOL"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "og:title": [
+        "Термочехлы — купить от производителя | SAFEISOL"
+      ],
+      "og:description": [
+        "Термочехлы от SAFEISOL. Цена от производителя, расчёт теплопотерь, доставка по РФ."
+      ],
+      "og:type": [
+        "website"
+      ],
+      "og:url": [
+        "https://safeisol.ru/category/termochehly/"
+      ],
+      "og:image": [
+        "https://safeisol.ru/static/main/media/logo-ico.png"
+      ],
+      "og:site_name": [
+        "SAFEISOL"
+      ],
+      "og:locale": [
+        "ru_RU"
+      ],
+      "twitter:card": [
+        "summary"
+      ],
+      "twitter:title": [
+        "Термочехлы — купить от производителя | SAFEISOL"
+      ],
+      "twitter:description": [
+        "Термочехлы от SAFEISOL. Цена от производителя, доставка по РФ."
+      ],
+      "twitter:image": [
+        "https://safeisol.ru/static/main/media/logo-ico.png"
+      ]
+    },
+    "links": [
+      {
+        "rel": "icon",
+        "href": "/static/main/media/logo-ico.png"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://safeisol.ru/category/termochehly/"
+      }
+    ],
+    "jsonld": [
+      "{\"@context\":\"https://schema.org\",\"@type\":\"CollectionPage\",\"name\":\"Термочехлы — SAFEISOL\",\"description\":\"Термочехлы от производителя SAFEISOL — съёмная теплоизоляция с доставкой по РФ\",\"url\":\"https://safeisol.ru/category/termochehly/\",\"provider\":{\"@type\":\"Organization\",\"name\":\"SAFEISOL\",\"url\":\"https://safeisol.ru\"}}",
+      "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Главная\",\"item\":\"https://safeisol.ru/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Каталог\",\"item\":\"https://safeisol.ru/catalog/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Термочехлы\"}]}"
+    ]
+  },
+  "product": {
+    "meta": {
+      "utf-8": [
+        null
+      ],
+      "viewport": [
+        "width=device-width, initial-scale=1"
+      ],
+      "yandex-verification": [
+        "7c0358a3a0d6bcfb"
+      ],
+      "description": [
+        "Термочехлы SAFEISOL Ex — это сертифицированные средства теплоизоляции и защиты оборудования, предназначенные для эксплуатации во взрывоопасных зонах нефтегазовой и химической промышленности. Они обеспечивают надежную защиту приборов, трубопроводов и КИПиА от атмосферных осадков, а также поддерживают стабильный температурный режим для бесперебойной работы технологических систем. Цена от производителя, расчёт и доставка по РФ."
+      ],
+      "keywords": [
+        "Термочехлы SAFEISOL Ex, взрывоопасные зоны, теплоизоляция оборудования, обогрев КИПиА, защита трубопроводов, Термочехлы взрывозащищенные SAFEISOL Ex купить, Термочехлы взрывозащищенные SAFEISOL Ex цена"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "og:type": [
+        "product"
+      ],
+      "og:title": [
+        "Термочехлы взрывозащищенные SAFEISOL Ex — купить от производителя | SAFEISOL"
+      ],
+      "og:description": [
+        "Термочехлы SAFEISOL Ex — это сертифицированные средства теплоизоляции и защиты оборудования, предназначенные для эксплуатации во взрывоопасных зонах нефтегазовой и химической промышленности. Они обеспечивают надежную защиту приборов, трубопроводов и КИПиА от атмосферных осадков, а также поддерживают стабильный температурный режим для бесперебойной работы технологических систем. Цена от производителя, доставка по РФ."
+      ],
+      "og:url": [
+        "https://safeisol.ru/product/tiermochiekhly-vzryvozashchishchionnyie-safeisol-ex/"
+      ],
+      "og:site_name": [
+        "SAFEISOL"
+      ],
+      "og:image": [
+        "https://safeisol.ru/static/main/media/explosion-proof thermal cover/1111.png"
+      ],
+      "og:locale": [
+        "ru_RU"
+      ],
+      "twitter:card": [
+        "summary_large_image"
+      ],
+      "twitter:title": [
+        "Термочехлы взрывозащищенные SAFEISOL Ex — купить от производителя | SAFEISOL"
+      ],
+      "twitter:description": [
+        "Термочехлы SAFEISOL Ex — это сертифицированные средства теплоизоляции и защиты оборудования, предназначенные для эксплуатации во взрывоопасных зонах нефтегазовой и химической промышленности. Они обеспечивают надежную защиту приборов, трубопроводов и КИПиА от атмосферных осадков, а также поддерживают стабильный температурный режим для бесперебойной работы технологических систем. Цена от производителя, доставка по РФ."
+      ],
+      "twitter:image": [
+        "https://safeisol.ru/static/main/media/explosion-proof thermal cover/1111.png"
+      ]
+    },
+    "links": [
+      {
+        "rel": "icon",
+        "href": "/static/main/media/logo-ico.png"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://safeisol.ru/product/tiermochiekhly-vzryvozashchishchionnyie-safeisol-ex/"
+      }
+    ],
+    "jsonld": [
+      "{\"@context\":\"https://schema.org\",\"@type\":\"Product\",\"name\":\"Термочехлы взрывозащищенные SAFEISOL Ex\",\"description\":\"Термочехлы SAFEISOL Ex — это сертифицированные средства теплоизоляции и защиты оборудования, предназначенные для эксплуатации во взрывоопасных зонах нефтегазовой и химической промышленности. Они обеспечивают надежную защиту приборов, трубопроводов и КИПиА от атмосферных осадков, а также поддерживают стабильный температурный режим для бесперебойной работы технологических систем.\",\"brand\":{\"@type\":\"Brand\",\"name\":\"SAFEISOL\"},\"manufacturer\":{\"@type\":\"Organization\",\"name\":\"ООО «Безопасная теплоизоляция»\",\"url\":\"https://safeisol.ru\"},\"image\":\"https://safeisol.ru/static/main/media/explosion-proof thermal cover/1111.png\"}",
+      "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Главная\",\"item\":\"https://safeisol.ru/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Каталог\",\"item\":\"https://safeisol.ru/catalog/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Термочехлы\",\"item\":\"https://safeisol.ru/category/termochehly/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Термочехлы взрывозащищенные SAFEISOL Ex\"}]}"
+    ]
+  },
+  "service": {
+    "meta": {
+      "utf-8": [
+        null
+      ],
+      "viewport": [
+        "width=device-width, initial-scale=1"
+      ],
+      "yandex-verification": [
+        "7c0358a3a0d6bcfb"
+      ],
+      "description": [
+        "Сборка и монтаж оборудования по проекту заказчика. от SAFEISOL. Профессиональное выполнение работ по теплоизоляции промышленного оборудования. Бесплатный расчёт, гарантия качества."
+      ],
+      "keywords": [
+        "Сборка и монтаж оборудования по проекту заказчика., заказать теплоизоляцию, услуги теплоизоляции, SAFEISOL услуги, теплоизоляционные работы заказать"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "og:title": [
+        "Сборка и монтаж оборудования по проекту заказчика. — SAFEISOL"
+      ],
+      "og:description": [
+        "Сборка и монтаж оборудования по проекту заказчика.. Профессиональные услуги по теплоизоляции от производителя SAFEISOL."
+      ],
+      "og:type": [
+        "website"
+      ],
+      "og:url": [
+        "https://safeisol.ru/services/sborka-i-montazh-oborudovaniya-po-proektu-zakazchika/"
+      ],
+      "og:site_name": [
+        "SAFEISOL"
+      ],
+      "og:image": [
+        "https://safeisol.ru/static/main/media/logo-ico.png"
+      ],
+      "og:locale": [
+        "ru_RU"
+      ],
+      "twitter:card": [
+        "summary"
+      ],
+      "twitter:title": [
+        "Сборка и монтаж оборудования по проекту заказчика. — SAFEISOL"
+      ],
+      "twitter:description": [
+        "Сборка и монтаж оборудования по проекту заказчика.. Профессиональные услуги по теплоизоляции."
+      ]
+    },
+    "links": [
+      {
+        "rel": "icon",
+        "href": "/static/main/media/logo-ico.png"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://safeisol.ru/services/sborka-i-montazh-oborudovaniya-po-proektu-zakazchika/"
+      }
+    ],
+    "jsonld": [
+      "{\"@context\":\"https://schema.org\",\"@type\":\"Service\",\"name\":\"Сборка и монтаж оборудования по проекту заказчика.\",\"description\":\"Сборка и монтаж оборудования по проекту заказчика. от SAFEISOL. Профессиональное выполнение работ по теплоизоляции.\",\"url\":\"https://safeisol.ru/services/sborka-i-montazh-oborudovaniya-po-proektu-zakazchika/\",\"areaServed\":{\"@type\":\"Country\",\"name\":\"Россия\"},\"provider\":{\"@type\":\"Organization\",\"name\":\"SAFEISOL\",\"url\":\"https://safeisol.ru\"}}",
+      "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Главная\",\"item\":\"https://safeisol.ru/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Услуги\",\"item\":\"https://safeisol.ru/services/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Сборка и монтаж оборудования по проекту заказчика.\"}]}"
+    ]
+  },
+  "services": {
+    "meta": {
+      "utf-8": [
+        null
+      ],
+      "viewport": [
+        "width=device-width, initial-scale=1"
+      ],
+      "yandex-verification": [
+        "7c0358a3a0d6bcfb"
+      ],
+      "description": [
+        "Услуги по теплоизоляции: расчёт теплопотерь, предпроектное обследование, проектирование, монтаж термочехлов, производство под заказ. Заказать расчёт бесплатно."
+      ],
+      "keywords": [
+        "расчёт теплопотерь заказать, монтаж теплоизоляции, проектирование теплоизоляции, обследование оборудования, установка термочехлов, теплоизоляционные работы цена"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "og:title": [
+        "Услуги по теплоизоляции оборудования — SAFEISOL"
+      ],
+      "og:description": [
+        "Расчёт теплопотерь, обследование, проектирование, монтаж термочехлов. Производство под заказ по чертежам."
+      ],
+      "og:image": [
+        "https://safeisol.ru/static/main/media/logo-ico.png"
+      ],
+      "og:url": [
+        "https://safeisol.ru/services/"
+      ],
+      "og:type": [
+        "website"
+      ],
+      "og:site_name": [
+        "SAFEISOL"
+      ],
+      "og:locale": [
+        "ru_RU"
+      ],
+      "twitter:card": [
+        "summary"
+      ],
+      "twitter:title": [
+        "Услуги по теплоизоляции оборудования — SAFEISOL"
+      ],
+      "twitter:description": [
+        "Расчёт теплопотерь, обследование, проектирование, монтаж термочехлов."
+      ],
+      "twitter:image": [
+        "https://safeisol.ru/static/main/media/logo-ico.png"
+      ]
+    },
+    "links": [
+      {
+        "rel": "icon",
+        "href": "/static/main/media/logo-ico.png"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://safeisol.ru/services/"
+      }
+    ],
+    "jsonld": [
+      "{\"@context\":\"https://schema.org\",\"@type\":\"Service\",\"serviceType\":\"Теплоизоляционные работы\",\"name\":\"Услуги по теплоизоляции промышленного оборудования\",\"description\":\"Расчёт теплопотерь, предпроектное обследование, проектирование, монтаж и производство термочехлов\",\"url\":\"https://safeisol.ru/services/\",\"areaServed\":{\"@type\":\"Country\",\"name\":\"Россия\"},\"provider\":{\"@type\":\"Organization\",\"name\":\"SAFEISOL\",\"url\":\"https://safeisol.ru\"}}",
+      "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Главная\",\"item\":\"https://safeisol.ru/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Услуги\"}]}"
+    ]
+  },
+  "about": {
+    "meta": {
+      "utf-8": [
+        null
+      ],
+      "viewport": [
+        "width=device-width, initial-scale=1"
+      ],
+      "yandex-verification": [
+        "7c0358a3a0d6bcfb"
+      ],
+      "description": [
+        "ООО «Безопасная теплоизоляция» — производитель термочехлов SAFEISOL. 10 лет на рынке, 1000+ проектов. Собственное производство в Москве, полный цикл от расчёта до монтажа."
+      ],
+      "keywords": [
+        "безопасная теплоизоляция производитель, SAFEISOL компания, производство термочехлов Москва, завод теплоизоляции, съёмная теплоизоляция производитель"
+      ],
+      "author": [
+        "ООО «Безопасная теплоизоляция»"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "og:type": [
+        "website"
+      ],
+      "og:title": [
+        "О компании SAFEISOL — производитель термочехлов с 2015 года"
+      ],
+      "og:description": [
+        "Собственное производство в Москве. 1000+ реализованных проектов. Полный цикл: расчёт, проектирование, изготовление, монтаж."
+      ],
+      "og:image": [
+        "https://safeisol.ru/static/logo.webp"
+      ],
+      "og:url": [
+        "https://safeisol.ru/about/"
+      ],
+      "og:site_name": [
+        "SAFEISOL"
+      ],
+      "og:locale": [
+        "ru_RU"
+      ],
+      "twitter:card": [
+        "summary"
+      ],
+      "twitter:title": [
+        "О компании SAFEISOL — производитель термочехлов"
+      ],
+      "twitter:description": [
+        "Собственное производство в Москве. 1000+ реализованных проектов."
+      ],
+      "twitter:image": [
+        "https://safeisol.ru/static/main/media/logo-ico.png"
+      ]
+    },
+    "links": [
+      {
+        "rel": "icon",
+        "href": "/static/main/media/logo-ico.png"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://safeisol.ru/about/"
+      }
+    ],
+    "jsonld": [
+      "{\"@context\":\"https://schema.org\",\"@type\":\"AboutPage\",\"name\":\"О компании SAFEISOL\",\"description\":\"Производитель термочехлов SAFEISOL. 10 лет на рынке, 1000+ проектов.\",\"url\":\"https://safeisol.ru/about/\",\"mainEntity\":{\"@type\":\"Organization\",\"name\":\"ООО «Безопасная теплоизоляция»\",\"alternateName\":\"SAFEISOL\",\"url\":\"https://safeisol.ru\",\"foundingDate\":\"2015\",\"areaServed\":{\"@type\":\"Country\",\"name\":\"Россия\"}}}",
+      "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Главная\",\"item\":\"https://safeisol.ru/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"О компании\"}]}"
+    ]
+  },
+  "certificates": {
+    "meta": {
+      "utf-8": [
+        null
+      ],
+      "viewport": [
+        "width=device-width, initial-scale=1"
+      ],
+      "yandex-verification": [
+        "7c0358a3a0d6bcfb"
+      ],
+      "description": [
+        "Сертификаты качества термочехлов SAFEISOL. Соответствие ГОСТ, ТУ 5760-001-44498679-2015, ТУ 5760-002-44498679-2017. Сертифицированное взрывозащищённое оборудование."
+      ],
+      "keywords": [
+        "сертификаты термочехлы, ГОСТ теплоизоляция, сертификат SAFEISOL, ТУ термочехлы, сертификат взрывозащита, качество теплоизоляции"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "og:type": [
+        "website"
+      ],
+      "og:title": [
+        "Сертификаты качества термочехлов | SAFEISOL"
+      ],
+      "og:description": [
+        "Сертификаты соответствия ГОСТ, ТУ для термочехлов SAFEISOL."
+      ],
+      "og:url": [
+        "https://safeisol.ru/about/certificates/"
+      ],
+      "og:site_name": [
+        "SAFEISOL"
+      ],
+      "og:locale": [
+        "ru_RU"
+      ],
+      "og:image": [
+        "https://safeisol.ru/static/main/media/logo-ico.png"
+      ],
+      "twitter:card": [
+        "summary"
+      ],
+      "twitter:title": [
+        "Сертификаты качества термочехлов | SAFEISOL"
+      ],
+      "twitter:description": [
+        "Сертификаты ГОСТ, ТУ для термочехлов SAFEISOL."
+      ],
+      "twitter:image": [
+        "https://safeisol.ru/static/main/media/logo-ico.png"
+      ]
+    },
+    "links": [
+      {
+        "rel": "icon",
+        "href": "/static/main/media/logo-ico.png"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://safeisol.ru/about/certificates/"
+      }
+    ],
+    "jsonld": [
+      "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Главная\",\"item\":\"https://safeisol.ru/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"О компании\",\"item\":\"https://safeisol.ru/about/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Сертификаты\"}]}"
+    ]
+  },
+  "contacts": {
+    "meta": {
+      "utf-8": [
+        null
+      ],
+      "viewport": [
+        "width=device-width, initial-scale=1"
+      ],
+      "yandex-verification": [
+        "7c0358a3a0d6bcfb"
+      ],
+      "description": [
+        "Контакты производителя термочехлов SAFEISOL. Телефон +7 (499) 499-21-27, email sale@safeisol.ru. Москва, Варшавское шоссе. Бесплатная консультация и расчёт."
+      ],
+      "keywords": [
+        "SAFEISOL контакты, безопасная теплоизоляция телефон, заказать термочехлы Москва, производитель теплоизоляции контакты, купить термочехлы телефон"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "og:type": [
+        "website"
+      ],
+      "og:title": [
+        "Контакты SAFEISOL — телефон, email, адрес"
+      ],
+      "og:description": [
+        "Контакты производителя термочехлов SAFEISOL. +7 (499) 499-21-27."
+      ],
+      "og:url": [
+        "https://safeisol.ru/contacts/"
+      ],
+      "og:image": [
+        "https://safeisol.ru/static/main/media/logo-ico.png"
+      ],
+      "og:site_name": [
+        "SAFEISOL"
+      ],
+      "og:locale": [
+        "ru_RU"
+      ],
+      "twitter:card": [
+        "summary"
+      ],
+      "twitter:title": [
+        "Контакты SAFEISOL — телефон, email, адрес"
+      ],
+      "twitter:description": [
+        "Контакты производителя термочехлов SAFEISOL. +7 (499) 499-21-27."
+      ],
+      "twitter:image": [
+        "https://safeisol.ru/static/main/media/logo-ico.png"
+      ]
+    },
+    "links": [
+      {
+        "rel": "icon",
+        "href": "/static/main/media/logo-ico.png"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://safeisol.ru/contacts/"
+      }
+    ],
+    "jsonld": [
+      "{\"@context\":\"https://schema.org\",\"@type\":\"LocalBusiness\",\"name\":\"ООО «Безопасная теплоизоляция»\",\"image\":\"https://safeisol.ru/static/main/media/logo-ico.png\",\"url\":\"https://safeisol.ru\",\"telephone\":\"+7-499-499-21-27\",\"email\":\"sale@safeisol.ru\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Варшавское шоссе д.125 стр. 1\",\"addressLocality\":\"Москва\",\"postalCode\":\"117587\",\"addressCountry\":\"RU\"},\"openingHoursSpecification\":[{\"@type\":\"OpeningHoursSpecification\",\"dayOfWeek\":[\"Monday\",\"Tuesday\",\"Wednesday\",\"Thursday\"],\"opens\":\"09:00\",\"closes\":\"18:00\"},{\"@type\":\"OpeningHoursSpecification\",\"dayOfWeek\":\"Friday\",\"opens\":\"09:00\",\"closes\":\"17:00\"}]}",
+      "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Главная\",\"item\":\"https://safeisol.ru/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Контакты\"}]}"
+    ]
+  },
+  "delivery": {
+    "meta": {
+      "utf-8": [
+        null
+      ],
+      "viewport": [
+        "width=device-width, initial-scale=1"
+      ],
+      "yandex-verification": [
+        "7c0358a3a0d6bcfb"
+      ],
+      "description": [
+        "Доставка термочехлов SAFEISOL по всей России транспортными компаниями. Отправка из Москвы, быстрые сроки, надёжная упаковка. Доставка теплоизоляции в любой регион РФ."
+      ],
+      "keywords": [
+        "доставка термочехлов, доставка теплоизоляции по России, отправка термочехлов, SAFEISOL доставка, транспортировка теплоизоляции"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "og:type": [
+        "website"
+      ],
+      "og:title": [
+        "Доставка термочехлов по России — SAFEISOL"
+      ],
+      "og:description": [
+        "Доставка термочехлов SAFEISOL по всей России. Отправка из Москвы."
+      ],
+      "og:url": [
+        "https://safeisol.ru/delivery/"
+      ],
+      "og:image": [
+        "https://safeisol.ru/static/main/media/logo-ico.png"
+      ],
+      "og:site_name": [
+        "SAFEISOL"
+      ],
+      "og:locale": [
+        "ru_RU"
+      ],
+      "twitter:card": [
+        "summary"
+      ],
+      "twitter:title": [
+        "Доставка термочехлов по России — SAFEISOL"
+      ],
+      "twitter:description": [
+        "Доставка термочехлов SAFEISOL по всей России. Отправка из Москвы."
+      ],
+      "twitter:image": [
+        "https://safeisol.ru/static/main/media/logo-ico.png"
+      ]
+    },
+    "links": [
+      {
+        "rel": "icon",
+        "href": "/static/main/media/logo-ico.png"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://safeisol.ru/delivery/"
+      }
+    ],
+    "jsonld": [
+      "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Главная\",\"item\":\"https://safeisol.ru/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Доставка\"}]}"
+    ]
+  },
+  "projects": {
+    "meta": {
+      "utf-8": [
+        null
+      ],
+      "viewport": [
+        "width=device-width, initial-scale=1"
+      ],
+      "yandex-verification": [
+        "7c0358a3a0d6bcfb"
+      ],
+      "description": [
+        "Более 1000 реализованных проектов по теплоизоляции оборудования. Термочехлы SAFEISOL для нефтегазовой, химической, энергетической промышленности. Фото выполненных работ."
+      ],
+      "keywords": [
+        "выполненные проекты теплоизоляция, примеры работ термочехлы, портфолио SAFEISOL, реализованные проекты изоляция, теплоизоляция промышленного оборудования"
+      ],
+      "robots": [
+        "index, follow"
+      ],
+      "og:type": [
+        "website"
+      ],
+      "og:title": [
+        "Выполненные проекты по теплоизоляции — SAFEISOL"
+      ],
+      "og:description": [
+        "1000+ реализованных проектов. Термочехлы SAFEISOL для промышленности."
+      ],
+      "og:url": [
+        "https://safeisol.ru/complete_projects/"
+      ],
+      "og:image": [
+        "https://safeisol.ru/static/main/media/logo-ico.png"
+      ],
+      "og:site_name": [
+        "SAFEISOL"
+      ],
+      "og:locale": [
+        "ru_RU"
+      ],
+      "twitter:card": [
+        "summary"
+      ],
+      "twitter:title": [
+        "Выполненные проекты по теплоизоляции — SAFEISOL"
+      ],
+      "twitter:description": [
+        "1000+ реализованных проектов. Термочехлы SAFEISOL для промышленности."
+      ],
+      "twitter:image": [
+        "https://safeisol.ru/static/main/media/logo-ico.png"
+      ]
+    },
+    "links": [
+      {
+        "rel": "icon",
+        "href": "/static/main/media/logo-ico.png"
+      },
+      {
+        "rel": "canonical",
+        "href": "https://safeisol.ru/complete_projects/"
+      }
+    ],
+    "jsonld": [
+      "{\"@context\":\"https://schema.org\",\"@type\":\"CollectionPage\",\"name\":\"Выполненные проекты по теплоизоляции — SAFEISOL\",\"description\":\"Более 1000 реализованных проектов по теплоизоляции оборудования термочехлами SAFEISOL\",\"url\":\"https://safeisol.ru/complete_projects/\",\"provider\":{\"@type\":\"Organization\",\"name\":\"SAFEISOL\",\"url\":\"https://safeisol.ru\"}}",
+      "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Главная\",\"item\":\"https://safeisol.ru/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Выполненные проекты\"}]}"
+    ]
+  },
+  "404": {
+    "meta": {
+      "utf-8": [
+        null
+      ],
+      "viewport": [
+        "width=device-width, initial-scale=1"
+      ],
+      "yandex-verification": [
+        "7c0358a3a0d6bcfb"
+      ],
+      "robots": [
+        "noindex, follow"
+      ],
+      "description": [
+        "Извините, страница не найдена. Возможно, она была удалена или перемещена."
+      ],
+      "og:title": [
+        "Страница не найдена | SafeIsol"
+      ],
+      "og:description": [
+        "Ошибка 404. Такой страницы на сайте SafeIsol не существует."
+      ],
+      "og:image": [
+        "https://safeisol.ru/static/main/media/logo-ico.png"
+      ],
+      "og:url": [
+        "https://safeisol.ru/404"
+      ],
+      "og:type": [
+        "website"
+      ],
+      "og:site_name": [
+        "SafeIsol"
+      ]
+    },
+    "links": [
+      {
+        "rel": "icon",
+        "href": "/static/main/media/logo-ico.png"
+      }
+    ],
+    "jsonld": []
+  }
+}

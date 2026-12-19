@@ -1,0 +1,311 @@
+{
+  "site": "http://127.0.0.1:8080",
+  "runs": [
+    {
+      "cls": 0,
+      "shifts": [],
+      "paints": {
+        "first-paint": 800,
+        "first-contentful-paint": 800
+      },
+      "domContentLoaded": 122,
+      "load": 124,
+      "resources": [
+        {
+          "name": "about.css?v=20261219b",
+          "start": 19,
+          "end": 43,
+          "dur": 24
+        },
+        {
+          "name": "_payload.json?_b=45dde5e0-7a20-490d-9c52-45205069e301",
+          "start": 19,
+          "end": 39,
+          "dur": 20
+        },
+        {
+          "name": "iso_ooo_bezopasnaya_teploizolyaciya.jpg",
+          "start": 21,
+          "end": 60,
+          "dur": 40
+        },
+        {
+          "name": "iso_ooo_bezopasnaya_teploizolyaciya2.jpg",
+          "start": 21,
+          "end": 63,
+          "dur": 42
+        },
+        {
+          "name": "otkaznoye_kachestvo.jpg",
+          "start": 21,
+          "end": 69,
+          "dur": 48
+        },
+        {
+          "name": "sert_iso_audit_bt.jpg",
+          "start": 21,
+          "end": 76,
+          "dur": 55
+        },
+        {
+          "name": "sertifikat_safeisol_fl_2020.jpg",
+          "start": 21,
+          "end": 68,
+          "dur": 47
+        },
+        {
+          "name": "sertifikat_safeisol_ng.jpg",
+          "start": 21,
+          "end": 74,
+          "dur": 53
+        }
+      ],
+      "cssCount": 1
+    },
+    {
+      "cls": 0,
+      "shifts": [],
+      "paints": {
+        "first-paint": 1056,
+        "first-contentful-paint": 1056
+      },
+      "domContentLoaded": 135,
+      "load": 137,
+      "resources": [
+        {
+          "name": "about.css?v=20261219b",
+          "start": 29,
+          "end": 53,
+          "dur": 24
+        },
+        {
+          "name": "_payload.json?_b=45dde5e0-7a20-490d-9c52-45205069e301",
+          "start": 30,
+          "end": 51,
+          "dur": 22
+        },
+        {
+          "name": "iso_ooo_bezopasnaya_teploizolyaciya.jpg",
+          "start": 31,
+          "end": 75,
+          "dur": 44
+        },
+        {
+          "name": "iso_ooo_bezopasnaya_teploizolyaciya2.jpg",
+          "start": 31,
+          "end": 78,
+          "dur": 47
+        },
+        {
+          "name": "otkaznoye_kachestvo.jpg",
+          "start": 31,
+          "end": 82,
+          "dur": 52
+        },
+        {
+          "name": "sert_iso_audit_bt.jpg",
+          "start": 31,
+          "end": 87,
+          "dur": 56
+        },
+        {
+          "name": "sertifikat_safeisol_fl_2020.jpg",
+          "start": 31,
+          "end": 89,
+          "dur": 58
+        },
+        {
+          "name": "sertifikat_safeisol_ng.jpg",
+          "start": 31,
+          "end": 87,
+          "dur": 57
+        }
+      ],
+      "cssCount": 1
+    },
+    {
+      "cls": 0,
+      "shifts": [],
+      "paints": {
+        "first-paint": 984,
+        "first-contentful-paint": 984
+      },
+      "domContentLoaded": 126,
+      "load": 128,
+      "resources": [
+        {
+          "name": "about.css?v=20261219b",
+          "start": 21,
+          "end": 44,
+          "dur": 23
+        },
+        {
+          "name": "_payload.json?_b=45dde5e0-7a20-490d-9c52-45205069e301",
+          "start": 22,
+          "end": 51,
+          "dur": 29
+        },
+        {
+          "name": "iso_ooo_bezopasnaya_teploizolyaciya.jpg",
+          "start": 23,
+          "end": 67,
+          "dur": 44
+        },
+        {
+          "name": "iso_ooo_bezopasnaya_teploizolyaciya2.jpg",
+          "start": 23,
+          "end": 73,
+          "dur": 50
+        },
+        {
+          "name": "otkaznoye_kachestvo.jpg",
+          "start": 23,
+          "end": 75,
+          "dur": 52
+        },
+        {
+          "name": "sert_iso_audit_bt.jpg",
+          "start": 24,
+          "end": 86,
+          "dur": 63
+        },
+        {
+          "name": "sertifikat_safeisol_fl_2020.jpg",
+          "start": 24,
+          "end": 78,
+          "dur": 54
+        },
+        {
+          "name": "sertifikat_safeisol_ng.jpg",
+          "start": 24,
+          "end": 82,
+          "dur": 58
+        }
+      ],
+      "cssCount": 1
+    },
+    {
+      "cls": 0,
+      "shifts": [],
+      "paints": {
+        "first-paint": 888,
+        "first-contentful-paint": 888
+      },
+      "domContentLoaded": 125,
+      "load": 126,
+      "resources": [
+        {
+          "name": "about.css?v=20261219b",
+          "start": 20,
+          "end": 43,
+          "dur": 23
+        },
+        {
+          "name": "_payload.json?_b=45dde5e0-7a20-490d-9c52-45205069e301",
+          "start": 21,
+          "end": 42,
+          "dur": 22
+        },
+        {
+          "name": "iso_ooo_bezopasnaya_teploizolyaciya.jpg",
+          "start": 22,
+          "end": 71,
+          "dur": 50
+        },
+        {
+          "name": "iso_ooo_bezopasnaya_teploizolyaciya2.jpg",
+          "start": 22,
+          "end": 73,
+          "dur": 51
+        },
+        {
+          "name": "otkaznoye_kachestvo.jpg",
+          "start": 22,
+          "end": 71,
+          "dur": 49
+        },
+        {
+          "name": "sert_iso_audit_bt.jpg",
+          "start": 22,
+          "end": 87,
+          "dur": 66
+        },
+        {
+          "name": "sertifikat_safeisol_fl_2020.jpg",
+          "start": 22,
+          "end": 79,
+          "dur": 57
+        },
+        {
+          "name": "sertifikat_safeisol_ng.jpg",
+          "start": 22,
+          "end": 88,
+          "dur": 66
+        }
+      ],
+      "cssCount": 1
+    },
+    {
+      "cls": 0,
+      "shifts": [],
+      "paints": {
+        "first-paint": 764,
+        "first-contentful-paint": 764
+      },
+      "domContentLoaded": 131,
+      "load": 133,
+      "resources": [
+        {
+          "name": "about.css?v=20261219b",
+          "start": 19,
+          "end": 43,
+          "dur": 24
+        },
+        {
+          "name": "_payload.json?_b=45dde5e0-7a20-490d-9c52-45205069e301",
+          "start": 19,
+          "end": 42,
+          "dur": 23
+        },
+        {
+          "name": "iso_ooo_bezopasnaya_teploizolyaciya.jpg",
+          "start": 21,
+          "end": 74,
+          "dur": 53
+        },
+        {
+          "name": "iso_ooo_bezopasnaya_teploizolyaciya2.jpg",
+          "start": 21,
+          "end": 81,
+          "dur": 60
+        },
+        {
+          "name": "otkaznoye_kachestvo.jpg",
+          "start": 21,
+          "end": 81,
+          "dur": 60
+        },
+        {
+          "name": "sert_iso_audit_bt.jpg",
+          "start": 21,
+          "end": 92,
+          "dur": 71
+        },
+        {
+          "name": "sertifikat_safeisol_fl_2020.jpg",
+          "start": 21,
+          "end": 87,
+          "dur": 66
+        },
+        {
+          "name": "sertifikat_safeisol_ng.jpg",
+          "start": 21,
+          "end": 96,
+          "dur": 75
+        }
+      ],
+      "cssCount": 1
+    }
+  ],
+  "max_cls": 0
+}

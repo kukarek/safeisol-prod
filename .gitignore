@@ -1,36 +1,59 @@
 # IDE
 .vscode/
+.idea/
 
-# Секреты
+# Secrets and local env
 .env
-
-# Логи
-*.log
-
-#Виртуальное окружение
-venv/
-
-#Кэши python
-__pycache__/
-*.pyc
-
-#Статика в сборе
-staticfiles/
-
-# Выгрузка данных
-export_data.py
-# ��������� ��������� ������
-screens/
-screens_local/
-_*.py
-
-
-screens*/
-
-_*.sh
-
+.env.*
+!.env.example
+!.env.*.example
 .env.bak*
 
-# ???????? ??????.?????????? (????????? ??????, ?? ??? ???????????)
+# Logs
+*.log
+
+# Python
+venv/
+.venv/
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Legacy Django static collection
+staticfiles/
+
+# Data exports
+export_data.py
+
+# Local audit material
+screens/
+screens_local/
+screens*/
+_*.py
+_*.sh
 wm/
 wm_*
+
+# Node / Nuxt
+node_modules/
+.nuxt/
+.output/
+.nitro/
+.cache/
+dist/
+coverage/
+frontend/.data/
+frontend/.env
+frontend/.env.local
+
+# Local DB / local runtime
+*.db
+*.sqlite3
+backend/.env
+
+# Playwright / test artifacts
+test-results/
+playwright-report/

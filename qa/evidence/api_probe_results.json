@@ -1,0 +1,200 @@
+{
+  "base": "http://127.0.0.1:8100",
+  "db": "C:\\Users\\mik16\\AppData\\Local\\Temp\\safeisol-qa-20261219-182009\\qa-throwaway.db",
+  "checks": [
+    {
+      "check": "GET /healthz",
+      "status": 200,
+      "detail": "{\"status\":\"ok\"}"
+    },
+    {
+      "check": "GET /api/products/",
+      "status": 200,
+      "detail": "count=7 keys=['category', 'content', 'description', 'id', 'keywords', 'slug', 'title', 'url'] first_url=/product/tiermochiekhly-vzryvozashchishchionnyie-safeisol-ex/ all_urls_ok=True"
+    },
+    {
+      "check": "GET /admin/ (must not exist)",
+      "status": 404,
+      "detail": "{\"detail\":\"Not Found\"}"
+    },
+    {
+      "check": "GET /admin (must not exist)",
+      "status": 404,
+      "detail": "{\"detail\":\"Not Found\"}"
+    },
+    {
+      "check": "GET /api/admin/ (must not exist)",
+      "status": 404,
+      "detail": "{\"detail\":\"Not Found\"}"
+    },
+    {
+      "check": "GET /django-admin/ (must not exist)",
+      "status": 404,
+      "detail": "{\"detail\":\"Not Found\"}"
+    },
+    {
+      "check": "GET /api/auth/login/ (must not exist)",
+      "status": 404,
+      "detail": "{\"detail\":\"Not Found\"}"
+    },
+    {
+      "check": "OpenAPI paths",
+      "status": 200,
+      "detail": "[\"/api/products/\", \"/api/send_contacts/\", \"/api/track/\", \"/form/\", \"/healthz\"]"
+    },
+    {
+      "check": "OpenAPI securitySchemes (expect none)",
+      "status": 200,
+      "detail": "{}"
+    },
+    {
+      "check": "CORS: GET with Origin",
+      "status": 200,
+      "detail": "ACAO=None (expect None)"
+    },
+    {
+      "check": "CORS: OPTIONS preflight",
+      "status": 405,
+      "detail": "ACAO=None ACAM=None body='{\"detail\":\"Method Not Allowed\"}'"
+    },
+    {
+      "check": "POST /api/send_contacts/ valid (A)",
+      "status": 200,
+      "detail": "{\"success\":true}"
+    },
+    {
+      "check": "POST /api/send_contacts/ invalid email",
+      "status": 400,
+      "detail": "{\"success\":false,\"errors\":{\"email\":[\"Введите корректный адрес электронной почты.\"]}}"
+    },
+    {
+      "check": "POST /form/ alias valid (B)",
+      "status": 200,
+      "detail": "{\"success\":true}"
+    },
+    {
+      "check": "POST /api/send_contacts/ JSON valid (C)",
+      "status": 200,
+      "detail": "{\"success\":true}"
+    },
+    {
+      "check": "POST /form/ alias valid (D)",
+      "status": 200,
+      "detail": "{\"success\":true}"
+    },
+    {
+      "check": "POST /api/send_contacts/ over limit (E)",
+      "status": 429,
+      "detail": "Retry-After=3600 body={\"detail\":\"Слишком много заявок. Попробуйте позже.\"}"
+    },
+    {
+      "check": "POST /api/track/ valid with cookies",
+      "status": 200,
+      "detail": "{\"success\":true}"
+    },
+    {
+      "check": "POST /api/track/ missing url",
+      "status": 400,
+      "detail": "{\"success\":false,\"message\":\"event_type и url обязательны\"}"
+    },
+    {
+      "check": "POST /api/track/ missing event_type",
+      "status": 400,
+      "detail": "{\"success\":false,\"message\":\"event_type и url обязательны\"}"
+    },
+    {
+      "check": "POST /api/track/ unknown event_type",
+      "status": 400,
+      "detail": "{\"success\":false,\"message\":\"Неизвестный event_type: definitely_not_real\"}"
+    },
+    {
+      "check": "POST /api/track/ malformed JSON",
+      "status": 400,
+      "detail": "{\"success\":false,\"message\":\"Некорректный JSON.\"}"
+    },
+    {
+      "check": "Tracker rate limit (120/min incl. earlier 5 calls)",
+      "status": 200,
+      "detail": "additional_allowed=115 first_rejected={'i': 115, 'status': 429, 'retry_after': '59', 'body': '{\"detail\":\"Слишком много событий. Попробуйте позже.\"}'} total_allowed=120"
+    },
+    {
+      "check": "SQLite tables",
+      "status": 200,
+      "detail": "[\"alembic_version\", \"contact_requests\", \"tracker_events\"]"
+    },
+    {
+      "check": "SQLite contact_requests",
+      "status": 200,
+      "detail": "count=4 names=['QA Probe A', 'QA Probe B', 'QA Probe C', 'QA Probe D'] statuses=['pending', 'pending', 'pending', 'pending'] errors=['', '', '', '']"
+    },
+    {
+      "check": "SQLite tracker_events",
+      "status": 200,
+      "detail": "count=116 first={event_type:page_view,url:/catalog/,visitor_id:qa-visitor-123,session_id:qa-session-456,metadata:{\"source\": \"qa\", \"n\": 7},ip:127.0.0.1,ua:QA-Probe/1.0,product:qa-product,category:1}"
+    },
+    {
+      "check": "SQLite tracker distinct event types",
+      "status": 200,
+      "detail": "[\"page_view\", \"scroll_depth\"]"
+    }
+  ],
+  "contacts_rows": [
+    {
+      "id": 1,
+      "name": "QA Probe A",
+      "phone": "+7 900 000-00-01",
+      "email": "qa-a@example.com",
+      "comment": "QA throwaway",
+      "page_title": "QA Catalog",
+      "status": "pending",
+      "error_message": "",
+      "created_at": "2026-12-19 15:21:24.749496"
+    },
+    {
+      "id": 2,
+      "name": "QA Probe B",
+      "phone": "+7 900 000-00-03",
+      "email": "qa-b@example.com",
+      "comment": "",
+      "page_title": "",
+      "status": "pending",
+      "error_message": "",
+      "created_at": "2026-12-19 15:21:24.760003"
+    },
+    {
+      "id": 3,
+      "name": "QA Probe C",
+      "phone": "+7 900 000-00-04",
+      "email": "qa-c@example.com",
+      "comment": "",
+      "page_title": "",
+      "status": "pending",
+      "error_message": "",
+      "created_at": "2026-12-19 15:21:24.768457"
+    },
+    {
+      "id": 4,
+      "name": "QA Probe D",
+      "phone": "+7 900 000-00-05",
+      "email": "qa-d@example.com",
+      "comment": "",
+      "page_title": "",
+      "status": "pending",
+      "error_message": "",
+      "created_at": "2026-12-19 15:21:24.776541"
+    }
+  ],
+  "tracker_count": 116,
+  "tracker_first": {
+    "id": 1,
+    "event_type": "page_view",
+    "url": "/catalog/",
+    "product": "qa-product",
+    "category": "1",
+    "metadata": "{\"source\": \"qa\", \"n\": 7}",
+    "ip_address": "127.0.0.1",
+    "user_agent": "QA-Probe/1.0",
+    "visitor_id": "qa-visitor-123",
+    "session_id": "qa-session-456"
+  }
+}

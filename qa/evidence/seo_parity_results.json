@@ -1,0 +1,19 @@
+{
+  "total_fields_compared": 185,
+  "pages": [
+    "home",
+    "catalog",
+    "category",
+    "product",
+    "services",
+    "service",
+    "about",
+    "certificates",
+    "contacts",
+    "delivery",
+    "projects",
+    "404"
+  ],
+  "mismatches": [],
+  "unexpected_absent_fields": []
+}

@@ -1,0 +1,57 @@
+{
+  "base": "http://127.0.0.1:8202",
+  "mailpit": "http://127.0.0.1:8026",
+  "db": "C:\\Users\\mik16\\AppData\\Local\\Temp\\safeisol-qa-r2-20261219-194402\\notify.db",
+  "checks": [
+    {
+      "check": "Temp Mailpit starts empty",
+      "ok": true,
+      "detail": "total=0"
+    },
+    {
+      "check": "New lead accepted (200)",
+      "ok": true,
+      "detail": "status=200 body={\"success\":true}"
+    },
+    {
+      "check": "One DB row, status sent, no error",
+      "ok": true,
+      "detail": "rows=[(1, 'QA R2 Notify Lead', 'qa.r2.notify@example.com', 'sent', '')]"
+    },
+    {
+      "check": "Exactly one Mailpit message after new lead",
+      "ok": true,
+      "detail": "total=1 subjects=['Новая заявка!']"
+    },
+    {
+      "check": "Mailpit message has expected subject/from/to",
+      "ok": true,
+      "detail": "subject='Новая заявка!' from=site@safeisol.local to=owner@safeisol.local"
+    },
+    {
+      "check": "Identical duplicate -> 409 exact body",
+      "ok": true,
+      "detail": "status=409 body='{\"success\":false,\"code\":\"duplicate\",\"message\":\"Заявка уже отправлена.\"}'"
+    },
+    {
+      "check": "Still one DB row after duplicate",
+      "ok": true,
+      "detail": "rows=[(1, 'QA R2 Notify Lead', 'qa.r2.notify@example.com', 'sent', '')]"
+    },
+    {
+      "check": "Still exactly one Mailpit message after duplicate (no duplicate notification)",
+      "ok": true,
+      "detail": "total=1 rows=1"
+    }
+  ],
+  "mail_total": 1,
+  "rows": [
+    [
+      1,
+      "QA R2 Notify Lead",
+      "qa.r2.notify@example.com",
+      "sent",
+      ""
+    ]
+  ]
+}

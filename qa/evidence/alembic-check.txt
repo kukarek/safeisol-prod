@@ -1,0 +1,10 @@
+﻿python.exe : INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+At line:6 char:1
++ & .venv/Scripts/python.exe -m alembic check 2>&1 | Out-File -FilePath ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (INFO  [alembic....mpl SQLiteImpl.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+No new upgrade operations detected.
+alembic_check_exit=0

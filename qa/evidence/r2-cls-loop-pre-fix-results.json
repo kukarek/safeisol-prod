@@ -1,0 +1,471 @@
+{
+  "site": "http://127.0.0.1:8080",
+  "runs": [
+    {
+      "cls": 0.5396099351369873,
+      "shifts": [
+        {
+          "t": 420,
+          "v": 0.5396099351369873,
+          "src": [
+            {
+              "n": "DIV#.container",
+              "prev": [
+                507,
+                297
+              ],
+              "curr": [
+                320,
+                580
+              ]
+            },
+            {
+              "n": "DIV#.footer",
+              "prev": [
+                851,
+                49
+              ],
+              "curr": [
+                0,
+                0
+              ]
+            },
+            {
+              "n": "H1#.section-title",
+              "prev": [
+                348,
+                43
+              ],
+              "curr": [
+                255,
+                43
+              ]
+            }
+          ]
+        }
+      ],
+      "paints": {
+        "first-paint": 908,
+        "first-contentful-paint": 908
+      },
+      "domContentLoaded": 107,
+      "load": 108,
+      "resources": [
+        {
+          "name": "about.css?v=20261219b",
+          "start": 15,
+          "end": 33,
+          "dur": 19
+        },
+        {
+          "name": "_payload.json?_b=9847c210-f718-4783-8e53-de114255eacb",
+          "start": 15,
+          "end": 32,
+          "dur": 17
+        },
+        {
+          "name": "iso_ooo_bezopasnaya_teploizolyaciya.jpg",
+          "start": 16,
+          "end": 58,
+          "dur": 42
+        },
+        {
+          "name": "iso_ooo_bezopasnaya_teploizolyaciya2.jpg",
+          "start": 16,
+          "end": 68,
+          "dur": 53
+        },
+        {
+          "name": "sert_iso_audit_bt.jpg",
+          "start": 16,
+          "end": 76,
+          "dur": 60
+        },
+        {
+          "name": "otkaznoye_kachestvo.jpg",
+          "start": 16,
+          "end": 71,
+          "dur": 55
+        },
+        {
+          "name": "sertifikat_safeisol_fl_2020.jpg",
+          "start": 16,
+          "end": 74,
+          "dur": 58
+        },
+        {
+          "name": "sertifikat_safeisol_ng.jpg",
+          "start": 16,
+          "end": 76,
+          "dur": 60
+        }
+      ],
+      "cssCount": 1
+    },
+    {
+      "cls": 0,
+      "shifts": [],
+      "paints": {
+        "first-paint": 836,
+        "first-contentful-paint": 836
+      },
+      "domContentLoaded": 59,
+      "load": 110,
+      "resources": [
+        {
+          "name": "about.css?v=20261219b",
+          "start": 15,
+          "end": 32,
+          "dur": 17
+        },
+        {
+          "name": "_payload.json?_b=9847c210-f718-4783-8e53-de114255eacb",
+          "start": 16,
+          "end": 32,
+          "dur": 16
+        },
+        {
+          "name": "iso_ooo_bezopasnaya_teploizolyaciya.jpg",
+          "start": 17,
+          "end": 52,
+          "dur": 36
+        },
+        {
+          "name": "iso_ooo_bezopasnaya_teploizolyaciya2.jpg",
+          "start": 17,
+          "end": 53,
+          "dur": 36
+        },
+        {
+          "name": "otkaznoye_kachestvo.jpg",
+          "start": 17,
+          "end": 60,
+          "dur": 42
+        },
+        {
+          "name": "sert_iso_audit_bt.jpg",
+          "start": 17,
+          "end": 67,
+          "dur": 50
+        },
+        {
+          "name": "sertifikat_safeisol_fl_2020.jpg",
+          "start": 17,
+          "end": 63,
+          "dur": 46
+        },
+        {
+          "name": "sertifikat_safeisol_ng.jpg",
+          "start": 17,
+          "end": 64,
+          "dur": 46
+        }
+      ],
+      "cssCount": 1
+    },
+    {
+      "cls": 0.5396099351369873,
+      "shifts": [
+        {
+          "t": 382,
+          "v": 0.5396099351369873,
+          "src": [
+            {
+              "n": "DIV#.container",
+              "prev": [
+                507,
+                297
+              ],
+              "curr": [
+                320,
+                580
+              ]
+            },
+            {
+              "n": "DIV#.footer",
+              "prev": [
+                851,
+                49
+              ],
+              "curr": [
+                0,
+                0
+              ]
+            },
+            {
+              "n": "H1#.section-title",
+              "prev": [
+                348,
+                43
+              ],
+              "curr": [
+                255,
+                43
+              ]
+            }
+          ]
+        }
+      ],
+      "paints": {
+        "first-paint": 688,
+        "first-contentful-paint": 688
+      },
+      "domContentLoaded": 107,
+      "load": 109,
+      "resources": [
+        {
+          "name": "about.css?v=20261219b",
+          "start": 15,
+          "end": 36,
+          "dur": 21
+        },
+        {
+          "name": "_payload.json?_b=9847c210-f718-4783-8e53-de114255eacb",
+          "start": 16,
+          "end": 36,
+          "dur": 21
+        },
+        {
+          "name": "iso_ooo_bezopasnaya_teploizolyaciya.jpg",
+          "start": 16,
+          "end": 64,
+          "dur": 47
+        },
+        {
+          "name": "iso_ooo_bezopasnaya_teploizolyaciya2.jpg",
+          "start": 16,
+          "end": 66,
+          "dur": 49
+        },
+        {
+          "name": "otkaznoye_kachestvo.jpg",
+          "start": 17,
+          "end": 68,
+          "dur": 51
+        },
+        {
+          "name": "sert_iso_audit_bt.jpg",
+          "start": 17,
+          "end": 80,
+          "dur": 63
+        },
+        {
+          "name": "sertifikat_safeisol_ng.jpg",
+          "start": 17,
+          "end": 70,
+          "dur": 53
+        },
+        {
+          "name": "sertifikat_safeisol_fl_2020.jpg",
+          "start": 17,
+          "end": 77,
+          "dur": 60
+        }
+      ],
+      "cssCount": 1
+    },
+    {
+      "cls": 0.5396099351369873,
+      "shifts": [
+        {
+          "t": 503,
+          "v": 0.5396099351369873,
+          "src": [
+            {
+              "n": "DIV#.container",
+              "prev": [
+                507,
+                297
+              ],
+              "curr": [
+                320,
+                580
+              ]
+            },
+            {
+              "n": "DIV#.footer",
+              "prev": [
+                851,
+                49
+              ],
+              "curr": [
+                0,
+                0
+              ]
+            },
+            {
+              "n": "H1#.section-title",
+              "prev": [
+                348,
+                43
+              ],
+              "curr": [
+                255,
+                43
+              ]
+            }
+          ]
+        }
+      ],
+      "paints": {
+        "first-paint": 964,
+        "first-contentful-paint": 964
+      },
+      "domContentLoaded": 115,
+      "load": 129,
+      "resources": [
+        {
+          "name": "about.css?v=20261219b",
+          "start": 19,
+          "end": 44,
+          "dur": 25
+        },
+        {
+          "name": "_payload.json?_b=9847c210-f718-4783-8e53-de114255eacb",
+          "start": 19,
+          "end": 52,
+          "dur": 33
+        },
+        {
+          "name": "iso_ooo_bezopasnaya_teploizolyaciya2.jpg",
+          "start": 21,
+          "end": 72,
+          "dur": 51
+        },
+        {
+          "name": "iso_ooo_bezopasnaya_teploizolyaciya.jpg",
+          "start": 21,
+          "end": 75,
+          "dur": 54
+        },
+        {
+          "name": "sert_iso_audit_bt.jpg",
+          "start": 21,
+          "end": 89,
+          "dur": 68
+        },
+        {
+          "name": "otkaznoye_kachestvo.jpg",
+          "start": 21,
+          "end": 83,
+          "dur": 61
+        },
+        {
+          "name": "sertifikat_safeisol_fl_2020.jpg",
+          "start": 21,
+          "end": 75,
+          "dur": 54
+        },
+        {
+          "name": "sertifikat_safeisol_ng.jpg",
+          "start": 21,
+          "end": 83,
+          "dur": 62
+        }
+      ],
+      "cssCount": 1
+    },
+    {
+      "cls": 0.5396099351369873,
+      "shifts": [
+        {
+          "t": 410,
+          "v": 0.5396099351369873,
+          "src": [
+            {
+              "n": "DIV#.container",
+              "prev": [
+                507,
+                297
+              ],
+              "curr": [
+                320,
+                580
+              ]
+            },
+            {
+              "n": "DIV#.footer",
+              "prev": [
+                851,
+                49
+              ],
+              "curr": [
+                0,
+                0
+              ]
+            },
+            {
+              "n": "H1#.section-title",
+              "prev": [
+                348,
+                43
+              ],
+              "curr": [
+                255,
+                43
+              ]
+            }
+          ]
+        }
+      ],
+      "paints": {
+        "first-paint": 712,
+        "first-contentful-paint": 712
+      },
+      "domContentLoaded": 106,
+      "load": 107,
+      "resources": [
+        {
+          "name": "about.css?v=20261219b",
+          "start": 17,
+          "end": 39,
+          "dur": 22
+        },
+        {
+          "name": "_payload.json?_b=9847c210-f718-4783-8e53-de114255eacb",
+          "start": 17,
+          "end": 35,
+          "dur": 18
+        },
+        {
+          "name": "iso_ooo_bezopasnaya_teploizolyaciya.jpg",
+          "start": 19,
+          "end": 58,
+          "dur": 40
+        },
+        {
+          "name": "iso_ooo_bezopasnaya_teploizolyaciya2.jpg",
+          "start": 19,
+          "end": 66,
+          "dur": 47
+        },
+        {
+          "name": "otkaznoye_kachestvo.jpg",
+          "start": 19,
+          "end": 62,
+          "dur": 43
+        },
+        {
+          "name": "sert_iso_audit_bt.jpg",
+          "start": 19,
+          "end": 72,
+          "dur": 53
+        },
+        {
+          "name": "sertifikat_safeisol_fl_2020.jpg",
+          "start": 19,
+          "end": 66,
+          "dur": 47
+        },
+        {
+          "name": "sertifikat_safeisol_ng.jpg",
+          "start": 19,
+          "end": 70,
+          "dur": 51
+        }
+      ],
+      "cssCount": 1
+    }
+  ],
+  "max_cls": 0.5396099351369873
+}

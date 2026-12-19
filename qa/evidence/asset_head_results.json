@@ -1,0 +1,57 @@
+{
+  "files_checked": 434,
+  "by_ext": {
+    ".html": {
+      "count": 23,
+      "bad": 0
+    },
+    ".json": {
+      "count": 23,
+      "bad": 0
+    },
+    ".js": {
+      "count": 34,
+      "bad": 0
+    },
+    ".css": {
+      "count": 32,
+      "bad": 0
+    },
+    ".woff2": {
+      "count": 4,
+      "bad": 0
+    },
+    ".txt": {
+      "count": 2,
+      "bad": 0
+    },
+    ".xml": {
+      "count": 1,
+      "bad": 0
+    },
+    ".docx": {
+      "count": 4,
+      "bad": 0
+    },
+    ".png": {
+      "count": 144,
+      "bad": 0
+    },
+    ".webp": {
+      "count": 156,
+      "bad": 0
+    },
+    ".jpg": {
+      "count": 11,
+      "bad": 0
+    }
+  },
+  "non_200": [],
+  "content_refs_checked": 129,
+  "content_missing": [],
+  "font_urls": [
+    "/fonts/marck-script-cyr.woff2",
+    "/fonts/marck-script-lat.woff2"
+  ],
+  "font_missing": []
+}

@@ -1,0 +1,28 @@
+{
+  "name": "safeisol-frontend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:css": "node scripts/build-css.mjs",
+    "predev": "node scripts/build-css.mjs",
+    "dev": "nuxt dev",
+    "prebuild": "node scripts/build-css.mjs",
+    "build": "nuxt build",
+    "pregenerate": "node scripts/build-css.mjs",
+    "generate": "nuxt generate",
+    "generate:production": "cross-env NUXT_PUBLIC_METRIKA_ENABLED=true nuxt generate",
+    "preview": "node scripts/preview.mjs",
+    "postinstall": "nuxt prepare",
+    "preview:nuxt": "nuxt preview",
+    "test:e2e": "node tests/e2e.mjs"
+  },
+  "dependencies": {
+    "nuxt": "^3.21.11",
+    "vue": "^3.5.48",
+    "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "playwright-core": "^1.66.1"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "checks": [
+    {
+      "check": "Docker site home 200 with title",
+      "ok": true,
+      "detail": "status=200 title=Термочехлы SAFEISOL — купить съёмную теплоизоляцию от производителя | Москва"
+    },
+    {
+      "check": "Docker home header/footer + no site Metrika",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "check": "Docker client nav home->catalog without reload, title/active nav",
+      "ok": true,
+      "detail": "doc_delta=0 title=Каталог термочехлов и теплоизоляционной продукции | SAFEISOL active=['Каталог товаров']"
+    },
+    {
+      "check": "Docker search shows 5 products",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "check": "Docker search result -> product (client nav, popup closed)",
+      "ok": true,
+      "detail": "url=http://127.0.0.1:8080/product/tiermochiekhly-vzryvozashchishchionnyie-safeisol-ex/"
+    },
+    {
+      "check": "Docker catalog link -> single-product category client-side redirect to product",
+      "ok": true,
+      "detail": "url=http://127.0.0.1:8080/product/avtomatizirovannye-sistemy-upravleniya-tehnologicheskimi-processami-i-zashity/ doc_delta=0"
+    },
+    {
+      "check": "Direct /category/sistemy-asu-tp/ returns 301 with relative product Location",
+      "ok": true,
+      "detail": "status=301 location=/product/avtomatizirovannye-sistemy-upravleniya-tehnologicheskimi-processami-i-zashity/"
+    },
+    {
+      "check": "Direct /about returns 301 with relative /about/ Location",
+      "ok": true,
+      "detail": "status=301 location=/about/"
+    },
+    {
+      "check": "Following redirects stays on loopback :8080 and returns 200",
+      "ok": true,
+      "detail": "product_final=http://127.0.0.1:8080/product/avtomatizirovannye-sistemy-upravleniya-tehnologicheskimi-processami-i-zashity/ status=200 about_final=http://127.0.0.1:8080/about/ status=200"
+    },
+    {
+      "check": "Browser can follow direct /category/sistemy-asu-tp/ in Docker stack",
+      "ok": true,
+      "detail": "error=None final=http://127.0.0.1:8080/product/avtomatizirovannye-sistemy-upravleniya-tehnologicheskimi-processami-i-zashity/"
+    },
+    {
+      "check": "Docker unknown URL -> styled 404 with HTTP 404",
+      "ok": true,
+      "detail": "status=404 title=Страница не найдена url=http://127.0.0.1:8080/404"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "failed_requests": [],
+  "result": "PASS"
+}
