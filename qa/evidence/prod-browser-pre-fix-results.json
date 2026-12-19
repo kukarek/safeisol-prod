@@ -1,0 +1,321 @@
+{
+  "site": "https://safeisol.ru",
+  "checks": [
+    {
+      "check": "Home 200 with expected title/header/footer/new Nuxt hydration",
+      "ok": true,
+      "detail": "status=200 title=Термочехлы SAFEISOL — купить съёмную теплоизоляцию от производителя | Москва"
+    },
+    {
+      "check": "Production Metrika 111835805 tag request was intercepted (not sent)",
+      "ok": true,
+      "detail": "blocked_metrika=[{'url': 'https://mc.yandex.ru/metrika/tag.js?id=111835805', 'type': 'script'}, {'url': 'https://mc.yandex.ru/watch/111835805', 'type': 'image'}]"
+    },
+    {
+      "check": "All production product tabs: one visible panel, selected class, scroll/hash unchanged",
+      "ok": true,
+      "detail": "products=7 tabs=16 bad=[]"
+    },
+    {
+      "check": "About -> Certificates preserves scroll ~700, no jump-to-top during transition",
+      "ok": true,
+      "detail": "before=700 after=700 min=700 css=/css/pages/about.css?v=20261219b"
+    },
+    {
+      "check": "About -> Certificates: CSS href stable, no stylesheet/document request",
+      "ok": true,
+      "detail": "href=/css/pages/about.css?v=20261219b snapshots=['/css/pages/about.css?v=20261219b'] css_requests=[] docs=[]"
+    },
+    {
+      "check": "Certificates -> About preserves scroll both ways; CSS href stable",
+      "ok": true,
+      "detail": "before=700 after=700 href=/css/pages/about.css?v=20261219b"
+    },
+    {
+      "check": "Mobile service: fixed CTA visible, phone visible, inline CTA hidden",
+      "ok": true,
+      "detail": "svc=/services/sborka-i-montazh-oborudovaniya-po-proektu-zakazchika/ status=200 info={'bar': True, 'barDisplay': 'grid', 'barPosition': 'fixed', 'barTop': 775, 'barBottom': 844, 'call': True, 'callHref': 'tel:+74994992127', 'callVisible': True, 'callW': 52, 'callH': 48, 'inline': True, 'inlineDisplay': 'none', 'atFooter': False, 'innerWidth': 390, 'innerHeight': 844, 'scrollY': 0}"
+    }
+  ],
+  "blocked_requests": [
+    {
+      "url": "https://mc.yandex.ru/metrika/tag.js?id=111835805",
+      "type": "script"
+    },
+    {
+      "url": "https://mc.yandex.ru/watch/111835805",
+      "type": "image"
+    },
+    {
+      "url": "https://mc.yandex.ru/metrika/tag.js?id=111835805",
+      "type": "script"
+    },
+    {
+      "url": "https://mc.yandex.ru/watch/111835805",
+      "type": "image"
+    },
+    {
+      "url": "https://mc.yandex.ru/metrika/tag.js?id=111835805",
+      "type": "script"
+    },
+    {
+      "url": "https://mc.yandex.ru/watch/111835805",
+      "type": "image"
+    },
+    {
+      "url": "https://mc.yandex.ru/metrika/tag.js?id=111835805",
+      "type": "script"
+    },
+    {
+      "url": "https://mc.yandex.ru/watch/111835805",
+      "type": "image"
+    },
+    {
+      "url": "https://mc.yandex.ru/metrika/tag.js?id=111835805",
+      "type": "script"
+    },
+    {
+      "url": "https://mc.yandex.ru/watch/111835805",
+      "type": "image"
+    },
+    {
+      "url": "https://mc.yandex.ru/metrika/tag.js?id=111835805",
+      "type": "script"
+    },
+    {
+      "url": "https://mc.yandex.ru/watch/111835805",
+      "type": "image"
+    },
+    {
+      "url": "https://mc.yandex.ru/metrika/tag.js?id=111835805",
+      "type": "script"
+    },
+    {
+      "url": "https://mc.yandex.ru/watch/111835805",
+      "type": "image"
+    },
+    {
+      "url": "https://mc.yandex.ru/metrika/tag.js?id=111835805",
+      "type": "script"
+    },
+    {
+      "url": "https://mc.yandex.ru/watch/111835805",
+      "type": "image"
+    },
+    {
+      "url": "https://mc.yandex.ru/metrika/tag.js?id=111835805",
+      "type": "script"
+    },
+    {
+      "url": "https://mc.yandex.ru/watch/111835805",
+      "type": "image"
+    },
+    {
+      "url": "https://mc.yandex.ru/metrika/tag.js?id=111835805",
+      "type": "script"
+    },
+    {
+      "url": "https://mc.yandex.ru/watch/111835805",
+      "type": "image"
+    }
+  ],
+  "tracker_intercepts": [
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    },
+    {
+      "url": "https://safeisol.ru/api/track/",
+      "method": "POST"
+    }
+  ],
+  "console_errors": [
+    "Hydration completed but contains mismatches.",
+    "Hydration completed but contains mismatches.",
+    "Hydration completed but contains mismatches.",
+    "Hydration completed but contains mismatches.",
+    "Hydration completed but contains mismatches.",
+    "Hydration completed but contains mismatches.",
+    "Hydration completed but contains mismatches.",
+    "Hydration completed but contains mismatches.",
+    "Hydration completed but contains mismatches.",
+    "Hydration completed but contains mismatches."
+  ],
+  "page_errors": [],
+  "failed_requests": [],
+  "product_paths": [
+    "/product/tiermochiekhly-vzryvozashchishchionnyie-safeisol-ex/",
+    "/product/termochehly-safeisol-dlya-zaporno-reguliruyushej-armatury/",
+    "/product/termochehly-ognestojkie-safeisol/",
+    "/product/termochehly-safeisol-dlya-parovyh-i-gazovyh-turbin/",
+    "/product/korobki-soedinitelnye-vzryvozashishennye-safeisol-ex/",
+    "/product/termochehly-safeisol-fl-dlya-evropallet-i-roll-kontejnerov/",
+    "/product/avtomatizirovannye-sistemy-upravleniya-tehnologicheskimi-processami-i-zashity/"
+  ],
+  "service_paths": [
+    "/services/sborka-i-montazh-oborudovaniya-po-proektu-zakazchika/",
+    "/services/predproektnoe-obsledovanie-i-montazhnye-raboty/",
+    "/services/proizvodstvo-termochehlov-pod-vashim-brendom/",
+    "/services/kompleksnye-uslugi-svyazannye-s-proektirovaniem-i-vnedreniem-teploizolyacii/"
+  ]
+}

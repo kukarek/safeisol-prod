@@ -1,0 +1,77 @@
+{
+  "site": "https://safeisol.ru",
+  "runs": [
+    {
+      "cls": 0,
+      "shifts": [],
+      "paints": {
+        "first-paint": 772,
+        "first-contentful-paint": 772
+      },
+      "dcl": 284,
+      "load": 707,
+      "h1Top": 258,
+      "mainTop": 320,
+      "certImgs": 11,
+      "css": "/css/pages/about.css?v=20261219b"
+    },
+    {
+      "cls": 0,
+      "shifts": [],
+      "paints": {
+        "first-paint": 712,
+        "first-contentful-paint": 712
+      },
+      "dcl": 285,
+      "load": 704,
+      "h1Top": 258,
+      "mainTop": 320,
+      "certImgs": 11,
+      "css": "/css/pages/about.css?v=20261219b"
+    },
+    {
+      "cls": 0,
+      "shifts": [],
+      "paints": {
+        "first-paint": 784,
+        "first-contentful-paint": 784
+      },
+      "dcl": 302,
+      "load": 698,
+      "h1Top": 258,
+      "mainTop": 320,
+      "certImgs": 11,
+      "css": "/css/pages/about.css?v=20261219b"
+    },
+    {
+      "cls": 0,
+      "shifts": [],
+      "paints": {
+        "first-paint": 940,
+        "first-contentful-paint": 940
+      },
+      "dcl": 280,
+      "load": 698,
+      "h1Top": 258,
+      "mainTop": 320,
+      "certImgs": 11,
+      "css": "/css/pages/about.css?v=20261219b"
+    },
+    {
+      "cls": 0,
+      "shifts": [],
+      "paints": {
+        "first-paint": 772,
+        "first-contentful-paint": 772
+      },
+      "dcl": 292,
+      "load": 717,
+      "h1Top": 258,
+      "mainTop": 320,
+      "certImgs": 11,
+      "css": "/css/pages/about.css?v=20261219b"
+    }
+  ],
+  "max_cls": 0,
+  "blocked_count": 5
+}

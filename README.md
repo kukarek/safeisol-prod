@@ -23,7 +23,8 @@
 The production site is the new Nuxt 3 + FastAPI stack; the legacy Django stack is stopped and kept for rollback.
 The full rollout, backup, verification, TLS-renewal and rollback procedure is in
 [docs/production-deployment.md](docs/production-deployment.md). Legacy Django contact/tracker tables remain in the
-database untouched; their rows were not imported into the new tables.
+database untouched; their rows were not imported into the new tables. The independent production QA verdict is
+**PASS** ([qa/qa-production-addendum.md](qa/qa-production-addendum.md)).
 
 ## Local development and review
 
@@ -74,7 +75,7 @@ production counter. Production builds use `npm run generate:production` or
 - [backend/README.md](backend/README.md) — API, env, database, Celery, email and resend CLI.
 - [content/README.md](content/README.md) — content schema, source and live-vs-fixture notes.
 - [team-manifest.md](team-manifest.md) — team roles and write scopes.
-- [qa/qa-report.md](qa/qa-report.md), [qa/qa-addendum.md](qa/qa-addendum.md) and [qa/qa-round2-addendum.md](qa/qa-round2-addendum.md) — independent verification evidence. The round-2 owner-review addendum has verdict **PASS** after the certificate cold-load layout-shift fix was re-verified.
+- [qa/qa-report.md](qa/qa-report.md), [qa/qa-addendum.md](qa/qa-addendum.md), [qa/qa-round2-addendum.md](qa/qa-round2-addendum.md) and [qa/qa-production-addendum.md](qa/qa-production-addendum.md) — independent verification evidence. The round-2 and production addenda have verdict **PASS**.
 
 ## Verification commands
 

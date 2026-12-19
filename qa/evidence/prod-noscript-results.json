@@ -1,0 +1,162 @@
+{
+  "site": "https://safeisol.ru",
+  "pages": [
+    {
+      "path": "/",
+      "status": 200,
+      "noscript": {
+        "count": 1,
+        "parents": [
+          "BODY"
+        ],
+        "insideNuxt": 0,
+        "nuxtIsParent": false,
+        "lastChild": "NOSCRIPT",
+        "bodyChildren": [
+          "DIV#__nuxt",
+          "DIV#teleports",
+          "SCRIPT",
+          "SCRIPT#__NUXT_DATA__",
+          "NOSCRIPT"
+        ]
+      },
+      "console_errors": [],
+      "page_errors": []
+    },
+    {
+      "path": "/catalog/",
+      "status": 200,
+      "noscript": {
+        "count": 1,
+        "parents": [
+          "BODY"
+        ],
+        "insideNuxt": 0,
+        "nuxtIsParent": false,
+        "lastChild": "NOSCRIPT",
+        "bodyChildren": [
+          "DIV#__nuxt",
+          "DIV#teleports",
+          "SCRIPT",
+          "SCRIPT#__NUXT_DATA__",
+          "NOSCRIPT"
+        ]
+      },
+      "console_errors": [],
+      "page_errors": []
+    },
+    {
+      "path": "/about/",
+      "status": 200,
+      "noscript": {
+        "count": 1,
+        "parents": [
+          "BODY"
+        ],
+        "insideNuxt": 0,
+        "nuxtIsParent": false,
+        "lastChild": "NOSCRIPT",
+        "bodyChildren": [
+          "DIV#__nuxt",
+          "DIV#teleports",
+          "SCRIPT",
+          "SCRIPT#__NUXT_DATA__",
+          "NOSCRIPT"
+        ]
+      },
+      "console_errors": [],
+      "page_errors": []
+    },
+    {
+      "path": "/about/certificates/",
+      "status": 200,
+      "noscript": {
+        "count": 1,
+        "parents": [
+          "BODY"
+        ],
+        "insideNuxt": 0,
+        "nuxtIsParent": false,
+        "lastChild": "NOSCRIPT",
+        "bodyChildren": [
+          "DIV#__nuxt",
+          "DIV#teleports",
+          "SCRIPT",
+          "SCRIPT#__NUXT_DATA__",
+          "NOSCRIPT"
+        ]
+      },
+      "console_errors": [],
+      "page_errors": []
+    },
+    {
+      "path": "/services/",
+      "status": 200,
+      "noscript": {
+        "count": 1,
+        "parents": [
+          "BODY"
+        ],
+        "insideNuxt": 0,
+        "nuxtIsParent": false,
+        "lastChild": "NOSCRIPT",
+        "bodyChildren": [
+          "DIV#__nuxt",
+          "DIV#teleports",
+          "SCRIPT",
+          "SCRIPT#__NUXT_DATA__",
+          "NOSCRIPT"
+        ]
+      },
+      "console_errors": [],
+      "page_errors": []
+    },
+    {
+      "path": "/product/tiermochiekhly-vzryvozashchishchionnyie-safeisol-ex/",
+      "status": 200,
+      "noscript": {
+        "count": 1,
+        "parents": [
+          "BODY"
+        ],
+        "insideNuxt": 0,
+        "nuxtIsParent": false,
+        "lastChild": "NOSCRIPT",
+        "bodyChildren": [
+          "DIV#__nuxt",
+          "DIV#teleports",
+          "SCRIPT",
+          "SCRIPT#__NUXT_DATA__",
+          "NOSCRIPT"
+        ]
+      },
+      "console_errors": [],
+      "page_errors": []
+    },
+    {
+      "path": "/services/sborka-i-montazh-oborudovaniya-po-proektu-zakazchika/",
+      "status": 200,
+      "noscript": {
+        "count": 1,
+        "parents": [
+          "BODY"
+        ],
+        "insideNuxt": 0,
+        "nuxtIsParent": false,
+        "lastChild": "NOSCRIPT",
+        "bodyChildren": [
+          "DIV#__nuxt",
+          "DIV#teleports",
+          "SCRIPT",
+          "SCRIPT#__NUXT_DATA__",
+          "NOSCRIPT"
+        ]
+      },
+      "console_errors": [],
+      "page_errors": []
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "ok": true
+}

@@ -1,0 +1,548 @@
+{
+  "site": "https://safeisol.ru",
+  "tls": {
+    "safeisol.ru": {
+      "version": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "alpn": "h2",
+      "subject": [
+        [
+          [
+            "commonName",
+            "safeisol.ru"
+          ]
+        ]
+      ],
+      "issuer": [
+        [
+          [
+            "countryName",
+            "US"
+          ]
+        ],
+        [
+          [
+            "organizationName",
+            "Let's Encrypt"
+          ]
+        ],
+        [
+          [
+            "commonName",
+            "YE1"
+          ]
+        ]
+      ],
+      "notBefore": "Dec 19 17:20:04 2026 GMT",
+      "notAfter": "Mar 19 17:20:03 2027 GMT",
+      "san": [
+        [
+          "DNS",
+          "safeisol.ru"
+        ],
+        [
+          "DNS",
+          "www.safeisol.ru"
+        ]
+      ]
+    },
+    "www.safeisol.ru": {
+      "version": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "alpn": "h2",
+      "subject": [
+        [
+          [
+            "commonName",
+            "safeisol.ru"
+          ]
+        ]
+      ],
+      "issuer": [
+        [
+          [
+            "countryName",
+            "US"
+          ]
+        ],
+        [
+          [
+            "organizationName",
+            "Let's Encrypt"
+          ]
+        ],
+        [
+          [
+            "commonName",
+            "YE1"
+          ]
+        ]
+      ],
+      "notBefore": "Dec 19 17:20:04 2026 GMT",
+      "notAfter": "Mar 19 17:20:03 2027 GMT",
+      "san": [
+        [
+          "DNS",
+          "safeisol.ru"
+        ],
+        [
+          "DNS",
+          "www.safeisol.ru"
+        ]
+      ]
+    }
+  },
+  "root_headers": {
+    "server": "nginx",
+    "date": "Sat, 19 Dec 2026 18:28:08 GMT",
+    "content-type": "text/html",
+    "last-modified": "Sat, 19 Dec 2026 18:23:35 GMT",
+    "vary": "Accept-Encoding",
+    "etag": "W/\"6b26cba7-63ac\"",
+    "x-xss-protection": "1; mode=block",
+    "x-content-type-options": "nosniff",
+    "x-permitted-cross-domain-policies": "none",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "content-encoding": "gzip"
+  },
+  "page_results": [
+    {
+      "path": "/",
+      "status": 200,
+      "title": "Термочехлы SAFEISOL — купить съёмную теплоизоляцию от производителя | Москва",
+      "canonical": "https://safeisol.ru/",
+      "nuxt": true,
+      "legacy": []
+    },
+    {
+      "path": "/about/",
+      "status": 200,
+      "title": "О компании «Безопасная теплоизоляция» — производитель термочехлов | SAFEISOL",
+      "canonical": "https://safeisol.ru/about/",
+      "nuxt": true,
+      "legacy": []
+    },
+    {
+      "path": "/about/certificates/",
+      "status": 200,
+      "title": "Сертификаты качества термочехлов | SAFEISOL",
+      "canonical": "https://safeisol.ru/about/certificates/",
+      "nuxt": true,
+      "legacy": []
+    },
+    {
+      "path": "/catalog/",
+      "status": 200,
+      "title": "Каталог термочехлов и теплоизоляционной продукции | SAFEISOL",
+      "canonical": "https://safeisol.ru/catalog/",
+      "nuxt": true,
+      "legacy": []
+    },
+    {
+      "path": "/category/termochehly/",
+      "status": 200,
+      "title": "Термочехлы — купить от производителя | SAFEISOL",
+      "canonical": "https://safeisol.ru/category/termochehly/",
+      "nuxt": true,
+      "legacy": []
+    },
+    {
+      "path": "/complete_projects/",
+      "status": 200,
+      "title": "Выполненные проекты по теплоизоляции | SAFEISOL",
+      "canonical": "https://safeisol.ru/complete_projects/",
+      "nuxt": true,
+      "legacy": []
+    },
+    {
+      "path": "/contacts/",
+      "status": 200,
+      "title": "Контакты ООО «Безопасная теплоизоляция» | SAFEISOL",
+      "canonical": "https://safeisol.ru/contacts/",
+      "nuxt": true,
+      "legacy": []
+    },
+    {
+      "path": "/delivery/",
+      "status": 200,
+      "title": "Доставка термочехлов по всей России — сроки и условия | SAFEISOL",
+      "canonical": "https://safeisol.ru/delivery/",
+      "nuxt": true,
+      "legacy": []
+    },
+    {
+      "path": "/product/avtomatizirovannye-sistemy-upravleniya-tehnologicheskimi-processami-i-zashity/",
+      "status": 200,
+      "title": "Системы АСУ ТП — купить от производителя, цена | SAFEISOL",
+      "canonical": "https://safeisol.ru/product/avtomatizirovannye-sistemy-upravleniya-tehnologicheskimi-processami-i-zashity/",
+      "nuxt": true,
+      "legacy": []
+    },
+    {
+      "path": "/product/korobki-soedinitelnye-vzryvozashishennye-safeisol-ex/",
+      "status": 200,
+      "title": "Коробки соединительные взрывозащищенные SAFEISOL Ex — купить от производителя, цена | SAFEISOL",
+      "canonical": "https://safeisol.ru/product/korobki-soedinitelnye-vzryvozashishennye-safeisol-ex/",
+      "nuxt": true,
+      "legacy": []
+    },
+    {
+      "path": "/product/termochehly-ognestojkie-safeisol/",
+      "status": 200,
+      "title": "Термочехлы огнестойкие SAFEISOL — купить от производителя, цена | SAFEISOL",
+      "canonical": "https://safeisol.ru/product/termochehly-ognestojkie-safeisol/",
+      "nuxt": true,
+      "legacy": []
+    },
+    {
+      "path": "/product/termochehly-safeisol-dlya-parovyh-i-gazovyh-turbin/",
+      "status": 200,
+      "title": "Термочехлы SAFEISOL для паровых и газовых турбин — купить от производителя, цена | SAFEISOL",
+      "canonical": "https://safeisol.ru/product/termochehly-safeisol-dlya-parovyh-i-gazovyh-turbin/",
+      "nuxt": true,
+      "legacy": []
+    },
+    {
+      "path": "/product/termochehly-safeisol-dlya-zaporno-reguliruyushej-armatury/",
+      "status": 200,
+      "title": "Термочехлы SAFEISOL для запорно-регулирующей арматуры — купить от производителя, цена | SAFEISOL",
+      "canonical": "https://safeisol.ru/product/termochehly-safeisol-dlya-zaporno-reguliruyushej-armatury/",
+      "nuxt": true,
+      "legacy": []
+    },
+    {
+      "path": "/product/termochehly-safeisol-fl-dlya-evropallet-i-roll-kontejnerov/",
+      "status": 200,
+      "title": "Термочехлы SAFEISOL FL для европаллет и Ролл контейнеров — купить от производителя, цена | SAFEISOL",
+      "canonical": "https://safeisol.ru/product/termochehly-safeisol-fl-dlya-evropallet-i-roll-kontejnerov/",
+      "nuxt": true,
+      "legacy": []
+    },
+    {
+      "path": "/product/tiermochiekhly-vzryvozashchishchionnyie-safeisol-ex/",
+      "status": 200,
+      "title": "Термочехлы взрывозащищенные SAFEISOL Ex — купить от производителя, цена | SAFEISOL",
+      "canonical": "https://safeisol.ru/product/tiermochiekhly-vzryvozashchishchionnyie-safeisol-ex/",
+      "nuxt": true,
+      "legacy": []
+    },
+    {
+      "path": "/services/",
+      "status": 200,
+      "title": "Услуги по теплоизоляции оборудования | SAFEISOL",
+      "canonical": "https://safeisol.ru/services/",
+      "nuxt": true,
+      "legacy": []
+    },
+    {
+      "path": "/services/kompleksnye-uslugi-svyazannye-s-proektirovaniem-i-vnedreniem-teploizolyacii/",
+      "status": 200,
+      "title": "Комплексные услуги связанные с проектированием и внедрением теплоизоляции. — заказать услугу | SAFEISOL",
+      "canonical": "https://safeisol.ru/services/kompleksnye-uslugi-svyazannye-s-proektirovaniem-i-vnedreniem-teploizolyacii/",
+      "nuxt": true,
+      "legacy": []
+    },
+    {
+      "path": "/services/predproektnoe-obsledovanie-i-montazhnye-raboty/",
+      "status": 200,
+      "title": "Предпроектное обследование и монтажные работы. — заказать услугу | SAFEISOL",
+      "canonical": "https://safeisol.ru/services/predproektnoe-obsledovanie-i-montazhnye-raboty/",
+      "nuxt": true,
+      "legacy": []
+    },
+    {
+      "path": "/services/proizvodstvo-termochehlov-pod-vashim-brendom/",
+      "status": 200,
+      "title": "Производство термочехлов под вашим брендом. — заказать услугу | SAFEISOL",
+      "canonical": "https://safeisol.ru/services/proizvodstvo-termochehlov-pod-vashim-brendom/",
+      "nuxt": true,
+      "legacy": []
+    },
+    {
+      "path": "/services/sborka-i-montazh-oborudovaniya-po-proektu-zakazchika/",
+      "status": 200,
+      "title": "Сборка и монтаж оборудования по проекту заказчика. — заказать услугу | SAFEISOL",
+      "canonical": "https://safeisol.ru/services/sborka-i-montazh-oborudovaniya-po-proektu-zakazchika/",
+      "nuxt": true,
+      "legacy": []
+    }
+  ],
+  "checks": [
+    {
+      "check": "TLS verify + ALPN for safeisol.ru",
+      "ok": true,
+      "detail": "TLSv1.3 alpn=h2 cipher=TLS_AES_256_GCM_SHA384 notAfter=Mar 19 17:20:03 2027 GMT san=(('DNS', 'safeisol.ru'), ('DNS', 'www.safeisol.ru'))"
+    },
+    {
+      "check": "Certificate SAN covers safeisol.ru",
+      "ok": true,
+      "detail": "SAN DNS=['safeisol.ru', 'www.safeisol.ru']"
+    },
+    {
+      "check": "TLS verify + ALPN for www.safeisol.ru",
+      "ok": true,
+      "detail": "TLSv1.3 alpn=h2 cipher=TLS_AES_256_GCM_SHA384 notAfter=Mar 19 17:20:03 2027 GMT san=(('DNS', 'safeisol.ru'), ('DNS', 'www.safeisol.ru'))"
+    },
+    {
+      "check": "Certificate SAN covers www.safeisol.ru",
+      "ok": true,
+      "detail": "SAN DNS=['safeisol.ru', 'www.safeisol.ru']"
+    },
+    {
+      "check": "HTTPS root 200 over HTTP/2",
+      "ok": true,
+      "detail": "status=200 http=HTTP/2"
+    },
+    {
+      "check": "Home title matches Nuxt build",
+      "ok": true,
+      "detail": "Термочехлы SAFEISOL — купить съёмную теплоизоляцию от производителя | Москва"
+    },
+    {
+      "check": "Home is new Nuxt markup",
+      "ok": true,
+      "detail": "__nuxt=True _nuxt=True"
+    },
+    {
+      "check": "Home has no legacy Django template/script markers",
+      "ok": true,
+      "detail": "found=[]"
+    },
+    {
+      "check": "Production build enables Metrika counter 111835805 in HTML",
+      "ok": true,
+      "detail": "counter=True mc_yandex=True"
+    },
+    {
+      "check": "HTTP apex -> HTTPS 301",
+      "ok": true,
+      "detail": "status=301 location='https://safeisol.ru/' http=HTTP/1.1"
+    },
+    {
+      "check": "HTTPS www -> apex 301",
+      "ok": true,
+      "detail": "status=301 location='https://safeisol.ru/' http=HTTP/2"
+    },
+    {
+      "check": "HTTP www -> HTTPS apex 301 (plain HTTP path)",
+      "ok": true,
+      "detail": "status=301 location='https://safeisol.ru/' http=HTTP/1.1"
+    },
+    {
+      "check": "/about (no slash) -> 301 (relative or absolute)",
+      "ok": true,
+      "detail": "status=301 location='/about/'"
+    },
+    {
+      "check": "/about follows to 200 at trailing-slash URL",
+      "ok": true,
+      "detail": "status=200 final=https://safeisol.ru/about/"
+    },
+    {
+      "check": "/catalog (no slash) -> 301 (relative or absolute)",
+      "ok": true,
+      "detail": "status=301 location='/catalog/'"
+    },
+    {
+      "check": "/catalog follows to 200 at trailing-slash URL",
+      "ok": true,
+      "detail": "status=200 final=https://safeisol.ru/catalog/"
+    },
+    {
+      "check": "/product/tiermochiekhly-vzryvozashchishchionnyie-safeisol-ex (no slash) -> 301 (relative or absolute)",
+      "ok": true,
+      "detail": "status=301 location='/product/tiermochiekhly-vzryvozashchishchionnyie-safeisol-ex/'"
+    },
+    {
+      "check": "/product/tiermochiekhly-vzryvozashchishchionnyie-safeisol-ex follows to 200 at trailing-slash URL",
+      "ok": true,
+      "detail": "status=200 final=https://safeisol.ru/product/tiermochiekhly-vzryvozashchishchionnyie-safeisol-ex/"
+    },
+    {
+      "check": "/category/sistemy-asu-tp/ -> 301 single-product category target (relative or absolute)",
+      "ok": true,
+      "detail": "status=301 location='/product/avtomatizirovannye-sistemy-upravleniya-tehnologicheskimi-processami-i-zashity/'"
+    },
+    {
+      "check": "/category/sistemy-asu-tp/ follows to product 200",
+      "ok": true,
+      "detail": "status=200 final=https://safeisol.ru/product/avtomatizirovannye-sistemy-upravleniya-tehnologicheskimi-processami-i-zashity/"
+    },
+    {
+      "check": "/category/sistemy-asu-tp -> 301 single-product category target (relative or absolute)",
+      "ok": true,
+      "detail": "status=301 location='/product/avtomatizirovannye-sistemy-upravleniya-tehnologicheskimi-processami-i-zashity/'"
+    },
+    {
+      "check": "/category/sistemy-asu-tp follows to product 200",
+      "ok": true,
+      "detail": "status=200 final=https://safeisol.ru/product/avtomatizirovannye-sistemy-upravleniya-tehnologicheskimi-processami-i-zashity/"
+    },
+    {
+      "check": "/admin/ is 404",
+      "ok": true,
+      "detail": "status=404 content_type=text/html bytes=14885"
+    },
+    {
+      "check": "/admin is 404",
+      "ok": true,
+      "detail": "status=404 content_type=text/html bytes=14885"
+    },
+    {
+      "check": "/healthz not exposed",
+      "ok": true,
+      "detail": "status=404 content_type=text/html bytes=14885"
+    },
+    {
+      "check": "/api/healthz not exposed",
+      "ok": true,
+      "detail": "status=404 content_type=application/json bytes=22"
+    },
+    {
+      "check": "/healthz is not a 200 JSON health endpoint",
+      "ok": true,
+      "detail": "status=404 type=text/html"
+    },
+    {
+      "check": "Unknown URL -> styled 404 with HTTP 404",
+      "ok": true,
+      "detail": "status=404 bytes=14885"
+    },
+    {
+      "check": "Unknown 404 HTML is new Nuxt build (not Django)",
+      "ok": true,
+      "detail": "nuxt=True"
+    },
+    {
+      "check": "sitemap.xml 200 with exactly 20 URLs",
+      "ok": true,
+      "detail": "status=200 locs=20"
+    },
+    {
+      "check": "Sitemap URL set equals the 20 public routes",
+      "ok": true,
+      "detail": "missing=[] extra=[]"
+    },
+    {
+      "check": "Sitemap excludes 404 and single-product category",
+      "ok": true,
+      "detail": "excluded_ok"
+    },
+    {
+      "check": "/robots.txt 200",
+      "ok": true,
+      "detail": "status=200 bytes=485"
+    },
+    {
+      "check": "/llms.txt 200",
+      "ok": true,
+      "detail": "status=200 bytes=1279"
+    },
+    {
+      "check": "robots.txt names the production sitemap",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "check": "All 20 sitemap URLs: 200, new Nuxt, correct canonical, no legacy markers",
+      "ok": true,
+      "detail": "count=20 bad=[]"
+    },
+    {
+      "check": "GET /api/products/ via public site: 200 JSON, 7 products",
+      "ok": true,
+      "detail": "status=200 count=7 type=application/json http=HTTP/2"
+    },
+    {
+      "check": "API items keep legacy fields",
+      "ok": true,
+      "detail": "keys=['category', 'content', 'description', 'id', 'keywords', 'slug', 'title', 'url']"
+    },
+    {
+      "check": "API does not send wildcard CORS",
+      "ok": true,
+      "detail": "ACAO=None"
+    },
+    {
+      "check": "HSTS present with long max-age + includeSubDomains",
+      "ok": true,
+      "detail": "max-age=31536000; includeSubDomains"
+    },
+    {
+      "check": "X-Content-Type-Options nosniff and Referrer-Policy present",
+      "ok": true,
+      "detail": "xcto=nosniff ref=strict-origin-when-cross-origin"
+    },
+    {
+      "check": "Server header hides nginx version",
+      "ok": true,
+      "detail": "nginx"
+    },
+    {
+      "check": "_nuxt asset: 200 immutable cache + security headers",
+      "ok": true,
+      "detail": "path=/_nuxt/CbJUarih.js status=200 cache=public, max-age=31536000, immutable hsts=max-age=31536000; includeSubDomains xcto=nosniff"
+    },
+    {
+      "check": "Static asset: 200 long cache + security headers",
+      "ok": true,
+      "detail": "status=200 cache=max-age=2592000 expires=Mon, 18 Jan 2027 18:28:13 GMT hsts=max-age=31536000; includeSubDomains"
+    },
+    {
+      "check": "Page CSS asset 200",
+      "ok": true,
+      "detail": "path=/css/pages/home.css?v=20261219b cache=None expires=None"
+    },
+    {
+      "check": "Sensitive path /.env is not served (expect 404)",
+      "ok": true,
+      "detail": "status=404 type=text/html length=None"
+    },
+    {
+      "check": "Sensitive path /backend/.env is not served (expect 404)",
+      "ok": true,
+      "detail": "status=404 type=text/html length=None"
+    },
+    {
+      "check": "Sensitive path /docker-compose.prod.yml is not served (expect 404)",
+      "ok": true,
+      "detail": "status=404 type=text/html length=None"
+    },
+    {
+      "check": "Sensitive path /content/products.json is not served (expect 404)",
+      "ok": true,
+      "detail": "status=404 type=text/html length=None"
+    },
+    {
+      "check": "Sensitive path /.git/config is not served (expect 404)",
+      "ok": true,
+      "detail": "status=404 type=text/html length=None"
+    },
+    {
+      "check": "Sensitive path /deploy/nginx/production.conf is not served (expect 404)",
+      "ok": true,
+      "detail": "status=404 type=text/html length=None"
+    },
+    {
+      "check": "Sensitive path /docs is not served (expect 404)",
+      "ok": true,
+      "detail": "status=404 type=text/html length=None"
+    },
+    {
+      "check": "Sensitive path /openapi.json is not served (expect 404)",
+      "ok": true,
+      "detail": "status=404 type=text/html length=None"
+    },
+    {
+      "check": "Sensitive path /api/docs is not served (expect 404)",
+      "ok": true,
+      "detail": "status=404 type=application/json length=22"
+    },
+    {
+      "check": "Public home HTML exposes no obvious backend credential markers",
+      "ok": true,
+      "detail": "found=[]"
+    }
+  ]
+}

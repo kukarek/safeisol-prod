@@ -170,3 +170,6 @@ reload the new container afterward.
   local review. Do not use its data or ports as production.
 - Content changes ship by rebuilding the frontend image and redeploying it; there is no
   admin/editor.
+- Independent post-deployment QA verdict: **PASS** —
+  [qa-production-addendum.md](../qa/qa-production-addendum.md) (public read-only checks; no
+  production writes).
